@@ -5,8 +5,8 @@ update this file in the same commit as the manifest, and state no number here th
 
 ## Track
 
-- Track: <!-- for example opt-gemma or ft-gpt-oss -->
-- Model: <!-- its Hub ID, for example openai/gpt-oss-20b: the same value as extra.model in submission.yaml -->
+- Track: ft-inkling
+- Model: thinkingmachines/Inkling-2-Mini
 - Category (optimization tracks): <!-- data-processing | tokenization | sft-step-time | async-rl | weight-sync | other -->
 - Reference row (optimization tracks): <!-- the row ID, the same value as extra.reference_row in submission.yaml -->
 - Best-use tracks: <!-- modal, baseten, nebius, openrouter, firecrawl, lovable, white-circle, or none -->
@@ -32,7 +32,8 @@ count, model, sequence length, batch size, seed, repeats. Then one line per meas
 
 ## What it builds on
 
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
+- [whitecircle/halo#363](https://github.com/whitecircle/halo/pull/363) by chasemetoyer, merged on Halo's main: the Inkling 2 vLLM image update, cherry-picked.
+- [whitecircle/halo#407](https://github.com/whitecircle/halo/pull/407) by chasemetoyer, open: Inkling-2-Mini attention adapter sync with vLLM, cherry-picked.
 
 ## Limits
 
