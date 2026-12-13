@@ -1,6 +1,6 @@
 """GPU check of ``patch_vllm_inkling2``: the patched MXFP8 experts under vLLM's ``Inkling2MoEWithLoRA`` against a torch
-reference over the dequantized weights, at Inkling-2-Small's expert shapes, one batch per routing path (fused, scatter)
-and token tile, with two adapter slots of different ranks and tokens on each slot and on none.
+reference over the dequantized weights, at Inkling-2-Small's and Inkling-2-Mini's expert shapes, one batch per routing
+path (fused, scatter) and token tile, with two adapter slots of different ranks and tokens on each slot and on none.
 
 Run on one Blackwell GPU in vLLM's Inkling 2 image, after ``patch_vllm_inkling2.py``:
 
@@ -20,17 +20,12 @@ from vllm.models.inkling2.nvidia.moe import Inkling2Experts, Inkling2Gate
 from vllm.models.inkling2.nvidia.ops.moe import route
 from vllm.models.inkling2.nvidia.ops.mxfp8 import mxfp8_quantize
 
-CONFIG = types.SimpleNamespace(
-    hidden_size=4608,
-    intermediate_size=2304,
-    n_routed_experts=384,
-    num_experts_per_tok=8,
-    mlp_gate_softcap=4.0,
-    mlp_up_softcap=25.0,
-    route_scale=8.0,
-    use_gate_bias=True,
-    n_shared_experts=0,
-)
+# Each release's expert shapes. Small's expert width is a multiple of the activation kernels' 256-column block and
+# Mini's is not, so Mini runs their 128-column one.
+EXPERT_SHAPES = {
+    "Inkling-2-Small": {"hidden_size": 4608, "intermediate_size": 2304, "n_routed_experts": 384},
+    "Inkling-2-Mini": {"hidden_size": 2304, "intermediate_size": 1152, "n_routed_experts": 128},
+}
 # The slots' ranks: the first below the slot width, so its padding columns are read as zeros.
 RANKS = (8, 16)
 # Each token's slot: the first, the second, none.
@@ -41,6 +36,18 @@ TOKENS = (8, 300, 700)
 # output alone is 1.4% off it (the kernels' approximate sigmoid and tanh round some activations to other MXFP8 steps).
 # The deltas are 8% to 37% of the output, so one dropped, or B's gate and up rows taken in the wrong order, fails.
 TOLERANCE = 0.02
+
+
+def _config(shapes: dict[str, int]) -> types.SimpleNamespace:
+    return types.SimpleNamespace(
+        **shapes,
+        num_experts_per_tok=8,
+        mlp_gate_softcap=4.0,
+        mlp_up_softcap=25.0,
+        route_scale=8.0,
+        use_gate_bias=True,
+        n_shared_experts=0,
+    )
 
 
 def _dequantize(values: torch.Tensor, scales: torch.Tensor) -> torch.Tensor:
@@ -63,7 +70,7 @@ def _softcap(x, cap):
     return cap * torch.tanh(x / cap)
 
 
-def _reference(x, routing, plan, w13, w2, adapters, token_slots):
+def _reference(config, x, routing, plan, w13, w2, adapters, token_slots):
     """fp32 expert output from the routing ``route`` chose: each routed (token, expert) row through the dequantized
     weights, with both GEMMs' inputs rounded to MXFP8 as the kernels round them, and each token's slot's LoRA deltas
     over the bf16 ones."""
@@ -72,7 +79,7 @@ def _reference(x, routing, plan, w13, w2, adapters, token_slots):
     x_q = _dequantize(x_values, x_scales)
     flat = (src2dst >= 0).nonzero().squeeze(1)
     rows = src2dst[flat].long()
-    tokens = flat // CONFIG.num_experts_per_tok
+    tokens = flat // config.num_experts_per_tok
     experts = tiles[rows // plan.tile].long()
     out = torch.zeros(x.shape, dtype=torch.float32, device=x.device)
     for expert in experts.unique().tolist():
@@ -84,7 +91,7 @@ def _reference(x, routing, plan, w13, w2, adapters, token_slots):
             on = slots == slot
             gate_up[on] += (x[token[on]].float() @ lora.a13[expert].float().T) @ lora.b13[expert].float().T
         gate, up = gate_up[:, 0::2], gate_up[:, 1::2]
-        act = _softcap(gate, CONFIG.mlp_gate_softcap) * torch.sigmoid(gate) * _softcap(up, CONFIG.mlp_up_softcap)
+        act = _softcap(gate, config.mlp_gate_softcap) * torch.sigmoid(gate) * _softcap(up, config.mlp_up_softcap)
         act = (act * gammas[rows[pick]][:, None]).bfloat16()
         down = _dequantize(*mxfp8_quantize(act)) @ w2[expert].T
         act = act.float()
@@ -128,10 +135,10 @@ def _wrapper(gate, experts, adapters, token_slots) -> Inkling2MoEWithLoRA:
     return layer
 
 
-def _bench(gate, experts, layer, token_slots) -> None:
+def _bench(config, gate, experts, layer, token_slots) -> None:
     """Median expert-forward time without and with the adapters, per batch size."""
     for tokens in (8, 256, 2048, 8192):
-        x = torch.randn(tokens, CONFIG.hidden_size, device="cuda", dtype=torch.bfloat16)
+        x = torch.randn(tokens, config.hidden_size, device="cuda", dtype=torch.bfloat16)
         layer.set_mapping(types.SimpleNamespace(_token_lora_indices=token_slots[:tokens]))
         times = {}
         for name, lora in (("base", None), ("lora", layer)):
@@ -150,16 +157,15 @@ def _bench(gate, experts, layer, token_slots) -> None:
         print(f"T={tokens}: base {times['base']:.3f} ms, with LoRA {times['lora']:.3f} ms (+{overhead:.0%})")  # noqa: T201
 
 
-def main() -> None:
-    os.environ.setdefault("MASTER_ADDR", "127.0.0.1")
-    init_distributed_environment(world_size=1, rank=0, distributed_init_method="tcp://127.0.0.1:29571", local_rank=0)
-    initialize_model_parallel(1)
+def _check_release(release: str, config: types.SimpleNamespace) -> list[str]:
+    """What fails at one release's expert shapes, each batch and adapter case printed as it runs."""
     torch.manual_seed(0)
     device = torch.device("cuda")
-    hidden, inter, num_experts = CONFIG.hidden_size, CONFIG.intermediate_size, CONFIG.n_routed_experts
+    hidden, inter, num_experts = config.hidden_size, config.intermediate_size, config.n_routed_experts
+    print(f"{release}: hidden {hidden}, expert width {inter}, {num_experts} experts")  # noqa: T201
     with torch.device(device):
-        gate = Inkling2Gate(CONFIG)
-        experts = Inkling2Experts(CONFIG, "mxfp8")
+        gate = Inkling2Gate(config)
+        experts = Inkling2Experts(config, "mxfp8")
     gate.weight.data.normal_(0, 0.02)
     gate.bias.data.zero_()
     dense = {}
@@ -192,12 +198,12 @@ def main() -> None:
     for tokens in TOKENS:
         x = torch.randn(tokens, hidden, device=device, dtype=torch.bfloat16)
         base, routing, plan = _forward(x, gate, experts, None)
-        base_ref = _reference(x, routing, plan, dense["w13"], dense["w2"], [], None)
+        base_ref = _reference(config, x, routing, plan, dense["w13"], dense["w2"], [], None)
         print(f"T={tokens} tile={plan.tile}: base vs reference {_relative_error(base, base_ref):.4f}")  # noqa: T201
         for name, adapters in cases.items():
             layer = _wrapper(gate, experts, adapters, token_slots[:tokens])
             got, routing, plan = _forward(x, gate, experts, layer)
-            want = _reference(x, routing, plan, dense["w13"], dense["w2"], adapters, token_slots[:tokens])
+            want = _reference(config, x, routing, plan, dense["w13"], dense["w2"], adapters, token_slots[:tokens])
             error = _relative_error(got, want)
             share = ((want - base_ref).norm() / base_ref.norm()).item()
             delta_error = _relative_error(got - base, want - base_ref)
@@ -205,12 +211,22 @@ def main() -> None:
                 f"  {name}: delta {share:.3f} of the output; output error {error:.4f}, delta error {delta_error:.4f}"
             )
             if error > TOLERANCE or share < 0.05:
-                failures.append(f"T={tokens} {name}: output error {error:.4f}, delta share {share:.4f}")
+                failures.append(f"{release} T={tokens} {name}: output error {error:.4f}, delta share {share:.4f}")
+    if "--bench" in sys.argv and not failures:
+        _bench(config, gate, experts, _wrapper(gate, experts, cases["both"], token_slots), token_slots)
+    return failures
+
+
+def main() -> None:
+    os.environ.setdefault("MASTER_ADDR", "127.0.0.1")
+    init_distributed_environment(world_size=1, rank=0, distributed_init_method="tcp://127.0.0.1:29571", local_rank=0)
+    initialize_model_parallel(1)
+    failures = [
+        failure for release, shapes in EXPERT_SHAPES.items() for failure in _check_release(release, _config(shapes))
+    ]
     if failures:
         raise SystemExit("FAIL: " + "; ".join(failures))
     print("RESULT: PASS")  # noqa: T201
-    if "--bench" in sys.argv:
-        _bench(gate, experts, _wrapper(gate, experts, cases["both"], token_slots), token_slots)
 
 
 if __name__ == "__main__":

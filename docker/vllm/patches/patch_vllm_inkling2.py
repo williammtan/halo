@@ -199,7 +199,8 @@ def situ(
     uninitialized."""
     routed, num_routed = rows
     n = x.shape[1] // 2
-    block = 256
+    # swiglu_quantize's head block: Inkling-2-Mini's width, 1152, is no multiple of 256.
+    block = 256 if n % 256 == 0 else 128
     assert n % block == 0
     out = x.new_empty(x.shape[0], n)
     _situ_rows_kernel[(min(routed.numel(), 16384), n // block)](

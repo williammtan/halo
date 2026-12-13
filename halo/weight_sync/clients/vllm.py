@@ -114,7 +114,8 @@ class VLLMWeightSyncClient(WeightSyncClientBase):
         *INKLING2_ATTENTION_LINEARS,
     )
     # Inkling 2's quantized experts take an adapter with Halo's source patch (docker/vllm/patches/patch_vllm_inkling2.py).
-    ADAPTER_EXPERT_MODEL_TYPES = frozenset(INKLING2.model_types)
+    # Mini's looped layers are the engine's Inkling 2 layers, so each pass runs the same patched expert layer.
+    ADAPTER_EXPERT_MODEL_TYPES = frozenset((*INKLING2.model_types, *INKLING2_LOOP.model_types))
     UNSERVABLE_MODEL_TYPES = {
         "zaya": f"{ENGINE_RELEASE} ships no Zaya implementation (agent-docs/models/zaya.md)",
         "mistral4": (

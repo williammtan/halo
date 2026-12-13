@@ -253,7 +253,7 @@ one server and has no such field. Both engines take the join's `rank_offset` and
 into the weights. SGLang takes each version in the request body or from `rollout_adapter_dir`, a directory the trainer
 and every server mount at the same path. vLLM loads it only from `rollout_adapter_dir` and serves an adapter only for
 Inkling 2 and Inkling-2-Mini (`adapter_sync_backends` on the family spec), on the shared Inkling 2 image.
-Mini takes attention adapters only. Its [3- and 16-step single-B200 integration runs](../models/inkling2.md#inkling-2-mini) passed.
+Mini's attention adapters passed [3- and 16-step single-B200 integration runs](../models/inkling2.md#inkling-2-mini); its expert adapters have served as a saved adapter and have not run through a sync.
 
 - **First sync.** The base goes out as above, adapters left out (`fold_adapters=False`), then the adapter loads. A
   restarted trainer first retires the `halo-adapter-*` versions its predecessor left on the engines and removes every
@@ -283,8 +283,8 @@ Mini takes attention adapters only. Its [3- and 16-step single-B200 integration 
   round keep the version they started on. A request with no version published raises, since the engine would serve the
   base. The `isr_engine_reference` re-score names the newest version the same way.
 - **Base no push carries.** A family whose `weight_sync_refusal` is set is never pushed, and runs only on a backend
-  its spec lists in `adapter_sync_backends`: Inkling 2 (frozen NVFP4/MXFP8 experts; attention LoRA, with or without expert LoRA)
-  and Mini (attention LoRA only) on vLLM.
+  its spec lists in `adapter_sync_backends`: Inkling 2 (frozen NVFP4/MXFP8 experts) and Mini on vLLM,
+  each with attention LoRA and with or without expert LoRA.
   Every server must serve the trainer's launch base from the start, by the match under **Restart**; the preflight
   skips its quantization and MoE-runner checks, and the trainer forms no weight-sync group. A server that serves
   another base fails the sync.
@@ -337,9 +337,9 @@ Refused at construction, with the reason in the message:
 - vLLM for any family but Inkling 2 and Mini, vLLM without `rollout_adapter_dir`, and a
   `weight_sync_refusal` family on a backend outside its `adapter_sync_backends`
 - `routing_replay: rollout`, a `model_name` that is unset or holds a colon, QLoRA, TP, PP and CP
-- native expert LoRA, which only `halo:vllm-0.34.0rc1.dev1133` serves, on Inkling 2's experts at the attention adapters'
-  rank and scaling ([Inkling 2](../models/inkling2.md#rollouts))
-- Mini's expert and loop message-gate adapters ([Mini](../models/inkling2.md#inkling-2-mini))
+- native expert LoRA, which only `halo:vllm-0.34.0rc1.dev1133` serves, on Inkling 2's and Mini's experts at the attention
+  adapters' rank and scaling ([Inkling 2](../models/inkling2.md#rollouts))
+- Mini's loop message-gate adapters ([Mini](../models/inkling2.md#inkling-2-mini))
 - a LoRA variant (DoRA and every other `LoraConfig` field PEFT tags as one), `lora_bias`, `modules_to_save`,
   `rank_pattern` and `alpha_pattern`
 - a grown vocabulary, any trainable parameter that is not an adapter, and adapters not in bf16
@@ -793,7 +793,7 @@ The same Dockerfile builds a second tag, `halo:vllm-0.34.0rc1.dev1133` (`make bu
 ([Rollout server images](docker.md#rollout-server-images)). It adds Inkling 2's source edits
 (`docker/vllm/patches/patch_vllm_inkling2.py`: its `config.json` as the release ships it, LoRA on its
 SM100-family Blackwell NVFP4/MXFP8 experts; other expert backends refuse LoRA) and sets `VLLM_ALLOW_RUNTIME_LORA_UPDATING=True`; it carries no split
-top-p guard and no runner pin. The same image admits Mini's attention adapters ([Mini](../models/inkling2.md#inkling-2-mini));
+top-p guard and no runner pin. The same image serves Mini's attention and expert adapters ([Mini](../models/inkling2.md#inkling-2-mini));
 families outside Inkling 2 and Mini are served from `halo:vllm-0.32.0`.
 
 The client takes a server as Halo's image where its identity row names the engine build one of the two tags

@@ -1449,18 +1449,9 @@ class _ExpertLoraLayer:
     [
         ("inkling2_text", VLLMWeightSyncClient, 2.0, None),
         ("inkling2_text", VLLMWeightSyncClient, 1.0, "another rank or scaling"),
-        (
-            "inkling2_loop_text",
-            VLLMWeightSyncClient,
-            2.0,
-            f"{VLLMWeightSyncClient.INKLING2_IMAGE.tag} serves no routed-expert adapter",
-        ),
-        (
-            "inkling2_loop",
-            VLLMWeightSyncClient,
-            2.0,
-            f"{VLLMWeightSyncClient.INKLING2_IMAGE.tag} serves no routed-expert adapter",
-        ),
+        ("inkling2_loop_text", VLLMWeightSyncClient, 2.0, None),
+        ("inkling2_loop", VLLMWeightSyncClient, 2.0, None),
+        ("inkling2_loop", VLLMWeightSyncClient, 1.0, "another rank or scaling"),
         (
             "inkling2_text",
             SGLangWeightSyncClient,
@@ -1471,8 +1462,8 @@ class _ExpertLoraLayer:
     ],
 )
 def test_native_expert_lora_is_served_only_where_the_engine_takes_it(family, client_cls, scaling, reason, monkeypatch):
-    """vLLM's Inkling 2 experts take an adapter (with Halo's source patch); one config carries every module's rank. A
-    refusal names the server the model needs, as the module refusal does."""
+    """vLLM's Inkling 2 experts, Mini's too, take an adapter (with Halo's source patch); one config carries every
+    module's rank. A refusal names the server the model needs, as the module refusal does."""
     model = _inkling2_peft(family, _attention_targets(family, ("q_proj", "o_proj")))
     monkeypatch.setattr(adapter_sync, "expert_lora_layers", lambda _: [("mlp", _ExpertLoraLayer(scaling))])
     reasons = adapter_sync._unadaptable_reasons(model, _NO_PARALLELISM, client_cls)
@@ -1502,11 +1493,21 @@ def test_an_unservable_adapted_module_names_the_server_the_model_needs(family, c
     assert any(f"is not one {server} serves" in each for each in reasons), reasons
 
 
-def test_expert_adapters_reach_vllm_per_expert_with_gate_and_up_interleaved():
+# Layer 3 of the tiny Mini is a looped layer: its three passes share one expert bank, so one release path.
+@pytest.mark.parametrize(
+    ("family", "index"),
+    [("inkling2", 0), ("inkling2_loop", 3), ("inkling2_loop_text", 3)],
+    ids=["small", "mini-composite-looped-layer", "mini-text-looped-layer"],
+)
+def test_expert_adapters_reach_vllm_per_expert_with_gate_and_up_interleaved(family, index):
     """Halo's grouped ``[E, in, r]`` / ``[E, r, out]`` adapters become vLLM's ``[E, r, in]`` / ``[E, out, r]`` on
     ``w13_weight`` / ``w2_weight`` under the release's layer path, the w13 B rows alternating gate and up."""
-    model = tiny_family_model(TINY_MOE_VLM_FAMILIES["inkling2"])
-    layer = next(name for name, _ in model.named_modules() if name.endswith("layers.0.mlp"))
+    model = tiny_family_model(TINY_MOE_FAMILIES.get(family) or TINY_MOE_VLM_FAMILIES[family])
+    layer = next(
+        name
+        for name, module in model.named_modules()
+        if name.endswith(f"layers.{index}.mlp") and hasattr(module, "experts")
+    )
     experts, hidden, width, rank = 4, 8, 6, 2
     gate_up_a, gate_up_b = torch.randn(experts, hidden, rank), torch.randn(experts, rank, 2 * width)
     down_a, down_b = torch.randn(experts, width, rank), torch.randn(experts, rank, hidden)
@@ -1519,7 +1520,7 @@ def test_expert_adapters_reach_vllm_per_expert_with_gate_and_up_interleaved():
 
     engine = adapter_sync._engine_expert_adapters(model, gathered)
 
-    prefix = f"{PEFT_BASE_MODEL_PREFIX}model.llm.layers.0.mlp.experts"
+    prefix = f"{PEFT_BASE_MODEL_PREFIX}model.llm.layers.{index}.mlp.experts"
     assert engine.keys() == {
         f"{prefix}.{weight}.lora_{side}.weight" for weight in ("w13_weight", "w2_weight") for side in "AB"
     }

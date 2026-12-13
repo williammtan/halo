@@ -114,8 +114,17 @@ def _published_by_adapter_sync(peft_model, adapter_dir: Path) -> Path:
         (_INKLING2, _SPEC, _ATTENTION),
         (TINY_MOE_VLM_FAMILIES["inkling2_loop"], None, _ATTENTION),
         (TINY_MOE_FAMILIES["inkling2_loop_text"], None, _ATTENTION.replace("language_model", "model")),
+        (TINY_MOE_VLM_FAMILIES["inkling2_loop"], _SPEC, _ATTENTION),
+        (TINY_MOE_FAMILIES["inkling2_loop_text"], _SPEC, _ATTENTION.replace("language_model", "model")),
     ],
-    ids=["attention", "attention+experts", "mini-composite", "mini-text"],
+    ids=[
+        "attention",
+        "attention+experts",
+        "mini-composite",
+        "mini-text",
+        "mini-composite+experts",
+        "mini-text+experts",
+    ],
 )
 def test_the_export_of_a_saved_adapter_is_what_adapter_sync_publishes(tmp_path, family, experts, targets):
     peft_model = _trained(tmp_path / "base", experts=experts, family=family, targets=targets)
@@ -178,8 +187,6 @@ def _saved_mixed(tmp_path: Path, family: TinyFamily = _INKLING2) -> Path:
     [
         (TINY_MOE_FAMILIES["gpt_oss"], "sglang", {}, "serves no routed-expert adapter on this model"),
         (TINY_MOE_FAMILIES["qwen3_moe"], "sglang", {}, "serves no routed-expert adapter on this model"),
-        (TINY_MOE_FAMILIES["inkling2_loop_text"], "vllm", {}, "serves no routed-expert adapter on this model"),
-        (TINY_MOE_VLM_FAMILIES["inkling2_loop"], "vllm", {}, "serves no routed-expert adapter on this model"),
         (_INKLING2, "vllm", {EXPERT_LORA_CONFIG_KEY: {"lora_alpha": _RANK}}, "another rank or scaling than the"),
         (
             _INKLING2,
@@ -195,8 +202,6 @@ def _saved_mixed(tmp_path: Path, family: TinyFamily = _INKLING2) -> Path:
     ids=[
         "sglang-experts",
         "sglang-experts-the-base-fuses",
-        "mini-text-experts",
-        "mini-composite-experts",
         "expert-scaling",
         "expert-rank",
         "dora",
