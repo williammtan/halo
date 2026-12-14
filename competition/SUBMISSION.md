@@ -43,7 +43,7 @@ Two B200s on Modal, about 45 minutes for one seed; `--pair --split` scores the b
 ## Limits
 
 - On our servers most of the base model's episodes end without a design, because one turn reaches the token limit while it is still reasoning. Through OpenRouter, at the same 65,536 tokens and the provider's default effort, the base model scored 0.137; what makes the difference was not established.
-- GRPO is not separated from SFT. The pass the checkpoint was chosen on, 0.299, lies just above the range of the three seeds.
+- GRPO is not separated from SFT. On the same three seeds and settings the SFT adapter scored 0.313, 0.185 and 0.279, a mean of 0.259 against 0.269 for the submitted GRPO save. The pass the checkpoint was chosen on, 0.299, lies just above the range of the three seeds.
 - The commands are Modal launchers. They do not run on the base commit and have no single-node path.
 - The launchers install one patch at start-up that is not part of Halo: `training/sft/sft_files/deferred_messages.py`.
 - Serving the adapter needs Halo's vLLM Inkling 2 image on a B200 or B300.

@@ -93,6 +93,9 @@ result:
     - {label: "matched pair, 65,536 tokens per turn, seed 1", baseline: 0.000, value: 0.241}
     - {label: "matched pair, 65,536 tokens per turn, seed 2", baseline: 0.000, value: 0.294}
     - {label: "matched pair, 65,536 tokens per turn, seed 3", baseline: 0.054, value: 0.272}
+    - {label: "SFT step 100 against the base model of the same seed, 65,536 tokens per turn, seed 1", baseline: 0.000, value: 0.313}
+    - {label: "SFT step 100 against the base model of the same seed, 65,536 tokens per turn, seed 2", baseline: 0.000, value: 0.185}
+    - {label: "SFT step 100 against the base model of the same seed, 65,536 tokens per turn, seed 3", baseline: 0.054, value: 0.279}
     - {label: "matched pair, 32,768 tokens per turn, seed 1", baseline: 0.033, value: 0.206}
     - {label: "matched pair, 32,768 tokens per turn, seed 2", baseline: 0.036, value: 0.281}
     - {label: "matched pair, 32,768 tokens per turn, seed 3", baseline: 0.023, value: 0.251}
@@ -186,7 +189,7 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: ["competition/openrocket/results/pairs-65536", "competition/openrocket/results/pairs", "competition/openrocket/results/mmlu"]       # paths with logs, traces or profiles
+artifacts: ["competition/openrocket/results/pairs-65536", "competition/openrocket/results/sft-65536", "competition/openrocket/results/pairs", "competition/openrocket/results/mmlu"]       # paths with logs, traces or profiles
 agents:
   - {name: "Claude Code", model: "claude-fable-5-2"}
 # coding agents used: - {name: "Claude Code", model: "..."}
@@ -210,8 +213,9 @@ limitations: >-
   On our servers most of the base model's episodes end without a design, because one turn reaches the token
   limit while it is still reasoning (18, 18 and 13 of 25 at 65,536 tokens). Through OpenRouter on Dec 6, at
   the same 65,536 tokens and the provider's default effort, the base model scored 0.137 with one such
-  episode; what makes the difference was not established. GRPO is not separated from SFT: single passes gave 0.270 for
-  SFT step 100 and 0.243 to 0.299 for the GRPO saves. Serving the adapter needs Halo's vLLM Inkling 2
+  episode; what makes the difference was not established. GRPO is not separated from SFT: on the same three seeds and
+  settings the SFT adapter scored 0.313, 0.185 and 0.279 (mean 0.259) against 0.241, 0.294 and 0.272 (mean
+  0.269) for the submitted GRPO save. Serving the adapter needs Halo's vLLM Inkling 2
   image on a B200 or B300. The script that picked the 800 SFT rows was not saved; the rule and the chosen rows
   are in competition/openrocket/data/gen-v2-train2k. Whether the seed-3 GRPO briefs overlap the 100 validation
   briefs was not checked; none overlaps the 25 eval briefs.
