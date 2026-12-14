@@ -19,20 +19,20 @@ Inkling-2-Mini learns to design a rocket from a contest brief: it looks up parts
 
 ## Result
 
-Mean Quality over the 25 tier 1 briefs, a score from 0 to 1: 0.137 for the base model, 0.299 for the submitted model. Quality is 0 unless the design is legal and safe, then falls in a straight line from 1 at the target altitude to 0 at a 30% miss.
+Mean Quality over the 25 tier 1 briefs, a score from 0 to 1: 0.031 for the base model, 0.246 for the submitted model, each the mean of three matched pairs. Quality is 0 unless the design is legal and safe, then falls in a straight line from 1 at the target altitude to 0 at a 30% miss.
 
-- Conditions: 25 briefs, one episode each, temperature 0.7, top-p 0.95, training seed 42, one pass per side. Ours ran on Halo's vLLM Inkling 2 image on one B200 with 32,768 tokens per turn and no episode cap. The baseline ran through OpenRouter (DeepInfra, fp4) at the provider's limits, so the two sides differ in server and limits.
-- SFT step 100, the adapter GRPO started from: 0.270.
+- Conditions: sampling seeds 1, 2 and 3. In each pair one vLLM server on one B200 holds the base model and the adapter, and both run the same 25 briefs at the same time with the same seed: one episode per brief, temperature 0.7, top-p 0.95, 32,768 tokens per turn, no episode token cap, 60 minutes per episode.
+- Per seed, base then ours: 0.033 and 0.206; 0.036 and 0.281; 0.023 and 0.251.
+- Checkpoint selected among seven saves scored on the eval set; one pass each. Those single passes are listed under `result.points` in the manifest: 0.270 for SFT step 100 and 0.299 for GRPO step 55, beside 0.137 for the base model through OpenRouter at the provider's limits.
 - Tight limits (16,384 tokens per turn, 61,384 per episode) on an H200: SFT step 100 0.206, GRPO step 55 0.266.
-- Checkpoint selected among seven saves scored on the eval set; one pass each. The other saves are listed under `result.points` in the manifest.
 
 ## How to reproduce
 
 ```bash
-cd competition/openrocket/training/sft_eval && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run sft_eval.py --run grpo-0f251d --step 55 --workers 25 --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-55
+cd competition/openrocket/training/sft_eval && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run sft_eval.py --run grpo-0f251d --step 55 --workers 25 --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-55 --pair --seed 1 --episode-timeout 3600
 ```
 
-One B200 on Modal, about 35 minutes. The launcher needs the adapter on its Modal volume at the `--checkpoint-dir` path. [The folder's README](openrocket/README.md) has the SFT and GRPO commands and what a clean checkout needs.
+One B200 on Modal, about 60 minutes for one seed; `--pair` scores the base model on the same server. The logs and episodes of the three pairs are in [results](openrocket/results/README.md). The launcher needs the adapter on its Modal volume at the `--checkpoint-dir` path. [The folder's README](openrocket/README.md) has the SFT and GRPO commands and what a clean checkout needs.
 
 ## What it builds on
 
@@ -41,7 +41,8 @@ One B200 on Modal, about 35 minutes. The launcher needs the adapter on its Modal
 
 ## Limits
 
-- One eval pass per model, not three. With 25 briefs, a difference under about 0.07 to 0.10 in mean Quality is noise.
+- Under these limits most of the base model's episodes end without a design, because one turn reaches the 32,768-token limit while it is still reasoning. Through OpenRouter at the provider's limits the base model scored 0.137.
+- GRPO is not separated from SFT: the single passes of the SFT adapter and of the GRPO saves lie within the spread of the three seeds.
 - The commands are Modal launchers. They do not run on the base commit and have no single-node path.
 - The launchers install one patch at start-up that is not part of Halo: `training/sft/sft_files/deferred_messages.py`.
 - Serving the adapter needs Halo's vLLM Inkling 2 image on a B200 or B300.

@@ -13,6 +13,7 @@ Run from this directory, with HALO_DIR set to a Halo checkout that has halo_patc
     python drive.py eval RUN/STEP                 # score a checkpoint and the base model on every brief
 """
 
+import contextlib
 import hashlib
 import json
 import os
@@ -403,7 +404,7 @@ ENV_KWARGS = {
 
 
 @app.function(
-    image=trainer_image, cpu=16, memory=65536, volumes={"/mnt/halo": models, ADAPTERS: adapters}, timeout=10800,
+    image=trainer_image, cpu=32, memory=131072, volumes={"/mnt/halo": models, ADAPTERS: adapters}, timeout=10800,
     nonpreemptible=True,
 )
 def evaluate_sft(
@@ -418,6 +419,9 @@ def evaluate_sft(
     checkpoint_dir: str = "",
     effort: str = "",
     request_timeout: int = 900,
+    pair: bool = False,
+    seed: int = -1,
+    episode_timeout: int = 7200,
 ) -> dict:
     """Score an SFT run's checkpoint on every tier-1 brief, one episode each, served as an adapter on one GPU.
 
@@ -438,22 +442,27 @@ def evaluate_sft(
             return {"error": "the adapter export failed", "tail": (export.stdout + export.stderr).splitlines()[-25:]}
         adapters.commit()
 
-    def command(endpoint: str, count: int, target: pathlib.Path) -> list[str]:
+    def command(endpoint: str, count: int, target: pathlib.Path, model: str = name) -> list[str]:
         return [
             "python", "-c", _EVALUATE, "--env_type", "openrocket_competition", "--dataset", DATASET, "--split", "test",
-            "--base_url", f"{endpoint}/v1", "--model", name, "--num_examples", str(count),
+            "--base_url", f"{endpoint}/v1", "--model", model, "--num_examples", str(count),
             "--num_samples", "1", "--max_workers", str(workers), "--max_tokens", str(max_tokens),
-            "--request_timeout", str(request_timeout), "--episode_timeout", "7200", "--temperature", "0.7", "--top_p", "0.95",
+            "--request_timeout", str(request_timeout), "--episode_timeout", str(episode_timeout), "--temperature", "0.7", "--top_p", "0.95",
             "--success_threshold", "0.85", "--env_kwargs", json.dumps(ENV_KWARGS), "--save_reasoning",
             "--output_path", f"{target}.json", "--save_trajectories", f"{target}.jsonl",
         ]  # fmt: skip
 
+    # One sampling seed on every request of the run, so the base model and the adapter draw under the same seed.
+    seeded = {"HALO_EVAL_EXTRA_BODY": json.dumps({"seed": seed})} if seed >= 0 else {}
     if check:
         with tempfile.TemporaryDirectory() as scratch:
             dry = subprocess.run(
                 command("http://127.0.0.1:9", 1, pathlib.Path(scratch) / "check"),
                 cwd="/workspace", capture_output=True, text=True, check=False, timeout=900,
-                env={**os.environ, "ROCKET_EVAL_TEMPLATE_KWARGS": json.dumps({"reasoning_effort": float(effort)} if effort else {})},
+                env={
+                    **os.environ, **seeded,
+                    "ROCKET_EVAL_TEMPLATE_KWARGS": json.dumps({"reasoning_effort": float(effort)} if effort else {}),
+                },  # fmt: skip
             )  # fmt: skip
         return {
             "adapter": sorted(path.name for path in exported.iterdir()),
@@ -511,15 +520,21 @@ def evaluate_sft(
         evaluation = time.strftime("sft-eval-%m%d-%H%M%S-") + secrets.token_hex(3)
         output = pathlib.Path(RUNS) / evaluation
         output.mkdir(parents=True)
-        with (output / "trained.log").open("w") as log:
-            process = subprocess.Popen(
-                command(base_url, rows, output / "trained"), cwd="/workspace", stdout=log, stderr=subprocess.STDOUT,
-                env={**os.environ, "ROCKET_EVAL_TEMPLATE_KWARGS": json.dumps(template_kwargs)},
-            )  # fmt: skip
-            while process.poll() is None:
+        environment = {**os.environ, **seeded, "ROCKET_EVAL_TEMPLATE_KWARGS": json.dumps(template_kwargs)}
+        # A pair scores the base model beside the adapter: same server, same seed, at the same time.
+        sides = {"trained": name, **({"base": base} if pair else {})}
+        with contextlib.ExitStack() as stack:
+            processes = {
+                side: subprocess.Popen(
+                    command(base_url, rows, output / side, model), cwd="/workspace", env=environment,
+                    stdout=stack.enter_context((output / f"{side}.log").open("w")), stderr=subprocess.STDOUT,
+                )  # fmt: skip
+                for side, model in sides.items()
+            }
+            while any(process.poll() is None for process in processes.values()):
                 time.sleep(60)
                 models.commit()
-            returncode = process.returncode
+            returncode = max(abs(process.returncode) for process in processes.values())
         lines = (output / "trained.log").read_text().splitlines()
         trajectories = output / "trained.jsonl"
         result = {
@@ -532,12 +547,18 @@ def evaluate_sft(
             "settings": {
                 "workers": workers, "max_model_len": max_model_len, "max_tokens": max_tokens,
                 "request_timeout": request_timeout, "effort_line": effort_line,
-                "template_kwargs": template_kwargs, **ENV_KWARGS,
+                "template_kwargs": template_kwargs, "seed": seed, "episode_timeout": episode_timeout,
+                "pair": pair, **ENV_KWARGS,
             },  # fmt: skip
             "probe_tokens_differing": sum(a != b for a, b in zip(probes[base], probes[name], strict=False)),
             "returncode": returncode,
             "overall": [line[:400] for line in lines if "overall" in line][-3:],
             **(_episode_summary(trajectories) if trajectories.is_file() else {}),
+            **(
+                {"base": _episode_summary(output / "base.jsonl")}
+                if pair and (output / "base.jsonl").is_file()
+                else {}
+            ),
             "tail": [line[:300] for line in lines[-30:]] if returncode else [],
             "seconds": round(time.monotonic() - started),
         }
@@ -562,11 +583,18 @@ def main(
     checkpoint_dir: str = "",
     effort: str = "",
     request_timeout: int = 900,
+    pair: bool = False,
+    seed: int = -1,
+    episode_timeout: int = 7200,
 ) -> None:
     result = evaluate_sft.remote(
-        run, step, workers, max_model_len, max_tokens, rank, rows, check, checkpoint_dir, effort, request_timeout
-    )
+        run, step, workers, max_model_len, max_tokens, rank, rows, check, checkpoint_dir, effort, request_timeout,
+        pair, seed, episode_timeout,
+    )  # fmt: skip
+    base_rows = (result.get("base") or {}).pop("rows", [])
     rows_out = result.pop("rows", [])
     print(json.dumps(result, indent=1))
     for row in rows_out:
         print(row)
+    for row in base_rows:
+        print("BASE", row)
