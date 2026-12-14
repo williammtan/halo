@@ -32,7 +32,7 @@ The SFT step 100 adapter, which GRPO started from, on seeds 1, 2 and 3 with the 
 |---|---|---|---|---|
 | 1 | 0.313 | 16 | 0.241 | 15 |
 | 2 | 0.185 | 11 | 0.294 | 16 |
-| 3 | 0.279 | 13 | 0.272 | 13 |
+| 3 | 0.278 | 13 | 0.272 | 13 |
 | Mean | 0.259 | 13.3 | 0.269 | 14.7 |
 
 The two adapters are not separated: each is ahead on one seed by more than the difference of the means.

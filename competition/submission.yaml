@@ -95,7 +95,7 @@ result:
     - {label: "matched pair, 65,536 tokens per turn, seed 3", baseline: 0.054, value: 0.272}
     - {label: "SFT step 100 against the base model of the same seed, 65,536 tokens per turn, seed 1", baseline: 0.000, value: 0.313}
     - {label: "SFT step 100 against the base model of the same seed, 65,536 tokens per turn, seed 2", baseline: 0.000, value: 0.185}
-    - {label: "SFT step 100 against the base model of the same seed, 65,536 tokens per turn, seed 3", baseline: 0.054, value: 0.279}
+    - {label: "SFT step 100 against the base model of the same seed, 65,536 tokens per turn, seed 3", baseline: 0.054, value: 0.278}
     - {label: "matched pair, 32,768 tokens per turn, seed 1", baseline: 0.033, value: 0.206}
     - {label: "matched pair, 32,768 tokens per turn, seed 2", baseline: 0.036, value: 0.281}
     - {label: "matched pair, 32,768 tokens per turn, seed 3", baseline: 0.023, value: 0.251}
@@ -184,7 +184,7 @@ trajectories: ["https://huggingface.co/datasets/williamhtan/openrocket-halo-traj
 builds_on:
   - "https://github.com/whitecircle/halo/pull/363 by chasemetoyer, merged on Halo's main: the Inkling 2 vLLM image update, cherry-picked"
   - "https://github.com/whitecircle/halo/pull/407 by chasemetoyer, open: Inkling-2-Mini attention adapter sync with vLLM, cherry-picked"
-writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
+writeup: "https://huggingface.co/spaces/gilad124/openrocket-halo"         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
@@ -214,7 +214,7 @@ limitations: >-
   limit while it is still reasoning (18, 18 and 13 of 25 at 65,536 tokens). Through OpenRouter on Dec 6, at
   the same 65,536 tokens and the provider's default effort, the base model scored 0.137 with one such
   episode; what makes the difference was not established. GRPO is not separated from SFT: on the same three seeds and
-  settings the SFT adapter scored 0.313, 0.185 and 0.279 (mean 0.259) against 0.241, 0.294 and 0.272 (mean
+  settings the SFT adapter scored 0.313, 0.185 and 0.278 (mean 0.259) against 0.241, 0.294 and 0.272 (mean
   0.269) for the submitted GRPO save. Serving the adapter needs Halo's vLLM Inkling 2
   image on a B200 or B300. The script that picked the 800 SFT rows was not saved; the rule and the chosen rows
   are in competition/openrocket/data/gen-v2-train2k. Whether the seed-3 GRPO briefs overlap the 100 validation
