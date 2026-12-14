@@ -1,0 +1,560 @@
+{
+ "evaluation": "sft-eval-1214-051314-c35f1f",
+ "files": "/mnt/halo/runs/sft-eval-1214-051314-c35f1f",
+ "run": "grpo-0f251d",
+ "step": 55,
+ "server_run": "1214-050838-8541f3",
+ "server_wait_seconds": 273,
+ "settings": {
+  "workers": 25,
+  "max_model_len": 262144,
+  "max_tokens": 65536,
+  "request_timeout": 2400,
+  "effort_line": "Thinking effort level: 0.9<|end_",
+  "template_kwargs": {},
+  "seed": 2,
+  "episode_timeout": 4200,
+  "pair": true,
+  "split": true,
+  "base_server_run": "1214-050838-8541f3-base",
+  "tokenizer_name": "thinkingmachines/Inkling-2-Mini",
+  "tokenizer_revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "grading_backend": "local",
+  "episode_token_limit": 1048576,
+  "carry_reasoning": true
+ },
+ "probe_tokens_differing": 32,
+ "returncode": 0,
+ "overall": [
+  "overall: n=25  mean_reward=0.486  success@1=0.080  invalid=0  generation_errors=0"
+ ],
+ "episodes": 25,
+ "mean_reward": 0.4862,
+ "mean_quality": 0.2941,
+ "legal_and_safe": 16,
+ "solved": 2,
+ "statuses": {
+  "completed": 16,
+  "unsafe": 6,
+  "illegal": 2,
+  "no_submission": 1
+ },
+ "rows": [
+  {
+   "id": "arc-2027",
+   "reward": 0.4818767634501378,
+   "quality": 0.24163566905951184,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 13170
+  },
+  {
+   "id": "aurc-2026-10000ft",
+   "reward": 0.41009533575167323,
+   "quality": 0.0,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 42681
+  },
+  {
+   "id": "aurc-2026-5000ft",
+   "reward": 0.22307692307692312,
+   "quality": 0.0,
+   "solved": false,
+   "status": "unsafe",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 15799
+  },
+  {
+   "id": "battle-of-the-rockets-target-altitude",
+   "reward": 0.29000000000000004,
+   "quality": 0.0,
+   "solved": false,
+   "status": "unsafe",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 10778
+  },
+  {
+   "id": "euroc-2026-3000m",
+   "reward": 0.9026642943962822,
+   "quality": 0.860948991994689,
+   "solved": true,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 31150
+  },
+  {
+   "id": "fai-s2p-precision-payload",
+   "reward": 0.8040788504464407,
+   "quality": 0.7201126434949154,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 29702
+  },
+  {
+   "id": "far-51025-10000ft",
+   "reward": 0.9292563371767606,
+   "quality": 0.8989376245382296,
+   "solved": true,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 20825
+  },
+  {
+   "id": "far-51025-5000ft",
+   "reward": 0.4146437786372333,
+   "quality": 0.0,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 13174
+  },
+  {
+   "id": "france-rocketry-challenge-2027",
+   "reward": 0.09090909090909091,
+   "quality": 0.0,
+   "solved": false,
+   "status": "illegal",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 38903
+  },
+  {
+   "id": "irec-2027-10k-cots",
+   "reward": 0.2692307692307693,
+   "quality": 0.0,
+   "solved": false,
+   "status": "unsafe",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 32629
+  },
+  {
+   "id": "koshien-2026-final",
+   "reward": 0.7261121896377715,
+   "quality": 0.6087316994825307,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 24101
+  },
+  {
+   "id": "koshien-2026-qualifier-b",
+   "reward": 0.39240116954751647,
+   "quality": 0.0,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 26970
+  },
+  {
+   "id": "koshien-2026-qualifier-c",
+   "reward": 0.8381052385386083,
+   "quality": 0.7687217693408691,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 23810
+  },
+  {
+   "id": "launch-canada-2026-junior",
+   "reward": 0.28297872340425534,
+   "quality": 0.0,
+   "solved": false,
+   "status": "unsafe",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 22798
+  },
+  {
+   "id": "nasa-sl-2027-college",
+   "reward": 0.0,
+   "quality": 0.0,
+   "solved": false,
+   "status": "no_submission",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 94294
+  },
+  {
+   "id": "nasa-sl-2027-high-school",
+   "reward": 0.08888888888888889,
+   "quality": 0.0,
+   "solved": false,
+   "status": "illegal",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 19131
+  },
+  {
+   "id": "nxrs-2026",
+   "reward": 0.7725362270832951,
+   "quality": 0.6750517529761358,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 31139
+  },
+  {
+   "id": "nzra-target-altitude",
+   "reward": 0.43522471130212137,
+   "quality": 0.1135900140383876,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 16040
+  },
+  {
+   "id": "tulsa-one-mile",
+   "reward": 0.3,
+   "quality": 0.0,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 30061
+  },
+  {
+   "id": "ukroc-2027",
+   "reward": 0.8651822861932343,
+   "quality": 0.807403265990335,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 27105
+  },
+  {
+   "id": "ukseds-2026-27",
+   "reward": 0.26315789473684215,
+   "quality": 0.0,
+   "solved": false,
+   "status": "unsafe",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 32995
+  },
+  {
+   "id": "us-precision-altitude-random",
+   "reward": 0.7619491808310187,
+   "quality": 0.6599274011871696,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 12004
+  },
+  {
+   "id": "us-precision-payload-150m",
+   "reward": 0.27142857142857146,
+   "quality": 0.0,
+   "solved": false,
+   "status": "unsafe",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 9946
+  },
+  {
+   "id": "us-precision-payload-egg-300m",
+   "reward": 0.4660694971894347,
+   "quality": 0.177590815294545,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 11525
+  },
+  {
+   "id": "us-precision-payload-two-eggs-500m",
+   "reward": 0.8739528572842337,
+   "quality": 0.8199326532631911,
+   "solved": false,
+   "status": "completed",
+   "stopped": null,
+   "turns": null,
+   "completion_tokens": 12495
+  }
+ ],
+ "base": {
+  "episodes": 25,
+  "mean_reward": 0.0511,
+  "mean_quality": 0.0,
+  "legal_and_safe": 0,
+  "solved": 0,
+  "statuses": {
+   "illegal": 2,
+   "unsafe": 4,
+   "no_submission": 19
+  },
+  "rows": [
+   {
+    "id": "arc-2027",
+    "reward": 0.09230769230769233,
+    "quality": 0.0,
+    "solved": false,
+    "status": "illegal",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 42946
+   },
+   {
+    "id": "aurc-2026-10000ft",
+    "reward": 0.2692307692307693,
+    "quality": 0.0,
+    "solved": false,
+    "status": "unsafe",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 36280
+   },
+   {
+    "id": "aurc-2026-5000ft",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 92789
+   },
+   {
+    "id": "battle-of-the-rockets-target-altitude",
+    "reward": 0.28,
+    "quality": 0.0,
+    "solved": false,
+    "status": "unsafe",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 24973
+   },
+   {
+    "id": "euroc-2026-3000m",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 78674
+   },
+   {
+    "id": "fai-s2p-precision-payload",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 91271
+   },
+   {
+    "id": "far-51025-10000ft",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 78242
+   },
+   {
+    "id": "far-51025-5000ft",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 71073
+   },
+   {
+    "id": "france-rocketry-challenge-2027",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 108590
+   },
+   {
+    "id": "irec-2027-10k-cots",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 99008
+   },
+   {
+    "id": "koshien-2026-final",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 93651
+   },
+   {
+    "id": "koshien-2026-qualifier-b",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 77662
+   },
+   {
+    "id": "koshien-2026-qualifier-c",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 100275
+   },
+   {
+    "id": "launch-canada-2026-junior",
+    "reward": 0.24893617021276596,
+    "quality": 0.0,
+    "solved": false,
+    "status": "unsafe",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 80054
+   },
+   {
+    "id": "nasa-sl-2027-college",
+    "reward": 0.29574468085106387,
+    "quality": 0.0,
+    "solved": false,
+    "status": "unsafe",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 50287
+   },
+   {
+    "id": "nasa-sl-2027-high-school",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 97249
+   },
+   {
+    "id": "nxrs-2026",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 81514
+   },
+   {
+    "id": "nzra-target-altitude",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": null
+   },
+   {
+    "id": "tulsa-one-mile",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 81573
+   },
+   {
+    "id": "ukroc-2027",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 73761
+   },
+   {
+    "id": "ukseds-2026-27",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 118855
+   },
+   {
+    "id": "us-precision-altitude-random",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 97253
+   },
+   {
+    "id": "us-precision-payload-150m",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 84664
+   },
+   {
+    "id": "us-precision-payload-egg-300m",
+    "reward": 0.09166666666666667,
+    "quality": 0.0,
+    "solved": false,
+    "status": "illegal",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 31469
+   },
+   {
+    "id": "us-precision-payload-two-eggs-500m",
+    "reward": 0.0,
+    "quality": 0.0,
+    "solved": false,
+    "status": "no_submission",
+    "stopped": null,
+    "turns": null,
+    "completion_tokens": 79681
+   }
+  ]
+ },
+ "tail": [],
+ "seconds": 2262
+}

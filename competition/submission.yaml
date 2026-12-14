@@ -41,7 +41,7 @@ description: >-
   with Halo's SFT on 800 of Inkling-2-Small's best rollouts (LoRA rank 32 on attention and routed experts),
   then with GRPO from that adapter, 64 episodes per step. The submitted model is the GRPO save after 55 steps.
   In three matched pairs on 25 held-out contest briefs (one server, one seed and the same limits for both
-  sides of a pair) mean Quality is 0.031 for the base model and 0.246 for the submitted model. Checkpoint
+  sides of a pair) mean Quality is 0.018 for the base model and 0.269 for the submitted model. Checkpoint
   selected among seven saves scored on the eval set; one pass each. Halo changes on this branch: Mini's routed-expert
   adapters served through adapter sync, a kernel fix at Mini's expert width, and a fused loss for Inkling 2
   that lets a 73,000-token row train on one B200. Everything else is in competition/openrocket/.
@@ -64,11 +64,11 @@ base_commit: "2e91de0e3aab1387d608845ecc3ec119c7924775"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "cd competition/openrocket/training/sft_eval && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run sft_eval.py --run grpo-0f251d --step 55 --workers 25 --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-55 --pair --seed 1 --episode-timeout 3600"       # ONE command that reproduces your result
+  command: "cd competition/openrocket/training/sft_eval && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run sft_eval.py --run grpo-0f251d --step 55 --workers 25 --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-55 --pair --split --seed 1 --max-tokens 65536 --request-timeout 2400 --episode-timeout 4200"       # ONE command that reproduces your result
   config: "competition/openrocket/training/sft_eval/sft_eval.py"        # path of the configuration it uses, if any
-  gpus: 1           # GPUs it needs, 1 to 8, on one node
+  gpus: 2           # GPUs it needs, 1 to 8, on one node
   hardware: "B200"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: 60     # how long the command takes on that hardware
+  minutes: 45     # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -80,19 +80,22 @@ run:
 result:
   metric: "mean Quality over the 25 tier 1 briefs"        # what you measured, for example "tokens per second per GPU" or "task success"
   unit: "score from 0 to 1"
-  baseline: 0.031    # headline number WITHOUT your change (base commit, or the base model)
-  value: 0.246       # the same WITH it
+  baseline: 0.018    # headline number WITHOUT your change (base commit, or the base model)
+  value: 0.269       # the same WITH it
   repeats: 3     # how many times you measured each side. At least 3.
   seed: 1
-  conditions: "Three matched pairs, sampling seeds 1, 2 and 3 (the command runs one seed; the training seed is 42). In each pair one vLLM server on one B200 (Halo's Inkling 2 image) holds the base model and the adapter, and both run the same 25 briefs at the same time with the same seed on every request: one episode per brief, temperature 0.7, top-p 0.95, 32,768 tokens per turn, no episode token cap, the template's default thinking effort (0.9), reasoning carried between turns, 60 minutes per episode. Checkpoint selected among seven saves scored on the eval set; one pass each. The single passes under result.points keep the baseline measured on Dec 6 through OpenRouter (DeepInfra, fp4, provider limits), 0.137, which is not like for like with them."    # anything else that fixes the measurement
+  conditions: "Three matched pairs, sampling seeds 1, 2 and 3 (the command runs one seed; the training seed is 42). In each pair the base model and the adapter run the same 25 briefs at the same time with the same seed on every request, each side on its own vLLM server of Halo's Inkling 2 image on one B200: one episode per brief, temperature 0.7, top-p 0.95, 65,536 tokens per turn, no episode token cap, the template's default thinking effort (0.9), reasoning carried between turns, 70 minutes per episode. Checkpoint selected among seven saves scored on the eval set; one pass each. A second set of three pairs at 32,768 tokens per turn, both sides on one server, gave 0.031 and 0.246. The single passes under result.points keep the baseline measured on Dec 6 through OpenRouter (DeepInfra, fp4, 65,536 tokens per turn, provider default effort), 0.137, which is not like for like with them."    # anything else that fixes the measurement
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
   points:
-    - {label: "matched pair, seed 1", baseline: 0.033, value: 0.206}
-    - {label: "matched pair, seed 2", baseline: 0.036, value: 0.281}
-    - {label: "matched pair, seed 3", baseline: 0.023, value: 0.251}
+    - {label: "matched pair, 65,536 tokens per turn, seed 1", baseline: 0.000, value: 0.241}
+    - {label: "matched pair, 65,536 tokens per turn, seed 2", baseline: 0.000, value: 0.294}
+    - {label: "matched pair, 65,536 tokens per turn, seed 3", baseline: 0.054, value: 0.272}
+    - {label: "matched pair, 32,768 tokens per turn, seed 1", baseline: 0.033, value: 0.206}
+    - {label: "matched pair, 32,768 tokens per turn, seed 2", baseline: 0.036, value: 0.281}
+    - {label: "matched pair, 32,768 tokens per turn, seed 3", baseline: 0.023, value: 0.251}
     - {label: "single pass, OpenRouter baseline: SFT step 100", baseline: 0.137, value: 0.270}
     - {label: "single pass, OpenRouter baseline: GRPO step 55, the submitted model", baseline: 0.137, value: 0.299}
     - {label: "GRPO step 60", baseline: 0.137, value: 0.279}
@@ -134,7 +137,7 @@ finetune:
   dataset: "https://huggingface.co/datasets/williamhtan/openrocket-rocket-design-training"           # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/openrocket/halo_integration/build_sft_dataset.py"      # path of the code that generated it
   generated_with: ["huggingface router (Prime Intellect): thinkingmachines/Inkling-2-Small", "anthropic: claude-sonnet-5-5"]    # models that generated the data, each as "<service>: <model>"
-  eval_command: "cd competition/openrocket/training/sft_eval && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run sft_eval.py --run grpo-0f251d --step 55 --workers 25 --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-55 --pair --seed 1 --episode-timeout 3600"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_command: "cd competition/openrocket/training/sft_eval && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run sft_eval.py --run grpo-0f251d --step 55 --workers 25 --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-55 --pair --split --seed 1 --max-tokens 65536 --request-timeout 2400 --episode-timeout 4200"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
   eval_data: "competition/openrocket/openrocket_env/data/briefs/tier1"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
@@ -183,7 +186,7 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: ["competition/openrocket/results/pairs", "competition/openrocket/results/mmlu"]       # paths with logs, traces or profiles
+artifacts: ["competition/openrocket/results/pairs-65536", "competition/openrocket/results/pairs", "competition/openrocket/results/mmlu"]       # paths with logs, traces or profiles
 agents:
   - {name: "Claude Code", model: "claude-fable-5-2"}
 # coding agents used: - {name: "Claude Code", model: "..."}
@@ -195,18 +198,19 @@ notes: >-
   need a Modal account with B200 access, the adapter on the launcher's volume (--checkpoint-dir), and Java
   with the OpenRocket 24.12 jar, which the launcher's image downloads. They do not run on the base commit,
   where competition/openrocket/ does not exist, and they have no single-node path. With --pair the eval
-  scores the base model on the same server, so one command measures both sides. A check outside the task
+  scores the base model in the same job, so one command measures both sides. A check outside the task
   is in competition/openrocket/results/mmlu: on 488 MMLU physics questions the adapter scored 94.1% against
   92.2% for the base model (exact McNemar p = 0.078), with no significant change on astronomy or mathematics. The launchers install one
   patch at start-up that is not part of Halo (training/sft/sft_files/deferred_messages.py): it moves
   Inkling 2's message read inside the layer's gradient checkpoint so a 73,000-token row fits.
 # free form: anything else the judges should know
 limitations: >-
-  Three seeds of 25 briefs each: the adapter's mean Quality ranged from 0.206 to 0.281 across seeds, the base
-  model's from 0.023 to 0.036. Checkpoint selected among seven saves scored on the eval set; one pass each.
-  Under these limits most of the base model's episodes end without a design, because one turn reaches the
-  32,768-token limit while it is still reasoning (18, 14 and 17 of 25); through OpenRouter at the provider's
-  limits on Dec 6 the base model scored 0.137. GRPO is not separated from SFT: single passes gave 0.270 for
+  Three seeds of 25 briefs each: the adapter's mean Quality ranged from 0.241 to 0.294 across seeds, the base
+  model's from 0.000 to 0.054. Checkpoint selected among seven saves scored on the eval set; one pass each.
+  On our servers most of the base model's episodes end without a design, because one turn reaches the token
+  limit while it is still reasoning (18, 18 and 13 of 25 at 65,536 tokens). Through OpenRouter on Dec 6, at
+  the same 65,536 tokens and the provider's default effort, the base model scored 0.137 with one such
+  episode; what makes the difference was not established. GRPO is not separated from SFT: single passes gave 0.270 for
   SFT step 100 and 0.243 to 0.299 for the GRPO saves. Serving the adapter needs Halo's vLLM Inkling 2
   image on a B200 or B300. The script that picked the 800 SFT rows was not saved; the rule and the chosen rows
   are in competition/openrocket/data/gen-v2-train2k. Whether the seed-3 GRPO briefs overlap the 100 validation

@@ -1,21 +1,28 @@
 # Measured results
 
-Every number in `competition/submission.yaml` under `result` for the matched pairs comes from these files.
+Every number in `competition/submission.yaml` under `result` for the matched pairs comes from these files. The headline is the 65,536 set.
 
-## `pairs/`: base Inkling-2-Mini against the submitted adapter
+## `pairs-65536/` and `pairs/`: base Inkling-2-Mini against the submitted adapter
 
-Three jobs, one per sampling seed (1, 2, 3). In each job one vLLM server on one B200 holds the base model and the adapter (GRPO step 55) side by side, and both run the same 25 tier 1 briefs at the same time, with the same seed on every request, 32,768 tokens per turn, no episode token cap, temperature 0.7, top-p 0.95, the chat template's default thinking effort and a 60-minute limit per episode.
+Two sets of three jobs, one job per sampling seed (1, 2, 3). In every job the base model and the adapter (GRPO step 55) run the same 25 tier 1 briefs at the same time with the same seed on every request, on vLLM servers of Halo's Inkling 2 image on B200s: one episode per brief, temperature 0.7, top-p 0.95, no episode token cap, the chat template's default thinking effort.
 
-| Seed | Base: mean Quality | Base: legal and safe | Adapter: mean Quality | Adapter: legal and safe |
+| Set | Tokens per turn | Servers per job | Episode time limit | Launched with |
 |---|---|---|---|---|
-| 1 | 0.033 | 3 | 0.206 | 12 |
-| 2 | 0.036 | 1 | 0.281 | 15 |
-| 3 | 0.023 | 2 | 0.251 | 11 |
-| Mean | 0.031 | 2.0 | 0.246 | 12.7 |
+| `pairs-65536/` | 65,536 | 2, one per side | 70 minutes | `sft_eval.py --pair --split --seed N --max-tokens 65536 --request-timeout 2400 --episode-timeout 4200` |
+| `pairs/` | 32,768 | 1, shared by both sides | 60 minutes | `sft_eval.py --pair --seed N --episode-timeout 3600` |
 
-Each `seedN/` holds `summary.json` (settings, both sides' means and one row per episode), `trained.jsonl` and `base.jsonl` (every episode in full), and the two eval logs. Launched with `training/sft_eval/sft_eval.py --pair --seed N --episode-timeout 3600`.
+Mean Quality, with the count of legal and safe designs out of 25 in brackets:
 
-Most of the base model's episodes end without a design because one turn reaches the 32,768-token limit while the model is still reasoning: 18, 14 and 17 of 25. The adapter had 7, 0 and 4 such episodes.
+| Seed | Base, 65,536 | Adapter, 65,536 | Base, 32,768 | Adapter, 32,768 |
+|---|---|---|---|---|
+| 1 | 0.000 (0) | 0.241 (15) | 0.033 (3) | 0.206 (12) |
+| 2 | 0.000 (0) | 0.294 (16) | 0.036 (1) | 0.281 (15) |
+| 3 | 0.054 (5) | 0.272 (13) | 0.023 (2) | 0.251 (11) |
+| Mean | 0.018 (1.7) | 0.269 (14.7) | 0.031 (2.0) | 0.246 (12.7) |
+
+Each `seedN/` holds `summary.json` (settings, both sides' means and one row per episode), `trained.jsonl` and `base.jsonl` (every episode in full), and the two eval logs.
+
+Most of the base model's episodes end without a design because one turn reaches the token limit while the model is still reasoning, and a cut turn ends the episode: 18, 18 and 13 of 25 at 65,536 tokens, and 18, 14 and 16 at 32,768. The adapter had 2, 1 and 2 such episodes at 65,536 and 6, 0 and 4 at 32,768. No request failed in any job.
 
 ## `mmlu/`: a check outside the task
 

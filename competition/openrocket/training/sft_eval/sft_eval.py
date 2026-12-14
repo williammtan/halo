@@ -422,6 +422,7 @@ def evaluate_sft(
     pair: bool = False,
     seed: int = -1,
     episode_timeout: int = 7200,
+    split: bool = False,
 ) -> dict:
     """Score an SFT run's checkpoint on every tier-1 brief, one episode each, served as an adapter on one GPU.
 
@@ -473,11 +474,19 @@ def evaluate_sft(
     server_run, token = time.strftime("%m%d-%H%M%S-") + secrets.token_hex(3), secrets.token_urlsafe(32)
     rendezvous[f"token:{server_run}"] = token
     serve.spawn(server_run, token, max_model_len, rank)
+    # With split, a pair's base model runs on a second server of the same image and card, so each side has a
+    # server to itself and a long turn is not slowed by the other side's requests.
+    base_run = f"{server_run}-base" if pair and split else ""
+    if base_run:
+        rendezvous[f"token:{base_run}"] = token
+        serve.spawn(base_run, token, max_model_len, rank)
     done = threading.Event()
 
     def beat() -> None:
         while not done.is_set():
             rendezvous[f"beat:{server_run}"] = time.time()
+            if base_run:
+                rendezvous[f"beat:{base_run}"] = time.time()
             done.wait(60)
 
     try:
@@ -520,13 +529,26 @@ def evaluate_sft(
         evaluation = time.strftime("sft-eval-%m%d-%H%M%S-") + secrets.token_hex(3)
         output = pathlib.Path(RUNS) / evaluation
         output.mkdir(parents=True)
+        endpoints = {"trained": base_url, "base": base_url}
+        if base_run:
+            while not (base_server := rendezvous.get(f"url:{base_run}")):
+                if time.monotonic() - started > 2400:
+                    return {"server_run": base_run, "error": "the base server published no URL in 40 minutes"}
+                time.sleep(5)
+            if base_server.startswith("FAILED"):
+                return {"server_run": base_run, "error": base_server}
+            base_port = relay.serve_in_thread(relay.build_trainer_relay(base_server, token, publish=adapters.commit), 0)
+            endpoints["base"] = f"http://127.0.0.1:{base_port}"
+            listed = [model["id"] for model in _json_call(f"{endpoints['base']}/v1/models").get("data", [])]
+            if base not in listed:
+                return {"server_run": base_run, "error": f"the base server lists {listed}, not {base}"}
         environment = {**os.environ, **seeded, "ROCKET_EVAL_TEMPLATE_KWARGS": json.dumps(template_kwargs)}
         # A pair scores the base model beside the adapter: same server, same seed, at the same time.
         sides = {"trained": name, **({"base": base} if pair else {})}
         with contextlib.ExitStack() as stack:
             processes = {
                 side: subprocess.Popen(
-                    command(base_url, rows, output / side, model), cwd="/workspace", env=environment,
+                    command(endpoints[side], rows, output / side, model), cwd="/workspace", env=environment,
                     stdout=stack.enter_context((output / f"{side}.log").open("w")), stderr=subprocess.STDOUT,
                 )  # fmt: skip
                 for side, model in sides.items()
@@ -548,7 +570,7 @@ def evaluate_sft(
                 "workers": workers, "max_model_len": max_model_len, "max_tokens": max_tokens,
                 "request_timeout": request_timeout, "effort_line": effort_line,
                 "template_kwargs": template_kwargs, "seed": seed, "episode_timeout": episode_timeout,
-                "pair": pair, **ENV_KWARGS,
+                "pair": pair, "split": split, "base_server_run": base_run, **ENV_KWARGS,
             },  # fmt: skip
             "probe_tokens_differing": sum(a != b for a, b in zip(probes[base], probes[name], strict=False)),
             "returncode": returncode,
@@ -567,6 +589,8 @@ def evaluate_sft(
     finally:
         done.set()
         rendezvous[f"stop:{server_run}"] = True
+        if base_run:
+            rendezvous[f"stop:{base_run}"] = True
         models.commit()
 
 
@@ -586,10 +610,11 @@ def main(
     pair: bool = False,
     seed: int = -1,
     episode_timeout: int = 7200,
+    split: bool = False,
 ) -> None:
     result = evaluate_sft.remote(
         run, step, workers, max_model_len, max_tokens, rank, rows, check, checkpoint_dir, effort, request_timeout,
-        pair, seed, episode_timeout,
+        pair, seed, episode_timeout, split,
     )  # fmt: skip
     base_rows = (result.get("base") or {}).pop("rows", [])
     rows_out = result.pop("rows", [])
