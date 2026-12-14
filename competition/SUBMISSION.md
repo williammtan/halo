@@ -10,8 +10,8 @@ update this file in the same commit as the manifest, and state no number here th
 - Category (optimization tracks): not an optimization track
 - Reference row (optimization tracks): none
 - Best-use tracks: modal, baseten, openrouter, nebius
-- Team lead: @gilad12-coder
-- Team member: @williammtan
+- Team lead: @williammtan
+- Team member: @gilad12-coder
 - Branch of the public fork that holds the final code: work
 
 ## What changed and why
