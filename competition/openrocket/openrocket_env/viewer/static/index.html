@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenRocket competition benchmark</title>
+<meta name="description" content="AI models design rockets from competition briefs.">
+<!-- The link preview needs full addresses, so the public address of the site is written here. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpenRocket viewer">
+<meta property="og:title" content="OpenRocket competition benchmark">
+<meta property="og:description" content="AI models design rockets from competition briefs.">
+<meta property="og:url" content="https://openrocket.vercel.app/">
+<meta property="og:image" content="https://openrocket.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OpenRocket competition benchmark, with a rocket icon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenRocket competition benchmark">
+<meta name="twitter:description" content="AI models design rockets from competition briefs.">
+<meta name="twitter:image" content="https://openrocket.vercel.app/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<!-- three.js loads from jsDelivr only for a rollout with a 3D model, and pdf.js only for a rule book. Each is pinned to one release. Browsers that support
+     import-map integrity check each file against the hash below, so a changed file on the CDN does not run; older
+     browsers load the files without the check. pdf.js also reads character maps and fonts from the CDN without a
+     hash; these are data files, not code, and its WebAssembly decoders stay out. The unminified
+     build is used because jsDelivr minifies .min.js files on request, and their bytes can change. -->
+<script type="importmap">
+{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/",
+  "pdfjs-dist": "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/legacy/build/pdf.mjs"},
+ "integrity": {
+  "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js": "sha384-T/E3B9AvPtLn5PKD7aTSFqizQcA4kHDfU0lub7u0fvM4w9BMGcSb3yI7r5LqMAMn",
+  "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.js": "sha384-drH6BueSlcvoXCwAqWkNJvXwu2Ax3mnGOmZnIXaomedIw+uXSP9Bf/XIUINgLUW+",
+  "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/loaders/GLTFLoader.js": "sha384-WH6tljjFikpYMGa2JMqlbJlM1lEMkd/Y6Sqnuog1rX87eShphltUQI5NKByEo4CP",
+  "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/controls/OrbitControls.js": "sha384-ZVBN/wmVxgX0mUGjFJXakzzdZrAF4g4aHfKyusbjoF0WsVXSoGpeM/qRaVnXtaFo",
+  "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/utils/BufferGeometryUtils.js": "sha384-NArny884Zj3HwjLRjeY1kbfLZnAHIElzho3N71FW0eMGxxBT+QuLEiSnSgpSaBXh",
+  "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/utils/SkeletonUtils.js": "sha384-Pozn8j5+YFr3ak8Pm90ayqDrGYn/DV7vVs/YIIqzJhzeJT0LQksoS1fZQ5lfsYlw",
+  "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/legacy/build/pdf.mjs": "sha384-yev9bI3xJkiHZCNwPYUp+suIiSbFo1HyuBqXq/mUW6ZfRK3xKvIpByAh+f1CHEHE",
+  "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/legacy/build/pdf.worker.mjs": "sha384-gqwUn1R0AW563nURcJKnM9++T44IPGxVeIIWsYNTnsmcESJooohmjHc+xMLCBSxd"
+ }}
+</script>
+</head>
+<body>
+<main id="app"><p class="empty">Loading…</p></main>
+<script src="app.js"></script>
+</body>
+</html>

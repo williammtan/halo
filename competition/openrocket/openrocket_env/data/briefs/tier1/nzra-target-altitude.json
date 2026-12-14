@@ -1,0 +1,79 @@
+{
+  "brief_id": "nzra-target-altitude",
+  "title": "New Zealand Rocketry Association Target Altitude competition",
+  "family": "club",
+  "tier": 1,
+  "source": {
+    "contest": "New Zealand Rocketry Association (NZRA) Target Altitude",
+    "edition": "NZRA members' target altitude competition page (undated; read 2026-12-05)",
+    "url": "https://sites.google.com/view/nzrocketry/members/target-altitude-competition",
+    "sections": "Contest goal; event rules 1-13; motor rules; launch rails; limits and disqualifications (single web page)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Fly closest to 1,600 ft on a single commercial motor sold in New Zealand, carrying a commercial altimeter, and recover the rocket safely in flyable condition. The lower-impulse motor wins a tie.",
+  "objective": {
+    "kind": "point",
+    "shown": "1,600 ft",
+    "target_m": 487.68
+  },
+  "payload": null,
+  "motors": {
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {},
+  "recovery": {
+    "device": "parachute_or_streamer",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "min_thrust_to_weight": 5.0,
+    "max_mach": 1.0,
+    "max_landing_speed_mps": 6.096,
+    "max_apogee_m": 2895.6
+  },
+  "launch": {
+    "rod_length_m": 1.8288,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "safety.stability.min",
+    "safety.max_mach",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Only commercial motors sold in New Zealand; no impulse limit is stated (impulse breaks ties)",
+    "Descent limit applies over the last 100 ft to the ground; the checker uses landing speed",
+    "Rocket must have flown before; commercial altimeter; flight card; launch attempts stop at 4 pm",
+    "NZRA High Power Safety Code; positive motor retention"
+  ],
+  "notes": "Target: 'Contest Goal: 1,600ft'; closest altitude wins (rule 10), lower-impulse motor wins a tie (rule 11). 1,600 ft = 487.68 m. Motors: commercial motors sold in New Zealand, a single motor, no clusters or staging; no impulse cap. Recovery: rule 4 single or dual deploy; rule 5 parachutes and streamers permitted; rule 6 tumble recovery not permitted, so device = parachute_or_streamer. Parts separating in flight or motor separation disqualify, so every section must be recovered. Safety: average thrust-to-weight at least 5:1; descent at most 20 ft/s over the last 100 ft (6.096 m/s, rule value); flights must stay below 9,500 ft (2895.6 m) due to waiver limits. Launch: NZRA pads with 6 ft 1010 or 8 ft 1515 rails, which must be vertical. rod_length_m uses the 6 ft rail (1.8288 m) as a judgement call; rod_angle_deg = 0 from the rule. Uncertainty: the page carries no date for this competition (contest director TBA). Stability and max_mach (high-power default, as the NZRA High Power Safety Code applies) are defaults; the launch site is not named."
+}

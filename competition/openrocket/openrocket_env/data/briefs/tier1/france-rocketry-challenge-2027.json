@@ -1,0 +1,96 @@
+{
+  "brief_id": "france-rocketry-challenge-2027",
+  "title": "France Rocketry Challenge 2027",
+  "family": "school_egg",
+  "tier": 1,
+  "source": {
+    "contest": "Rocketry Challenge (Planète Sciences / CNES, France)",
+    "edition": "Règlement du concours Rocketry Challenge 2027, RC/RG/7/PLASCI V17 (10/08/2026); Cahier des charges minifusée v4.0 (23/11/2019)",
+    "url": "https://www.planete-sciences.org/espace/IMG/pdf/reglement_rc_2027-2.pdf",
+    "sections": "Règlement §2 Sécurité (p. 5), §5 Les fusées and §6 La charge utile (p. 7), §7.1-7.2 scores (p. 8), §7.3 and §8 récupération (p. 9), §9 système de lancement (p. 10); Cahier des charges minifusée (https://www.planete-sciences.org/espace/IMG/pdf/cahier_des_charges_minif_2019.pdf) VL4 (p. 7), RC1-RC2 (p. 9), annexe 3 Les rampes (pp. 15-16), example chronology (p. 14)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Carry two raw hen's eggs to 800 ft with the egg-and-altimeter section flying 37 to 40 seconds. The rocket separates into two parts at apogee, one with the eggs and altimeter and one with the motor, which descend attached together under parachute. Eggs must return undamaged.",
+  "objective": {
+    "kind": "point",
+    "shown": "800 ft",
+    "target_m": 243.84
+  },
+  "payload": {
+    "kind": "eggs",
+    "count": 2,
+    "mass_kg": 0.059,
+    "mass_rule": "exact",
+    "min_container_diameter_m": 0.045,
+    "description": "Two raw hen's eggs (category 1 or 0), at most 45 mm wide"
+  },
+  "motors": {
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "min_length_m": 0.65,
+    "min_length_to_diameter": 10.0,
+    "two_diameters": {
+      "min_large_diameter_m": 0.066,
+      "min_large_length_m": 0.3,
+      "min_difference_m": 0.009
+    }
+  },
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.5,
+      "max": 6.0
+    },
+    "min_rail_exit_mps": 18.0,
+    "max_landing_speed_mps": 15.0
+  },
+  "launch": {
+    "rod_length_m": 2.0,
+    "rod_angle_deg": 10.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "payload.mass_kg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Flight duration window of 37-40 s for the egg section and its 4 points per second penalty (§7.1)",
+    "Egg survival beyond the landing-speed limit (§6)",
+    "Minimum descent speed of 5 m/s (cahier des charges RC1); the brief format has only a maximum",
+    "Maximum fineness ratio of 20, normal-force slope 15 < Cn < 30 and the product 30 < MS x Cn < 100 (VL4)",
+    "Recovery deployment within 2 s of apogee (RC2); ballistic range under 200 m at 80 degrees (RC5); static and dynamic bending checks (VL5)",
+    "Organiser-supplied motor list, published only at registration; no impulse cap could be found",
+    "Second flight at 775 or 825 ft by draw for the top five (§7.3); presentation 40% of the final score (§12.1)",
+    "Paint requirement and 5-point penalty; organiser-loaned Perfectflite Pnut altimeter"
+  ],
+  "notes": "Target: §7.2, score is the absolute difference between 800 feet and the altimeter altitude; 800 ft = 243.84 m. Airframe: §5, length at least 650 mm measured standing on a table; at least two external tube diameters including a section of 66 mm or more OD and 300 mm or more long, other sections differing by 9 mm or more; two parts (eggs + altimeter, motor) separating at apogee and descending together under parachute; one propulsive stage. No mass limit was found. Payload: §6, two raw hen's eggs of at most 45 mm width. The French rules give no egg mass, so mass_kg = 59 g (the midpoint of the 55-63 g range in the US rules the French text adapts) is a benchmark default. Motors: §2 and §5, motors are supplied and fitted by Planète Sciences from a list defined on the website at registration; that list was not public, so no allowed list or impulse cap is set. max_motors = 1 is read from §4 ('Le choix du propulseur pour chaque projet') and the per-flight motor supply; this is an inference. Safety: §1-2 make the CNES/Planète Sciences mini-rocket specification binding. VL4: rail exit speed at least 18 m/s, fineness 10 < L/D < 20, static margin 1.5 < MS < 6 calibres. RC1: descent speed between 5 and 15 m/s, so max_landing_speed_mps = 15 m/s from the rule (the 15 ft/s egg default is not used because it would fall below the 5 m/s minimum). Launch: annexe 3 lists rail ramps of 2, 3 or 4 m and cage ramps of 2 or 2.5 m; rod_length_m uses the shortest, 2 m, as a judgement call. The ramp is erected at 80 degrees elevation (example chronology p. 14; RC5 'lancée à 80°'), so rod_angle_deg = 10. Rail direction relative to wind, site and wind are defaults."
+}

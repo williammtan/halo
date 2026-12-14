@@ -1,0 +1,93 @@
+{
+  "brief_id": "launch-canada-2026-junior",
+  "title": "Launch Canada 2026 Launch Challenge, Junior category",
+  "family": "university",
+  "tier": 1,
+  "source": {
+    "contest": "Launch Canada Challenge",
+    "edition": "Rules & Requirements Guide revision 3 (effective 2026-05-21); Design, Test & Evaluation Guide revision 4 (effective 2025-11-06)",
+    "url": "https://www.launchcanada.org/s/Launch-Canada-Rules-and-Requirements-Guide-2026R3.pdf",
+    "sections": "R&R §2.1 Launch Challenge (p. 6); §6 altitude scoring (pp. 30-31); report content: stability plots and drift simulations (p. 35); Appendix C Junior Launch C.3, C.4, C.4.1, C.4.3, C.4.4, C.4.5 (pp. 41-44). DTEG (https://www.launchcanada.org/s/Launch-Canada-DTEG-R4.pdf): R4.1.1, R4.2.2, R4.3.1 (recovery, section 4); R10.1.1, R10.2.1, R10.2.2 (p. 71); R10.3.1, R10.3.3, R10.4.1 (p. 72); 11.1.1 launch rails (p. 73)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Fly a single K-class commercial motor to a target apogee the team chooses and locks in before the event, at least 3,000 ft (914 m), and recover the rocket by dual-separation dual deploy, landing gently.",
+  "objective": {
+    "kind": "declared",
+    "shown": "declared target of at least 3,000 ft (914 m); Junior rockets are expected to reach 1,000-2,000 m",
+    "min_m": 914.4,
+    "max_m": 2000.0
+  },
+  "payload": null,
+  "motors": {
+    "max_total_impulse_ns": 2560.0,
+    "max_class": "K",
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "min_body_diameter_m": 0.089
+  },
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true,
+    "dual_deploy": {
+      "main_max_altitude_m": 457.0,
+      "drogue_min_mps": 15.24,
+      "drogue_max_mps": 45.72
+    }
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.5
+    },
+    "min_rail_exit_mps": 25.908,
+    "min_thrust_to_weight": 6.0,
+    "max_mach": 1.0,
+    "max_landing_speed_mps": 9.0
+  },
+  "launch": {
+    "rod_length_m": 5.6388,
+    "rod_angle_deg": 6.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-5mph",
+        "wind_speed_mps": 2.2352
+      },
+      {
+        "id": "wind-10mph",
+        "wind_speed_mps": 4.4704
+      },
+      {
+        "id": "wind-15mph",
+        "wind_speed_mps": 6.7056
+      },
+      {
+        "id": "wind-20mph",
+        "wind_speed_mps": 8.9408
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "safety.max_mach",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg"
+  ],
+  "not_modelled": [
+    "100 ft/s rail exit is the default acceptance; 85 ft/s needs supporting analysis (R10.2.1)",
+    "Over-stability guideline of 6 calibres or more (R10.4.1); RASAero CP overrides for diameter transitions (R10.3.1)",
+    "Two separate parachute bays separating at different locations; no cable cutters (C.4.4)",
+    "Optional payload up to 1 kg (C.4.5); efficiency score from total impulse (at most 5% of the total)",
+    "Redundant COTS altimeters, GPS tracker, 3D-printing limits, motor handling by officials",
+    "No launches above 30 km/h ground wind (R10.3.3)"
+  ],
+  "notes": "Objective: R&R §2.1, 'All vehicles must target an apogee of at least 914 m (3,000 ft)'; §6, altitude scored against the team's pre-submitted, locked target, ramping to zero at a percentage threshold (25% for COTS per Figure 6.1). C.4 says the ideal Junior rocket flies 'to an apogee of between 1,000 and 2,000 m (approximately 3,000 and 6,000 ft)'; the declared window is therefore 914.4 m (3,000 ft) to 2,000 m, with the upper bound taken from C.4 as a judgement call (the rules set no hard ceiling). Motors: C.3 and C.4.3, a single motor of at most 2,560 N-s (K class), 54 mm encouraged, ordered through Launch Canada. Airframe: C.4.1, airframe diameter excluding nose cone and tailcone must exceed 89 mm (3.50 in). Recovery: C.4.4, dual-separation dual deploy, drogue at apogee and main at 457 m (1,500 ft) or below reducing vertical speed under 9 m/s (30 ft/s); DTEG R4.2.2 drogue descent between 50 and 150 ft/s (15.24-45.72 m/s); R4.3.1 main at no more than 1,500 ft (457 m). The landing limit uses the 9 m/s figure the Junior appendix states first. Safety: DTEG R10.2.1, 100 ft/s rail departure is generally acceptable, and teams may show stability at a lower speed greater than 85 ft/s (26 m/s) by simulation; min_rail_exit_mps uses the 85 ft/s floor (25.908 m/s). R10.2.2 minimum TWR of 6 in 2026. R10.3.1 static margin at least 1.5 calibres through ascent. Launch: DTEG 11.1.1, 18.5 ft 1515 rails (5.6388 m); R10.1.1 nominal elevation 84 +/- 1 degrees, so rod_angle_deg = 6. Conditions: R&R p. 35 asks for stability plots for ground winds of 5-20 mph in at least four even increments, so 5, 10, 15 and 20 mph replace the default wind set. max_mach = 1.0 is the high-power default. The launch site is not named in either document, so site altitude and latitude are defaults."
+}

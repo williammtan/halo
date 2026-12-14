@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=80.9.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["openrocket_env*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"openrocket_env.data" = [
+    "*.json",
+    "*.jsonl",
+    "*.ork",
+    "*.zip",
+    "briefs/tier1/*.json",
+    "briefs/tier1/witnesses/*.json",
+    "design/*.json",
+    "design/*.zip",
+]
+"openrocket_env.mcp" = ["data/*.json", "data/*.zip"]
+
+[project]
+name = "openrocket-env"
+version = "0.1.0"
+description = "OpenRocket benchmark: competition briefs, free-form rocket designs, and live flight checks"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp==1.30.0", "orhelper==0.2.1"]
+
+[project.optional-dependencies]
+search = ["cma>=4.0"]
+# Mission prose for generated training briefs (halo_integration/generate_briefs.py prose).
+prose = ["anthropic>=1.0"]
+dev = [
+    # ty resolves the optional cma and anthropic imports, so the dev tools need those extras' packages too.
+    "anthropic>=1.0",
+    "cma>=4.0",
+    "numpy>=2.0",
+    "pytest>=7.4",
+    "ruff>=0.17.6",
+    "ty==1.0.0",
+]
+
+[project.scripts]
+openrocket-catalog-mcp = "openrocket_env.mcp.server:main"
+openrocket-design-mcp = "openrocket_env.mcp.design_server:main"
+openrocket-draft-mcp = "openrocket_env.mcp.interactive:main"
+openrocket-env = "openrocket_env.cli:main"
+
+# Lint settings are in ruff.toml.
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit", "tests/integration"]
+addopts = ["--strict-markers"]

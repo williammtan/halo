@@ -1,0 +1,22 @@
+{
+  "prompts": {
+    "standard": "Choose one approved classroom kit configuration for the simulated finals. The target peak altitude is {target_peak_altitude_m:.2f} m. {kit_requirements}",
+    "target-first": "The target peak altitude is {target_peak_altitude_m:.2f} m. {kit_requirements} Choose one approved classroom kit configuration for the simulated finals.",
+    "kit-first": "{kit_requirements} Choose one approved classroom kit configuration for the simulated finals. The target peak altitude is {target_peak_altitude_m:.2f} m.",
+    "kit-before-target": "Choose one approved classroom kit configuration for the simulated finals. {kit_requirements} The target peak altitude is {target_peak_altitude_m:.2f} m."
+  },
+  "inventories": {
+    "full-kit": {
+      "requirements": "Both approved canopy options and both approved cord options are available.",
+      "allowed_parts": {"recovery_canopy": ["nylon-canopy", "film-canopy"], "shock_cord": ["round-cord", "flat-cord"]}
+    },
+    "nylon-only": {
+      "requirements": "Use the nylon canopy. Either approved cord is available.",
+      "allowed_parts": {"recovery_canopy": ["nylon-canopy"], "shock_cord": ["round-cord", "flat-cord"]}
+    },
+    "round-only": {
+      "requirements": "Use the round cord. Either approved canopy is available.",
+      "allowed_parts": {"recovery_canopy": ["nylon-canopy", "film-canopy"], "shock_cord": ["round-cord"]}
+    }
+  }
+}

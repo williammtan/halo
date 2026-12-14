@@ -1,0 +1,99 @@
+{
+  "brief_id": "koshien-2026-final",
+  "title": "Space Koshien 2026 Rocket Division national final, round 1",
+  "family": "school_egg",
+  "tier": 1,
+  "source": {
+    "contest": "Space Koshien (宇宙甲子園) Rocket Division",
+    "edition": "2026 national competition rules (全国大会要項/規定), revised 2026-04-14",
+    "url": "https://space-koshien.com/rule_rocket2026.pdf",
+    "sections": "重要変更内容 (engine and targets), 機体の規定 items 1-9 (p. 4-5); 搭載物の要件 (p. 5); 目標の設定 2-3 (p. 6-7); 場所 (p. 2)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Carry one raw hen's egg in a single-diameter rocket on the organiser-supplied F42-4T motor to 750 ft in round 1, with a flight time of 36 to 39 seconds from lift-off to payload-section touchdown. Egg and altimeter return without cracks; all parts descend tethered under parachute.",
+  "objective": {
+    "kind": "point",
+    "shown": "750 ft",
+    "target_m": 228.6
+  },
+  "payload": {
+    "kind": "eggs",
+    "count": 1,
+    "mass_kg": 0.059,
+    "mass_rule": "exact",
+    "min_container_diameter_m": 0.045,
+    "description": "One raw hen's egg, 55 to 63 g, maximum diameter 45 mm, any orientation"
+  },
+  "motors": {
+    "max_total_impulse_ns": 80.0,
+    "max_class": "F",
+    "allowed": [
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F42T/L"
+      }
+    ],
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "max_liftoff_mass_kg": 0.65,
+    "min_length_m": 0.65,
+    "min_body_diameter_m": 0.047
+  },
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_landing_speed_mps": 4.572
+  },
+  "launch": {
+    "rod_length_m": 1.0,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "safety.stability.min",
+    "safety.max_landing_speed_mps",
+    "launch.rod_length_m",
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Flight time window of 36-39 s and its 4 points per second penalty (目標の設定 3)",
+    "Round 2 target of 725 or 775 ft by coin toss (目標の設定 2)",
+    "Single body diameter from nose cone to fins (only the 47 mm minimum is checked)",
+    "Egg survival beyond the landing-speed limit; non-metal egg protection",
+    "The supplied motor's fixed 4 s delay (OpenRocket's F42T also offers 8 s)",
+    "Approved altimeters, painting, licence number marking, kit ban, mechanical motor retention"
+  ],
+  "notes": "Target: 目標の設定 2, round 1 target 750 ft (229 m) with the F42-4T; 750 ft = 228.6 m. Round 2 (725 or 775 ft by coin toss) is out of scope. Motor: 重要変更内容 1, the organisers supply an F42-4T for the launch; 機体の規定 4 allows one model rocket engine of at most 80 N-s total impulse. F42-4T is the AeroTech F42T with a 4 s delay; OpenRocket 24.12 lists it as AeroTech 'F42T/L' (29 mm, delays 4 and 8 s). Airframe: 機体の規定 1, overall length at least 650 mm including fin sweep; 2, body tube the same diameter from nose cone to fins, outer diameter at least 47 mm, able to hold an egg up to 45 mm; 3 and 8, all parts tethered, one stage; 5, parachute only; 6, at most 650 g. Payload: 搭載物の要件 1C, raw hen's egg of 55-63 g, maximum diameter 45 mm; mass_kg is the 59 g midpoint. Launch site: 福島県南相馬市 馬事公苑 (Minamisoma, Fukushima) is named, but the rules give no elevation or coordinates, so site altitude and latitude are defaults. The rules give no launcher length or angle (organiser or team launchers allowed), so a 1.0 m vertical rod is the model-rocket default. Stability, landing speed (15 ft/s egg default) and wind are defaults."
+}

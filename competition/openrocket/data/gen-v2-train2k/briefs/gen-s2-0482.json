@@ -1,0 +1,235 @@
+{
+  "brief_id": "gen-s2-0482",
+  "title": "School egg-lofting altitude challenge",
+  "family": "school_egg",
+  "tier": 3,
+  "source": {
+    "contest": "Generated (school_egg)",
+    "edition": "gen-v2 seed 2",
+    "url": "generated",
+    "sections": "-",
+    "verification": "unverified"
+  },
+  "units_shown": "ft",
+  "mission": "Teams will fly a single-stage rocket to within the closest possible distance of 550 ft, carrying two raw hen's eggs completely enclosed, and return every part under parachute.",
+  "objective": {
+    "kind": "point",
+    "shown": "550 ft",
+    "target_m": 167.64
+  },
+  "payload": {
+    "kind": "eggs",
+    "count": 2,
+    "mass_kg": 0.059,
+    "mass_rule": "exact",
+    "min_container_diameter_m": 0.045,
+    "description": "Two raw hen's eggs, 55 to 63 g each, up to 45 mm diameter, completely enclosed"
+  },
+  "motors": {
+    "max_total_impulse_ns": 40.0,
+    "max_class": "E",
+    "allowed": [
+      {
+        "manufacturer": "AeroTech",
+        "designation": "C18W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "C3.4T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D10W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D13W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D15T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D2.3T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D21T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D22W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D24T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D7-RCT"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D9W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E11J"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E15W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E16W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E18W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E20W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E24C"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E26W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E6"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E6-RCT"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "26E31-15A"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "C11"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "C5"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "C6"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "D12"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "E16"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "E30"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "E9"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "C12"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "C18W"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "C6"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "D16"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "D20W"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "D5"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "D5-P"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "D8"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "E35W"
+      }
+    ],
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "max_liftoff_mass_kg": 0.65,
+    "min_length_m": 0.5,
+    "two_diameters": {
+      "min_large_diameter_m": 0.066,
+      "min_large_length_m": 0.3,
+      "min_difference_m": 0.009
+    }
+  },
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_landing_speed_mps": 4.572
+  },
+  "launch": {
+    "rod_length_m": 1.0,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-1",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-3",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "launch.into_wind",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [],
+  "notes": "Generated by openrocket_env.briefs.generate (gen-v2, seed 2, index 482, archetype school_egg, target range school_egg)."
+}

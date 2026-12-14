@@ -1,0 +1,83 @@
+{
+  "brief_id": "tulsa-one-mile",
+  "title": "Tulsa Rocketry One Mile Challenge (High Frontier)",
+  "family": "club",
+  "tier": 1,
+  "source": {
+    "contest": "Tulsa Rocketry One Mile Challenge",
+    "edition": "High Frontier contest page (undated; registration shown as closed; read 2026-12-05)",
+    "url": "https://tulsarocketry.org/high-frontier/one-mile-challenge/",
+    "sections": "Contest rules on the single web page",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Fly as close as possible to one mile (5,280 ft) on any single motor up to M class, recording the altitude with a commercial altimeter. Only flights between 4,752 and 5,808 ft are valid entries, and the rocket must come back able to fly again.",
+  "objective": {
+    "kind": "band",
+    "shown": "5,280 ft (valid 4,752-5,808 ft)",
+    "target_m": 1609.344,
+    "min_m": 1448.4096,
+    "max_m": 1770.2784
+  },
+  "payload": null,
+  "motors": {
+    "max_total_impulse_ns": 10240.0,
+    "max_class": "M",
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {},
+  "recovery": {
+    "device": "any",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_mach": 1.0,
+    "max_landing_speed_mps": 11.0
+  },
+  "launch": {
+    "rod_length_m": 3.6576,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "safety.stability.min",
+    "safety.max_mach",
+    "safety.max_landing_speed_mps",
+    "launch.rod_length_m",
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Commercially available altimeter presented to Flight Safety; flight card entry",
+    "Rocket must be presented in a state where it could fly again",
+    "No attempt limit or tie-break is stated"
+  ],
+  "notes": "Target and band: 'The goal is to get as close to one mile as possible'; 'Your rocket must go at least 4,752 ft high and cannot go over 5,808 ft to be considered a valid entry' (one mile +/-10%). In SI: target 1609.344 m, band 1448.4096-1770.2784 m. Motors: 'You can use any single motor up to an M to hit 1 mile (5280 feet)', so one motor of at most 10,240 N-s. Uncertainty: the page is undated and shows registration as closed; a Pawhuska Chamber of Commerce listing describes the contest at High Frontier 19 (September 2023). The page mentions a 29,000 ft AGL FAA waiver but no rail, recovery or launch-site details, so stability, landing speed (high-power 11 m/s), max_mach, a 12 ft vertical rail, site and wind are all defaults."
+}

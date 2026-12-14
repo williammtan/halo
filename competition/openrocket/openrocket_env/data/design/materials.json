@@ -1,0 +1,6311 @@
+{
+ "openrocket_version": "24.12",
+ "units": {
+  "bulk": "kg/m3",
+  "surface": "kg/m2",
+  "line": "kg/m"
+ },
+ "bulk": [
+  {
+   "name": "ABS - 100% infill",
+   "density": 1050.0
+  },
+  {
+   "name": "Acrylic",
+   "density": 1190.0
+  },
+  {
+   "name": "Aluminum",
+   "density": 2700.0
+  },
+  {
+   "name": "Balsa",
+   "density": 170.0
+  },
+  {
+   "name": "Basswood",
+   "density": 500.0
+  },
+  {
+   "name": "Birch",
+   "density": 670.0
+  },
+  {
+   "name": "Blue tube",
+   "density": 1300.0
+  },
+  {
+   "name": "Brass",
+   "density": 8600.0
+  },
+  {
+   "name": "Carbon fiber",
+   "density": 1780.0
+  },
+  {
+   "name": "Cardboard",
+   "density": 680.0
+  },
+  {
+   "name": "Cork",
+   "density": 240.0
+  },
+  {
+   "name": "Delrin",
+   "density": 1420.0
+  },
+  {
+   "name": "Depron (XPS)",
+   "density": 40.0
+  },
+  {
+   "name": "Fiberglass",
+   "density": 1850.0
+  },
+  {
+   "name": "Kraft phenolic",
+   "density": 950.0
+  },
+  {
+   "name": "Maple",
+   "density": 755.0
+  },
+  {
+   "name": "Nylon",
+   "density": 1150.0
+  },
+  {
+   "name": "PETG - 100% infill",
+   "density": 1250.0
+  },
+  {
+   "name": "PLA - 100% infill",
+   "density": 1250.0
+  },
+  {
+   "name": "PVC",
+   "density": 1390.0
+  },
+  {
+   "name": "Paper (office)",
+   "density": 820.0
+  },
+  {
+   "name": "Pine",
+   "density": 530.0
+  },
+  {
+   "name": "Plywood (birch)",
+   "density": 630.0
+  },
+  {
+   "name": "Polycarbonate (Lexan)",
+   "density": 1200.0
+  },
+  {
+   "name": "Polystyrene",
+   "density": 1050.0
+  },
+  {
+   "name": "Quantum tubing",
+   "density": 1050.0
+  },
+  {
+   "name": "Spruce",
+   "density": 450.0
+  },
+  {
+   "name": "Steel",
+   "density": 7850.0
+  },
+  {
+   "name": "Styrofoam \"Blue foam\" (XPS)",
+   "density": 32.0
+  },
+  {
+   "name": "Styrofoam (generic EPS)",
+   "density": 20.0
+  },
+  {
+   "name": "Titanium",
+   "density": 4500.0
+  }
+ ],
+ "surface": [
+  {
+   "name": "Cellophane",
+   "density": 0.018
+  },
+  {
+   "name": "Crêpe paper",
+   "density": 0.025
+  },
+  {
+   "name": "Mylar",
+   "density": 0.021
+  },
+  {
+   "name": "Paper (office)",
+   "density": 0.08
+  },
+  {
+   "name": "Polyethylene (heavy)",
+   "density": 0.04
+  },
+  {
+   "name": "Polyethylene (thin)",
+   "density": 0.015
+  },
+  {
+   "name": "Ripstop nylon",
+   "density": 0.067
+  },
+  {
+   "name": "Silk",
+   "density": 0.06
+  }
+ ],
+ "line": [
+  {
+   "name": "Braided nylon (2 mm, 1/16 in)",
+   "density": 0.001
+  },
+  {
+   "name": "Braided nylon (3 mm, 1/8 in)",
+   "density": 0.0035
+  },
+  {
+   "name": "Elastic braided cord (flat 10 mm, 3/8 in)",
+   "density": 0.00381
+  },
+  {
+   "name": "Elastic braided cord (flat 13 mm, 1/2 in)",
+   "density": 0.00551172
+  },
+  {
+   "name": "Elastic braided cord (flat 3.2 mm, 1/8 in)",
+   "density": 0.00106
+  },
+  {
+   "name": "Elastic braided cord (flat 4 mm, 5/32 in)",
+   "density": 0.002
+  },
+  {
+   "name": "Elastic braided cord (flat 6.4 mm, 1/4 in)",
+   "density": 0.00254
+  },
+  {
+   "name": "Elastic braided cord (round 2 mm, 1/16 in)",
+   "density": 0.0035
+  },
+  {
+   "name": "Elastic braided cord (round 2.5 mm, 3/32 in)",
+   "density": 0.0038
+  },
+  {
+   "name": "Elastic cord (flat 12 mm, 1/2 in)",
+   "density": 0.008
+  },
+  {
+   "name": "Elastic cord (flat 19 mm, 3/4 in)",
+   "density": 0.0012
+  },
+  {
+   "name": "Elastic cord (flat 25 mm, 1 in)",
+   "density": 0.0016
+  },
+  {
+   "name": "Elastic cord (flat 6 mm, 1/4 in)",
+   "density": 0.0043
+  },
+  {
+   "name": "Elastic cord (round 2 mm, 1/16 in)",
+   "density": 0.0018
+  },
+  {
+   "name": "Elastic rubber band (flat 3.2 mm, 1/8 in)",
+   "density": 0.00297638
+  },
+  {
+   "name": "Elastic rubber band (flat 6.4 mm, 1/4 in)",
+   "density": 0.00613107
+  },
+  {
+   "name": "Kevlar 12-strand (10 mm, 3/8 in)",
+   "density": 0.05952655
+  },
+  {
+   "name": "Kevlar 12-strand (11 mm, 7/16 in)",
+   "density": 0.07440819
+  },
+  {
+   "name": "Kevlar 12-strand (13 mm, 1/2 in)",
+   "density": 0.11607678
+  },
+  {
+   "name": "Kevlar 12-strand (14 mm, 9/16 in)",
+   "density": 0.20834293
+  },
+  {
+   "name": "Kevlar 12-strand (16 mm, 5/8 in)",
+   "density": 0.28721562
+  },
+  {
+   "name": "Kevlar 12-strand (19 mm, 3/4 in)",
+   "density": 0.3497185
+  },
+  {
+   "name": "Kevlar 12-strand (25 mm, 1 in)",
+   "density": 0.45686629
+  },
+  {
+   "name": "Kevlar 12-strand (3.2 mm, 1/8 in)",
+   "density": 0.00967306
+  },
+  {
+   "name": "Kevlar 12-strand (4.8 mm, 3/16 in)",
+   "density": 0.01785797
+  },
+  {
+   "name": "Kevlar 12-strand (6.4 mm, 1/4 in)",
+   "density": 0.02976328
+  },
+  {
+   "name": "Kevlar 12-strand (7.9 mm, 5/16 in)",
+   "density": 0.04464491
+  },
+  {
+   "name": "Kevlar thread 138  (0.4 mm, 1/64 in)",
+   "density": 0.00014808
+  },
+  {
+   "name": "Kevlar thread 207  (0.5 mm, 1/64 in)",
+   "density": 0.00023622
+  },
+  {
+   "name": "Kevlar thread 346  (0.7 mm, 1/32 in)",
+   "density": 0.00047243
+  },
+  {
+   "name": "Kevlar thread 415  (0.8 mm, 1/32 in)",
+   "density": 0.00055117
+  },
+  {
+   "name": "Kevlar thread 800 (1.1 mm, 3/64 in)",
+   "density": 0.00099211
+  },
+  {
+   "name": "Nylon flat webbing lg. (14 mm, 9/16 in)",
+   "density": 0.02723097
+  },
+  {
+   "name": "Nylon flat webbing lg. (25 mm, 1 in)",
+   "density": 0.03969816
+  },
+  {
+   "name": "Nylon flat webbing md. (10 mm, 3/8 in)",
+   "density": 0.00951444
+  },
+  {
+   "name": "Nylon flat webbing md. (13 mm, 1/2  in)",
+   "density": 0.01334208
+  },
+  {
+   "name": "Nylon flat webbing md. (16 mm, 5/8 in)",
+   "density": 0.01618548
+  },
+  {
+   "name": "Paraline small IIIA (6.4 mm, 1.4 in)",
+   "density": 0.00371829
+  },
+  {
+   "name": "Thread (heavy-duty)",
+   "density": 0.0003
+  },
+  {
+   "name": "Tubular nylon (11 mm, 7/16 in)",
+   "density": 0.013
+  },
+  {
+   "name": "Tubular nylon (14 mm, 9/16 in)",
+   "density": 0.016
+  },
+  {
+   "name": "Tubular nylon (25 mm, 1 in)",
+   "density": 0.029
+  }
+ ],
+ "preset_materials": {
+  "bulk": [
+   {
+    "name": "Aircraft plywood (Birch) [724.996 kg/m3]",
+    "openrocket_name": "Aircraft plywood (Birch)",
+    "density": 724.9956534840001
+   },
+   {
+    "name": "Aircraft plywood (Birch) [725 kg/m3]",
+    "openrocket_name": "Aircraft plywood (Birch)",
+    "density": 725.0
+   },
+   {
+    "name": "Aluminum, generic, bulk",
+    "openrocket_name": "Aluminum, generic, bulk",
+    "density": 2698.9
+   },
+   {
+    "name": "Balsa [40.9558 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 40.95580205447997
+   },
+   {
+    "name": "Balsa [41.5178 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 41.51777924349341
+   },
+   {
+    "name": "Balsa [51.2187 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 51.218739813050384
+   },
+   {
+    "name": "Balsa [52.8138 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 52.81381815466396
+   },
+   {
+    "name": "Balsa [52.8138 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 52.81381815466397
+   },
+   {
+    "name": "Balsa [59.4013 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 59.40134264778991
+   },
+   {
+    "name": "Balsa [59.4013 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 59.401342647789924
+   },
+   {
+    "name": "Balsa [61.3019 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 61.30186594343653
+   },
+   {
+    "name": "Balsa [63.4592 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 63.459151778077704
+   },
+   {
+    "name": "Balsa [63.6805 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 63.68053347804023
+   },
+   {
+    "name": "Balsa [65.313 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 65.31296516211472
+   },
+   {
+    "name": "Balsa [66.3104 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 66.31039658186945
+   },
+   {
+    "name": "Balsa [67.8091 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 67.80911033001759
+   },
+   {
+    "name": "Balsa [69.2484 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 69.24837339562148
+   },
+   {
+    "name": "Balsa [69.4898 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 69.48984039226141
+   },
+   {
+    "name": "Balsa [69.5961 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 69.59614543139855
+   },
+   {
+    "name": "Balsa [71.8127 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 71.81266656132298
+   },
+   {
+    "name": "Balsa [72.5968 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 72.59682154401304
+   },
+   {
+    "name": "Balsa [72.7379 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 72.73789771900087
+   },
+   {
+    "name": "Balsa [73.1207 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 73.12069994270175
+   },
+   {
+    "name": "Balsa [73.2198 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 73.21983914221448
+   },
+   {
+    "name": "Balsa [74.6003 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 74.60034288271743
+   },
+   {
+    "name": "Balsa [74.9577 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 74.95766247563022
+   },
+   {
+    "name": "Balsa [76.0887 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 76.08873689826487
+   },
+   {
+    "name": "Balsa [76.2063 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 76.20634296163563
+   },
+   {
+    "name": "Balsa [76.4515 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 76.45146124482203
+   },
+   {
+    "name": "Balsa [76.8152 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 76.81515506755088
+   },
+   {
+    "name": "Balsa [77.6711 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 77.6710968576581
+   },
+   {
+    "name": "Balsa [77.6711 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 77.67109685765811
+   },
+   {
+    "name": "Balsa [77.6965 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 77.69653712621822
+   },
+   {
+    "name": "Balsa [77.9991 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 77.99905817568414
+   },
+   {
+    "name": "Balsa [77.9992 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 77.99919617573552
+   },
+   {
+    "name": "Balsa [78.5638 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 78.56380645775323
+   },
+   {
+    "name": "Balsa [78.8611 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 78.86106575690104
+   },
+   {
+    "name": "Balsa [78.8706 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 78.87055383587389
+   },
+   {
+    "name": "Balsa [79.085 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 79.08501142438264
+   },
+   {
+    "name": "Balsa [79.085 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 79.08501142438266
+   },
+   {
+    "name": "Balsa [79.3516 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 79.35159688801096
+   },
+   {
+    "name": "Balsa [80.0639 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 80.06386775897218
+   },
+   {
+    "name": "Balsa [80.8195 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 80.81950983766703
+   },
+   {
+    "name": "Balsa [80.8195 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 80.81950983766707
+   },
+   {
+    "name": "Balsa [82.2658 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 82.26579164792727
+   },
+   {
+    "name": "Balsa [82.7531 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 82.75305531143391
+   },
+   {
+    "name": "Balsa [82.8259 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 82.82594430972283
+   },
+   {
+    "name": "Balsa [82.8259 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 82.82594430972284
+   },
+   {
+    "name": "Balsa [83.6273 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 83.62732092740923
+   },
+   {
+    "name": "Balsa [84.6713 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 84.67131784012437
+   },
+   {
+    "name": "Balsa [84.923 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 84.92297370682276
+   },
+   {
+    "name": "Balsa [84.923 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 84.92297370682282
+   },
+   {
+    "name": "Balsa [86.0428 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 86.04284482532363
+   },
+   {
+    "name": "Balsa [86.071 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 86.07103286168824
+   },
+   {
+    "name": "Balsa [86.3098 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 86.30975324192467
+   },
+   {
+    "name": "Balsa [86.4803 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 86.48028749099345
+   },
+   {
+    "name": "Balsa [86.6441 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 86.64411060268175
+   },
+   {
+    "name": "Balsa [88.4792 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 88.47924945684106
+   },
+   {
+    "name": "Balsa [88.5619 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 88.56190287926783
+   },
+   {
+    "name": "Balsa [89.4768 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 89.47680395369295
+   },
+   {
+    "name": "Balsa [91.0463 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 91.04632100917223
+   },
+   {
+    "name": "Balsa [91.239 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 91.23895939397447
+   },
+   {
+    "name": "Balsa [91.3923 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 91.39231038248431
+   },
+   {
+    "name": "Balsa [91.58 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 91.58001419486756
+   },
+   {
+    "name": "Balsa [92.5756 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 92.5755910667255
+   },
+   {
+    "name": "Balsa [93.0979 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 93.09792170449222
+   },
+   {
+    "name": "Balsa [93.4856 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 93.48562726401045
+   },
+   {
+    "name": "Balsa [93.8855 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 93.88554483785728
+   },
+   {
+    "name": "Balsa [93.9817 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 93.98173130787355
+   },
+   {
+    "name": "Balsa [94.5938 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 94.59379159582309
+   },
+   {
+    "name": "Balsa [94.6857 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 94.68573742238593
+   },
+   {
+    "name": "Balsa [95.0268 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 95.02676644850264
+   },
+   {
+    "name": "Balsa [95.2721 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 95.27209951173305
+   },
+   {
+    "name": "Balsa [95.6849 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 95.68494007751724
+   },
+   {
+    "name": "Balsa [95.7505 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 95.75052267323765
+   },
+   {
+    "name": "Balsa [96.4265 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 96.42645180635103
+   },
+   {
+    "name": "Balsa [96.4702 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 96.47022918732843
+   },
+   {
+    "name": "Balsa [96.4702 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 96.47022918732847
+   },
+   {
+    "name": "Balsa [96.5828 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 96.58277123186785
+   },
+   {
+    "name": "Balsa [96.7052 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 96.7051578185519
+   },
+   {
+    "name": "Balsa [97.1641 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 97.16410043669347
+   },
+   {
+    "name": "Balsa [97.2406 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 97.24058792018089
+   },
+   {
+    "name": "Balsa [97.2406 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 97.24058792018093
+   },
+   {
+    "name": "Balsa [97.2613 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 97.26125608151429
+   },
+   {
+    "name": "Balsa [97.6062 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 97.60623224174019
+   },
+   {
+    "name": "Balsa [97.6265 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 97.62645218961931
+   },
+   {
+    "name": "Balsa [97.6295 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 97.6294642739657
+   },
+   {
+    "name": "Balsa [97.7944 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 97.79437653459945
+   },
+   {
+    "name": "Balsa [98.0378 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 98.03778175620428
+   },
+   {
+    "name": "Balsa [98.1276 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 98.12756312793273
+   },
+   {
+    "name": "Balsa [98.3132 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 98.31317257022766
+   },
+   {
+    "name": "Balsa [98.3179 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 98.3178989137895
+   },
+   {
+    "name": "Balsa [98.4462 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 98.4461532217095
+   },
+   {
+    "name": "Balsa [98.4462 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 98.44615322170955
+   },
+   {
+    "name": "Balsa [98.4867 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 98.48667567003218
+   },
+   {
+    "name": "Balsa [98.62 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 98.61997427380255
+   },
+   {
+    "name": "Balsa [99.0316 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 99.03163273266571
+   },
+   {
+    "name": "Balsa [99.5556 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 99.55561626235885
+   },
+   {
+    "name": "Balsa [99.7276 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 99.7275851188698
+   },
+   {
+    "name": "Balsa [99.7276 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 99.72758511886984
+   },
+   {
+    "name": "Balsa [99.9793 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 99.97933994242277
+   },
+   {
+    "name": "Balsa [100.407 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 100.40714989264374
+   },
+   {
+    "name": "Balsa [101.058 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 101.05828855177656
+   },
+   {
+    "name": "Balsa [101.171 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 101.171454654308
+   },
+   {
+    "name": "Balsa [101.267 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 101.26710688510546
+   },
+   {
+    "name": "Balsa [101.357 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 101.35703357293502
+   },
+   {
+    "name": "Balsa [101.464 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 101.46380128718958
+   },
+   {
+    "name": "Balsa [101.596 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 101.59572485637473
+   },
+   {
+    "name": "Balsa [102.803 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 102.80273403774169
+   },
+   {
+    "name": "Balsa [103.151 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 103.15098456408117
+   },
+   {
+    "name": "Balsa [103.343 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 103.34260794285707
+   },
+   {
+    "name": "Balsa [103.343 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 103.34260794285711
+   },
+   {
+    "name": "Balsa [103.505 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 103.5045517153298
+   },
+   {
+    "name": "Balsa [103.647 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 103.64678063498751
+   },
+   {
+    "name": "Balsa [103.794 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 103.79374935570925
+   },
+   {
+    "name": "Balsa [104.002 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 104.0020813129148
+   },
+   {
+    "name": "Balsa [104.15 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 104.15012782898545
+   },
+   {
+    "name": "Balsa [104.722 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 104.72174251563447
+   },
+   {
+    "name": "Balsa [105.388 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 105.38769049646203
+   },
+   {
+    "name": "Balsa [105.441 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 105.44120148029405
+   },
+   {
+    "name": "Balsa [105.64 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 105.63957593386996
+   },
+   {
+    "name": "Balsa [105.722 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 105.72204795669319
+   },
+   {
+    "name": "Balsa [105.821 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 105.8213372525647
+   },
+   {
+    "name": "Balsa [105.943 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 105.94324877980749
+   },
+   {
+    "name": "Balsa [106.036 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 106.03580309453478
+   },
+   {
+    "name": "Balsa [106.45 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 106.45025132729437
+   },
+   {
+    "name": "Balsa [106.469 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 106.46919133238922
+   },
+   {
+    "name": "Balsa [106.596 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 106.59553645505507
+   },
+   {
+    "name": "Balsa [106.869 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 106.86900883663682
+   },
+   {
+    "name": "Balsa [106.992 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 106.99227200218462
+   },
+   {
+    "name": "Balsa [107.088 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 107.08802717053618
+   },
+   {
+    "name": "Balsa [107.316 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 107.31589034114039
+   },
+   {
+    "name": "Balsa [107.576 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 107.57591813786867
+   },
+   {
+    "name": "Balsa [107.942 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 107.94196621320592
+   },
+   {
+    "name": "Balsa [107.942 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 107.94196621320593
+   },
+   {
+    "name": "Balsa [108.221 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 108.22140168748082
+   },
+   {
+    "name": "Balsa [109.034 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 109.0344843345898
+   },
+   {
+    "name": "Balsa [109.043 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 109.04309250334983
+   },
+   {
+    "name": "Balsa [109.304 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 109.30396808509902
+   },
+   {
+    "name": "Balsa [109.7 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 109.6998957109243
+   },
+   {
+    "name": "Balsa [109.836 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 109.83567619281676
+   },
+   {
+    "name": "Balsa [109.905 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 109.90533021544236
+   },
+   {
+    "name": "Balsa [110.196 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 110.19552172978976
+   },
+   {
+    "name": "Balsa [110.227 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 110.22724212167266
+   },
+   {
+    "name": "Balsa [110.516 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 110.51555440833275
+   },
+   {
+    "name": "Balsa [110.733 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 110.73349433013657
+   },
+   {
+    "name": "Balsa [111.327 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.32727313325752
+   },
+   {
+    "name": "Balsa [111.336 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.33566239908181
+   },
+   {
+    "name": "Balsa [111.501 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.50122645715298
+   },
+   {
+    "name": "Balsa [111.596 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.59550400239583
+   },
+   {
+    "name": "Balsa [111.742 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.74202867811891
+   },
+   {
+    "name": "Balsa [111.75 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.74997777392812
+   },
+   {
+    "name": "Balsa [111.857 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.85729961358294
+   },
+   {
+    "name": "Balsa [111.868 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.86806033756541
+   },
+   {
+    "name": "Balsa [111.868 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 111.86806033756542
+   },
+   {
+    "name": "Balsa [112.025 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 112.02526777003361
+   },
+   {
+    "name": "Balsa [112.062 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 112.06225658057737
+   },
+   {
+    "name": "Balsa [112.319 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 112.31909509404255
+   },
+   {
+    "name": "Balsa [112.393 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 112.39326233310874
+   },
+   {
+    "name": "Balsa [112.483 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 112.48258731234652
+   },
+   {
+    "name": "Balsa [112.483 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 112.48258731234655
+   },
+   {
+    "name": "Balsa [112.778 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 112.77807756944823
+   },
+   {
+    "name": "Balsa [112.955 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 112.95547164685186
+   },
+   {
+    "name": "Balsa [113.385 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 113.38522977423717
+   },
+   {
+    "name": "Balsa [113.385 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 113.38522977423719
+   },
+   {
+    "name": "Balsa [113.535 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 113.53513925846003
+   },
+   {
+    "name": "Balsa [113.647 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 113.64702240280235
+   },
+   {
+    "name": "Balsa [113.795 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 113.7949528567606
+   },
+   {
+    "name": "Balsa [114.456 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 114.45603762783945
+   },
+   {
+    "name": "Balsa [114.585 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 114.58523522761162
+   },
+   {
+    "name": "Balsa [114.695 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 114.6949377765699
+   },
+   {
+    "name": "Balsa [114.719 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 114.71853702665273
+   },
+   {
+    "name": "Balsa [114.831 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 114.83147160800623
+   },
+   {
+    "name": "Balsa [115.03 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 115.02972321536605
+   },
+   {
+    "name": "Balsa [115.33 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 115.32990757193319
+   },
+   {
+    "name": "Balsa [115.598 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 115.5979994745816
+   },
+   {
+    "name": "Balsa [115.844 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 115.84418644771652
+   },
+   {
+    "name": "Balsa [116.522 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 116.52168630712355
+   },
+   {
+    "name": "Balsa [116.591 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 116.59108188210173
+   },
+   {
+    "name": "Balsa [117.228 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 117.22812975499022
+   },
+   {
+    "name": "Balsa [117.856 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 117.85631221618895
+   },
+   {
+    "name": "Balsa [118.093 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 118.09318703020445
+   },
+   {
+    "name": "Balsa [118.247 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 118.24659459920966
+   },
+   {
+    "name": "Balsa [118.333 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 118.33258111589231
+   },
+   {
+    "name": "Balsa [118.438 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 118.43834797307066
+   },
+   {
+    "name": "Balsa [118.838 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 118.83809040083669
+   },
+   {
+    "name": "Balsa [118.838 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 118.83809040083672
+   },
+   {
+    "name": "Balsa [118.891 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 118.89092061387841
+   },
+   {
+    "name": "Balsa [119.193 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 119.19263754895202
+   },
+   {
+    "name": "Balsa [119.605 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 119.60470112151407
+   },
+   {
+    "name": "Balsa [119.771 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 119.77099170183423
+   },
+   {
+    "name": "Balsa [120.117 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 120.11657065492135
+   },
+   {
+    "name": "Balsa [120.447 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 120.44699969451825
+   },
+   {
+    "name": "Balsa [120.536 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 120.53574183588609
+   },
+   {
+    "name": "Balsa [120.651 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 120.65123251285556
+   },
+   {
+    "name": "Balsa [120.752 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 120.75222357175245
+   },
+   {
+    "name": "Balsa [120.8 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 120.79967650272779
+   },
+   {
+    "name": "Balsa [120.886 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 120.88560080829896
+   },
+   {
+    "name": "Balsa [120.886 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 120.885600808299
+   },
+   {
+    "name": "Balsa [121.432 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 121.4324245151283
+   },
+   {
+    "name": "Balsa [121.917 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 121.9165543753576
+   },
+   {
+    "name": "Balsa [122.063 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 122.06263986970062
+   },
+   {
+    "name": "Balsa [122.391 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 122.39080406285711
+   },
+   {
+    "name": "Balsa [122.571 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 122.57124914286737
+   },
+   {
+    "name": "Balsa [122.916 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 122.91590005538794
+   },
+   {
+    "name": "Balsa [123.109 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 123.10884048954965
+   },
+   {
+    "name": "Balsa [123.535 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 123.53521712877784
+   },
+   {
+    "name": "Balsa [123.732 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 123.73227816231733
+   },
+   {
+    "name": "Balsa [123.926 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 123.92552049040287
+   },
+   {
+    "name": "Balsa [124.009 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 124.00861773086642
+   },
+   {
+    "name": "Balsa [124.15 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 124.14981050369921
+   },
+   {
+    "name": "Balsa [124.811 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 124.81089843228577
+   },
+   {
+    "name": "Balsa [125.166 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 125.1658876595636
+   },
+   {
+    "name": "Balsa [125.166 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 125.16588765956365
+   },
+   {
+    "name": "Balsa [125.171 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 125.17134667806523
+   },
+   {
+    "name": "Balsa [125.684 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 125.68410134216263
+   },
+   {
+    "name": "Balsa [125.684 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 125.68410134216265
+   },
+   {
+    "name": "Balsa [126.636 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 126.63643189216795
+   },
+   {
+    "name": "Balsa [126.835 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 126.8351597626108
+   },
+   {
+    "name": "Balsa [127.048 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 127.04807030900753
+   },
+   {
+    "name": "Balsa [127.104 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 127.10435269365608
+   },
+   {
+    "name": "Balsa [127.109 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 127.10875902120979
+   },
+   {
+    "name": "Balsa [127.176 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 127.17635352030352
+   },
+   {
+    "name": "Balsa [127.176 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 127.17635352030354
+   },
+   {
+    "name": "Balsa [127.67 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 127.66951874579787
+   },
+   {
+    "name": "Balsa [128.148 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 128.1477072
+   },
+   {
+    "name": "Balsa [128.167 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 128.16719698968035
+   },
+   {
+    "name": "Balsa [128.167 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 128.16719698968038
+   },
+   {
+    "name": "Balsa [128.436 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 128.43597025078307
+   },
+   {
+    "name": "Balsa [129.248 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 129.24753430813018
+   },
+   {
+    "name": "Balsa [129.316 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 129.31632952042904
+   },
+   {
+    "name": "Balsa [129.716 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 129.71638238113528
+   },
+   {
+    "name": "Balsa [130.307 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 130.30670319559047
+   },
+   {
+    "name": "Balsa [130.548 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 130.54775185217642
+   },
+   {
+    "name": "Balsa [130.885 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 130.88509215981796
+   },
+   {
+    "name": "Balsa [130.911 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 130.9112131482064
+   },
+   {
+    "name": "Balsa [130.946 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 130.94641890483504
+   },
+   {
+    "name": "Balsa [131.373 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 131.3728067770364
+   },
+   {
+    "name": "Balsa [131.418 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 131.41820962253578
+   },
+   {
+    "name": "Balsa [131.512 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 131.51238755558128
+   },
+   {
+    "name": "Balsa [131.567 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 131.56741438697964
+   },
+   {
+    "name": "Balsa [131.651 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 131.6505666179972
+   },
+   {
+    "name": "Balsa [131.651 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 131.65056661799727
+   },
+   {
+    "name": "Balsa [131.792 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 131.7919310526485
+   },
+   {
+    "name": "Balsa [132.041 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 132.04133044470973
+   },
+   {
+    "name": "Balsa [132.158 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 132.15825352159254
+   },
+   {
+    "name": "Balsa [132.202 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 132.20152711293585
+   },
+   {
+    "name": "Balsa [132.69 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 132.68964175956114
+   },
+   {
+    "name": "Balsa [132.7 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 132.69997439786766
+   },
+   {
+    "name": "Balsa [132.7 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 132.69997439786778
+   },
+   {
+    "name": "Balsa [132.719 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 132.71853467816547
+   },
+   {
+    "name": "Balsa [133.055 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 133.0551585451732
+   },
+   {
+    "name": "Balsa [133.088 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 133.0884510256761
+   },
+   {
+    "name": "Balsa [133.174 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 133.17352084015198
+   },
+   {
+    "name": "Balsa [133.179 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 133.17855500567757
+   },
+   {
+    "name": "Balsa [133.567 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 133.56678413157434
+   },
+   {
+    "name": "Balsa [133.818 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 133.81778636517328
+   },
+   {
+    "name": "Balsa [133.972 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 133.9721980427102
+   },
+   {
+    "name": "Balsa [134.258 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 134.25781404739007
+   },
+   {
+    "name": "Balsa [134.379 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 134.37934912575753
+   },
+   {
+    "name": "Balsa [134.458 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 134.45846499046328
+   },
+   {
+    "name": "Balsa [134.667 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 134.66696236912765
+   },
+   {
+    "name": "Balsa [134.753 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 134.75283987134276
+   },
+   {
+    "name": "Balsa [134.758 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 134.7581628574911
+   },
+   {
+    "name": "Balsa [134.833 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 134.83269806776283
+   },
+   {
+    "name": "Balsa [135.298 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 135.29753308389976
+   },
+   {
+    "name": "Balsa [135.616 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 135.6158838293752
+   },
+   {
+    "name": "Balsa [135.621 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 135.62107615801108
+   },
+   {
+    "name": "Balsa [137.169 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 137.16874507287935
+   },
+   {
+    "name": "Balsa [137.231 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 137.23053812740153
+   },
+   {
+    "name": "Balsa [137.345 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 137.34542988749413
+   },
+   {
+    "name": "Balsa [137.642 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 137.64195246395977
+   },
+   {
+    "name": "Balsa [137.741 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 137.74121274938386
+   },
+   {
+    "name": "Balsa [137.86 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 137.86048889763904
+   },
+   {
+    "name": "Balsa [138.129 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.12927243302528
+   },
+   {
+    "name": "Balsa [138.135 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.13487850872065
+   },
+   {
+    "name": "Balsa [138.267 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.26741554711464
+   },
+   {
+    "name": "Balsa [138.488 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.48757759823906
+   },
+   {
+    "name": "Balsa [138.579 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.57866455405156
+   },
+   {
+    "name": "Balsa [138.7 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.7004787196765
+   },
+   {
+    "name": "Balsa [138.7 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.70047871967654
+   },
+   {
+    "name": "Balsa [138.823 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.82299993175593
+   },
+   {
+    "name": "Balsa [138.823 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.82299993175596
+   },
+   {
+    "name": "Balsa [138.833 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.8333461404681
+   },
+   {
+    "name": "Balsa [138.893 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 138.8926034473067
+   },
+   {
+    "name": "Balsa [139.275 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 139.27529536232802
+   },
+   {
+    "name": "Balsa [139.275 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 139.27529536232805
+   },
+   {
+    "name": "Balsa [139.572 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 139.57171380934966
+   },
+   {
+    "name": "Balsa [139.838 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 139.83755182923602
+   },
+   {
+    "name": "Balsa [140.012 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 140.01169631158464
+   },
+   {
+    "name": "Balsa [140.017 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 140.01678524198945
+   },
+   {
+    "name": "Balsa [140.746 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 140.74558322070584
+   },
+   {
+    "name": "Balsa [140.857 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 140.85655508083187
+   },
+   {
+    "name": "Balsa [141.549 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 141.5486963814509
+   },
+   {
+    "name": "Balsa [141.698 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 141.6980911886964
+   },
+   {
+    "name": "Balsa [141.698 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 141.69809118869642
+   },
+   {
+    "name": "Balsa [141.856 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 141.8561146722865
+   },
+   {
+    "name": "Balsa [141.856 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 141.85611467228654
+   },
+   {
+    "name": "Balsa [142.557 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 142.55662553468707
+   },
+   {
+    "name": "Balsa [142.605 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 142.60527771381436
+   },
+   {
+    "name": "Balsa [142.735 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 142.7349105634133
+   },
+   {
+    "name": "Balsa [142.735 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 142.73491056341334
+   },
+   {
+    "name": "Balsa [143.188 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 143.18784805806223
+   },
+   {
+    "name": "Balsa [143.309 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 143.3085674291282
+   },
+   {
+    "name": "Balsa [143.417 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 143.41708141683557
+   },
+   {
+    "name": "Balsa [143.576 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 143.5764645002923
+   },
+   {
+    "name": "Balsa [143.643 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 143.64346312167712
+   },
+   {
+    "name": "Balsa [143.681 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 143.68050317460106
+   },
+   {
+    "name": "Balsa [143.681 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 143.68050317460109
+   },
+   {
+    "name": "Balsa [143.922 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 143.92175259109274
+   },
+   {
+    "name": "Balsa [144.079 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 144.0790070119892
+   },
+   {
+    "name": "Balsa [144.277 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 144.27725499015008
+   },
+   {
+    "name": "Balsa [145.565 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 145.5646585913313
+   },
+   {
+    "name": "Balsa [146.507 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 146.50749418483926
+   },
+   {
+    "name": "Balsa [146.515 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 146.5146260651449
+   },
+   {
+    "name": "Balsa [146.752 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 146.75220214521931
+   },
+   {
+    "name": "Balsa [147.344 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 147.34408175280618
+   },
+   {
+    "name": "Balsa [147.449 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 147.44922301880555
+   },
+   {
+    "name": "Balsa [147.621 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 147.62080831974964
+   },
+   {
+    "name": "Balsa [147.668 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 147.66804324415196
+   },
+   {
+    "name": "Balsa [147.668 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 147.66804324415205
+   },
+   {
+    "name": "Balsa [148.068 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 148.06791067825148
+   },
+   {
+    "name": "Balsa [148.13 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 148.13025067439716
+   },
+   {
+    "name": "Balsa [148.13 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 148.1302506743972
+   },
+   {
+    "name": "Balsa [148.195 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 148.19498677615397
+   },
+   {
+    "name": "Balsa [149.359 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 149.35889310294786
+   },
+   {
+    "name": "Balsa [149.429 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 149.42907098932318
+   },
+   {
+    "name": "Balsa [150.978 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 150.97839538681552
+   },
+   {
+    "name": "Balsa [151.092 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 151.0917257519541
+   },
+   {
+    "name": "Balsa [151.516 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 151.5160503391059
+   },
+   {
+    "name": "Balsa [151.516 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 151.51605033910593
+   },
+   {
+    "name": "Balsa [151.895 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 151.89482421834165
+   },
+   {
+    "name": "Balsa [152 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 151.99969699846318
+   },
+   {
+    "name": "Balsa [152 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 151.9996969984632
+   },
+   {
+    "name": "Balsa [153.599 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 153.59867464202176
+   },
+   {
+    "name": "Balsa [153.883 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 153.88323488294424
+   },
+   {
+    "name": "Balsa [154.109 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 154.1087886992623
+   },
+   {
+    "name": "Balsa [154.191 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 154.19097488601594
+   },
+   {
+    "name": "Balsa [154.358 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 154.35808014721786
+   },
+   {
+    "name": "Balsa [154.497 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 154.49736725499142
+   },
+   {
+    "name": "Balsa [154.664 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 154.66436535125771
+   },
+   {
+    "name": "Balsa [154.795 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 154.79466926778684
+   },
+   {
+    "name": "Balsa [154.795 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 154.79466926778687
+   },
+   {
+    "name": "Balsa [155.029 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 155.02905462678532
+   },
+   {
+    "name": "Balsa [155.085 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 155.08471467199394
+   },
+   {
+    "name": "Balsa [155.318 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 155.31820048579726
+   },
+   {
+    "name": "Balsa [155.998 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 155.99835889010524
+   },
+   {
+    "name": "Balsa [155.998 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 155.99835889010527
+   },
+   {
+    "name": "Balsa [156.427 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 156.42713924282288
+   },
+   {
+    "name": "Balsa [157.123 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 157.12254250652887
+   },
+   {
+    "name": "Balsa [157.302 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 157.30239851146314
+   },
+   {
+    "name": "Balsa [157.717 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 157.71677603318804
+   },
+   {
+    "name": "Balsa [157.925 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 157.9251432479136
+   },
+   {
+    "name": "Balsa [158.316 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 158.31598351615685
+   },
+   {
+    "name": "Balsa [158.374 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 158.37386923242616
+   },
+   {
+    "name": "Balsa [159.013 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 159.01252080326825
+   },
+   {
+    "name": "Balsa [159.013 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 159.0125208032683
+   },
+   {
+    "name": "Balsa [159.261 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 159.26095791130106
+   },
+   {
+    "name": "Balsa [160.261 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 160.26107530973218
+   },
+   {
+    "name": "Balsa [160.873 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 160.87311116956187
+   },
+   {
+    "name": "Balsa [160.873 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 160.8731111695619
+   },
+   {
+    "name": "Balsa [162.352 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 162.3521235178439
+   },
+   {
+    "name": "Balsa [162.785 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 162.7846484096092
+   },
+   {
+    "name": "Balsa [163.616 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 163.61608015360545
+   },
+   {
+    "name": "Balsa [163.687 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 163.6869429780446
+   },
+   {
+    "name": "Balsa [163.69 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 163.69032788437633
+   },
+   {
+    "name": "Balsa [163.69 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 163.69032788437636
+   },
+   {
+    "name": "Balsa [163.719 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 163.7186203212575
+   },
+   {
+    "name": "Balsa [164.333 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 164.33266836121
+   },
+   {
+    "name": "Balsa [164.841 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 164.84058696854885
+   },
+   {
+    "name": "Balsa [165.736 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 165.73565897646017
+   },
+   {
+    "name": "Balsa [166.137 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 166.13723831163543
+   },
+   {
+    "name": "Balsa [167.295 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 167.29468074609105
+   },
+   {
+    "name": "Balsa [167.485 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 167.4847729931694
+   },
+   {
+    "name": "Balsa [168.164 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 168.16393470742784
+   },
+   {
+    "name": "Balsa [168.293 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 168.2931162245069
+   },
+   {
+    "name": "Balsa [168.377 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 168.37694942690126
+   },
+   {
+    "name": "Balsa [168.775 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 168.77459877578826
+   },
+   {
+    "name": "Balsa [168.788 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 168.78764315233323
+   },
+   {
+    "name": "Balsa [169.018 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 169.01750711618325
+   },
+   {
+    "name": "Balsa [169.819 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 169.81850001070094
+   },
+   {
+    "name": "Balsa [169.819 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 169.81850001070103
+   },
+   {
+    "name": "Balsa [170.865 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 170.8654665173653
+   },
+   {
+    "name": "Balsa [170.941 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 170.94143891827952
+   },
+   {
+    "name": "Balsa [171.086 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 171.08554382055814
+   },
+   {
+    "name": "Balsa [171.887 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 171.8871833890379
+   },
+   {
+    "name": "Balsa [171.894 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 171.89443321946376
+   },
+   {
+    "name": "Balsa [171.898 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 171.89830785550342
+   },
+   {
+    "name": "Balsa [173.312 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 173.31223477886354
+   },
+   {
+    "name": "Balsa [173.617 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 173.61705354084887
+   },
+   {
+    "name": "Balsa [173.632 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 173.63200537296422
+   },
+   {
+    "name": "Balsa [173.638 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 173.63771852313812
+   },
+   {
+    "name": "Balsa [174.183 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 174.18347478808167
+   },
+   {
+    "name": "Balsa [174.564 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 174.56424559740523
+   },
+   {
+    "name": "Balsa [174.564 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 174.56424559740526
+   },
+   {
+    "name": "Balsa [176.05 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 176.05010443703748
+   },
+   {
+    "name": "Balsa [176.249 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 176.24912098601067
+   },
+   {
+    "name": "Balsa [176.846 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 176.84575016132771
+   },
+   {
+    "name": "Balsa [176.851 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 176.85096499154676
+   },
+   {
+    "name": "Balsa [176.918 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 176.91823739485818
+   },
+   {
+    "name": "Balsa [178.436 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 178.43594323514333
+   },
+   {
+    "name": "Balsa [178.711 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 178.71051753309922
+   },
+   {
+    "name": "Balsa [178.72 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 178.72037623377193
+   },
+   {
+    "name": "Balsa [178.727 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 178.72735294943777
+   },
+   {
+    "name": "Balsa [179.554 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 179.55386623910616
+   },
+   {
+    "name": "Balsa [179.579 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 179.57921686497937
+   },
+   {
+    "name": "Balsa [179.922 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 179.92192334414668
+   },
+   {
+    "name": "Balsa [180.993 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 180.9927706679431
+   },
+   {
+    "name": "Balsa [180.993 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 180.99277066794315
+   },
+   {
+    "name": "Balsa [181.602 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 181.60224164393793
+   },
+   {
+    "name": "Balsa [181.717 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 181.71664395943847
+   },
+   {
+    "name": "Balsa [182.247 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 182.2468142502159
+   },
+   {
+    "name": "Balsa [182.252 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 182.25165876571108
+   },
+   {
+    "name": "Balsa [182.534 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 182.533977292257
+   },
+   {
+    "name": "Balsa [182.733 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 182.73282720936544
+   },
+   {
+    "name": "Balsa [183.202 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 183.2015397343969
+   },
+   {
+    "name": "Balsa [183.798 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 183.79824274631423
+   },
+   {
+    "name": "Balsa [185.777 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 185.77744594890152
+   },
+   {
+    "name": "Balsa [186.292 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 186.29212145898242
+   },
+   {
+    "name": "Balsa [186.451 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 186.4509162589869
+   },
+   {
+    "name": "Balsa [186.451 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 186.45091625898692
+   },
+   {
+    "name": "Balsa [186.565 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 186.56465020503694
+   },
+   {
+    "name": "Balsa [187.512 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 187.51158459181954
+   },
+   {
+    "name": "Balsa [188.319 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 188.3185521850924
+   },
+   {
+    "name": "Balsa [188.368 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 188.36772486901262
+   },
+   {
+    "name": "Balsa [192.007 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 192.00684837262892
+   },
+   {
+    "name": "Balsa [193.29 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 193.28980554211313
+   },
+   {
+    "name": "Balsa [193.308 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 193.3076546270169
+   },
+   {
+    "name": "Balsa [194.268 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 194.26751419140479
+   },
+   {
+    "name": "Balsa [194.506 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 194.5060157212329
+   },
+   {
+    "name": "Balsa [195.292 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 195.2918152913717
+   },
+   {
+    "name": "Balsa [196.12 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 196.11976990476577
+   },
+   {
+    "name": "Balsa [196.402 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 196.40233863848005
+   },
+   {
+    "name": "Balsa [197.437 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 197.43689239989234
+   },
+   {
+    "name": "Balsa [199.497 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 199.49720822097163
+   },
+   {
+    "name": "Balsa [200.414 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 200.41432254137715
+   },
+   {
+    "name": "Balsa [200.429 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 200.42872375799965
+   },
+   {
+    "name": "Balsa [200.614 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 200.6137925582744
+   },
+   {
+    "name": "Balsa [201.105 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 201.1049140289269
+   },
+   {
+    "name": "Balsa [205.968 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 205.96822968462214
+   },
+   {
+    "name": "Balsa [207.423 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 207.42315595440317
+   },
+   {
+    "name": "Balsa [207.439 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 207.43877774598838
+   },
+   {
+    "name": "Balsa [212.354 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 212.35412817703488
+   },
+   {
+    "name": "Balsa [215.564 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 215.56407759627137
+   },
+   {
+    "name": "Balsa [216.648 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 216.64821588016642
+   },
+   {
+    "name": "Balsa [216.742 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 216.74176715691692
+   },
+   {
+    "name": "Balsa [216.742 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 216.74176715691698
+   },
+   {
+    "name": "Balsa [217.861 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 217.860872636332
+   },
+   {
+    "name": "Balsa [219.504 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 219.50403364472592
+   },
+   {
+    "name": "Balsa [222.229 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 222.22929568829127
+   },
+   {
+    "name": "Balsa [224.177 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 224.17746967844
+   },
+   {
+    "name": "Balsa [224.899 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 224.89868674644035
+   },
+   {
+    "name": "Balsa [225.004 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 225.00366664208275
+   },
+   {
+    "name": "Balsa [225.222 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 225.22205293787064
+   },
+   {
+    "name": "Balsa [228.567 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 228.56724517063557
+   },
+   {
+    "name": "Balsa [228.567 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 228.56724517063566
+   },
+   {
+    "name": "Balsa [231.072 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 231.07216578631477
+   },
+   {
+    "name": "Balsa [231.072 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 231.0721657863148
+   },
+   {
+    "name": "Balsa [231.81 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 231.80966459117275
+   },
+   {
+    "name": "Balsa [235.733 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 235.73267470106046
+   },
+   {
+    "name": "Balsa [235.733 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 235.73267470106052
+   },
+   {
+    "name": "Balsa [237.73 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 237.73047398505227
+   },
+   {
+    "name": "Balsa [250.931 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 250.93112409319167
+   },
+   {
+    "name": "Balsa [251.242 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 251.2421895741809
+   },
+   {
+    "name": "Balsa [252.435 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 252.43514175506178
+   },
+   {
+    "name": "Balsa [256.098 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 256.0979719566927
+   },
+   {
+    "name": "Balsa [260.426 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 260.4261558622331
+   },
+   {
+    "name": "Balsa [260.426 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 260.42615586223326
+   },
+   {
+    "name": "Balsa [260.659 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 260.65927126791
+   },
+   {
+    "name": "Balsa [262.287 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 262.2873866730131
+   },
+   {
+    "name": "Balsa [262.881 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 262.88092876632476
+   },
+   {
+    "name": "Balsa [268.933 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 268.93286056102414
+   },
+   {
+    "name": "Balsa [275.996 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 275.9958710858337
+   },
+   {
+    "name": "Balsa [276.351 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 276.35066012685394
+   },
+   {
+    "name": "Balsa [276.351 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 276.350660126854
+   },
+   {
+    "name": "Balsa [284.054 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 284.0535835411453
+   },
+   {
+    "name": "Balsa [284.054 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 284.0535835411454
+   },
+   {
+    "name": "Balsa [296.892 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 296.89202103588593
+   },
+   {
+    "name": "Balsa [307.69 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 307.68977870156823
+   },
+   {
+    "name": "Balsa [331.847 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 331.8467207596999
+   },
+   {
+    "name": "Balsa [331.847 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 331.8467207597001
+   },
+   {
+    "name": "Balsa [335.744 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 335.7436881297259
+   },
+   {
+    "name": "Balsa [416.058 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 416.05772050948394
+   },
+   {
+    "name": "Balsa [477.532 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 477.5319496808645
+   },
+   {
+    "name": "Balsa [477.532 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 477.53194968086484
+   },
+   {
+    "name": "Balsa [506.737 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 506.7369788957591
+   },
+   {
+    "name": "Balsa [511.523 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 511.52304876896886
+   },
+   {
+    "name": "Balsa [584.748 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 584.7480696860373
+   },
+   {
+    "name": "Balsa [915.437 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 915.4366842922472
+   },
+   {
+    "name": "Balsa [1051.5 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 1051.503581471388
+   },
+   {
+    "name": "Balsa [1076.5 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 1076.4972066249052
+   },
+   {
+    "name": "Balsa [2155.57 kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": 2155.5653902700315
+   },
+   {
+    "name": "Balsa [inf kg/m3]",
+    "openrocket_name": "Balsa",
+    "density": Infinity
+   },
+   {
+    "name": "Balsa, bulk, 6lb/ft3",
+    "openrocket_name": "Balsa, bulk, 6lb/ft3",
+    "density": 96.0
+   },
+   {
+    "name": "Balsa, bulk, 7 lb/ft3",
+    "openrocket_name": "Balsa, bulk, 7 lb/ft3",
+    "density": 112.0
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [31.4532 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 31.4532406714352
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [37.0089 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 37.00893774022229
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [50.5062 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 50.50616574787203
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [64.594 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 64.59397738362819
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [71.187 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 71.1870309625826
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [71.33 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 71.32998671688273
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [74.0098 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 74.00982403752879
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [76.9112 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 76.91117066285815
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [79.0062 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 79.00623828216463
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [80.3632 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 80.36317445052946
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [82.2102 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 82.21023526177069
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [82.8851 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 82.88505880174614
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [87.1769 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 87.17689849515624
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [88.4736 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 88.47360112615362
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [90.8604 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 90.86038650450658
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [95.3218 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 95.32180852918772
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [95.3523 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 95.35230895131338
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [95.3998 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 95.39982779759406
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [96.7044 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 96.70440355450754
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [98.1489 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 98.14885469340399
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [98.5398 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 98.53976311548331
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [99.6976 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 99.69758991585934
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [103.785 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 103.78455830969277
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [103.956 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 103.95625739968521
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [104.13 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 104.12961927715195
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [106.721 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 106.72144504582973
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [106.836 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 106.83578568747646
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [106.99 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 106.98975222367991
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [109.856 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 109.85632124357103
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [111.481 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 111.48086778617885
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [112 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 112.0
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [113.657 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 113.65735951399446
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [116.126 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 116.1259039439363
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [118.047 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 118.04667797178323
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [122.809 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 122.80864211285663
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [123.51 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 123.51010652064132
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [124.125 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 124.12511109844287
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [124.259 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 124.25914234715293
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [125.129 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 125.12933746179291
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [127.296 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 127.29624265567381
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [127.747 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 127.74664048305313
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [130.532 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 130.53153888787523
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [133.724 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 133.7237950594826
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [135.859 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 135.85904166998398
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [135.889 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 135.8890166313847
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [136.831 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 136.83131700128922
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [137.501 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 137.50088657694812
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [137.664 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 137.6640898863545
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [137.923 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 137.92287063645136
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [139.182 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 139.18232091024765
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [140.21 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 140.2104373170729
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [140.222 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 140.22229815971818
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [148.839 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 148.83949850006303
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [153.355 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 153.35516581554845
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [154.101 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 154.10083210053514
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [154.907 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 154.90658924377075
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [155.259 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 155.25875803079182
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [162.484 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 162.4839312823815
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [166.47 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 166.47023140248277
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [166.577 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 166.57715933829988
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [168.602 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 168.60206243867503
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [174.129 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 174.12942029133447
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [174.89 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 174.89043565751422
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [179.828 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 179.82778663640164
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [180.469 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 180.46925000875686
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [184.139 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 184.1394382521271
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [184.139 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 184.1394382521272
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [184.942 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 184.94232855120313
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [189.513 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 189.51250507699868
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [191.994 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 191.99386492243588
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [201.049 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 201.04854998856774
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [201.201 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 201.20130599055915
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [204.255 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 204.2548458827253
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [204.407 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 204.40712424213442
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [209.632 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 209.6319550159511
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [211.45 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 211.44987650476622
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [214.168 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 214.16826679653622
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [216.743 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 216.74316375769408
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [235.662 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 235.66186988610096
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [253.149 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 253.14940676551936
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [282.814 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 282.8144019914658
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [298.758 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 298.7577379603759
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [307.243 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 307.24342133556746
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [579.477 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 579.4770605095621
+   },
+   {
+    "name": "Balsa, bulk, 7lb/ft3 [2259.96 kg/m3]",
+    "openrocket_name": "Balsa, bulk, 7lb/ft3",
+    "density": 2259.960535987292
+   },
+   {
+    "name": "Balsa, bulk, 8 lb/ft3",
+    "openrocket_name": "Balsa, bulk, 8 lb/ft3",
+    "density": 56.95740643698042
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [96.7952 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 96.79516733136853
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [112 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 112.0
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [129.291 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 129.29097286231072
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [133.907 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 133.9066814887197
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [137.303 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 137.30336937712704
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [161.985 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 161.98453471765265
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [166.42 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 166.4198842727102
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [191.575 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 191.57467320114839
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [201.256 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 201.2557379014018
+   },
+   {
+    "name": "Balsa, bulk, BMS typical [302.809 kg/m3]",
+    "openrocket_name": "Balsa, bulk, BMS typical",
+    "density": 302.808571100586
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [0 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 0.0
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [96.7044 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 96.70440355450754
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [97.5121 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 97.5120636695011
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [116.126 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 116.1259039439363
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [133.907 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 133.9066814887197
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [134.882 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 134.88164995094002
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [137.189 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 137.18930590223977
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [145.931 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 145.930762578461
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [153.577 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 153.57680274635803
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [160.2 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 160.2
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [166.023 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 166.02285751132425
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [168.423 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 168.42347390731584
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [186.701 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 186.70115589498826
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [231.351 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 231.35057386106206
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [544.388 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 544.3884306429893
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [579.477 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 579.4770605095621
+   },
+   {
+    "name": "Balsa, bulk, Estes typical [810.082 kg/m3]",
+    "openrocket_name": "Balsa, bulk, Estes typical",
+    "density": 810.0818109622329
+   },
+   {
+    "name": "Birch [680 kg/m3]",
+    "openrocket_name": "Birch",
+    "density": 680.0
+   },
+   {
+    "name": "Birch [680.785 kg/m3]",
+    "openrocket_name": "Birch",
+    "density": 680.7846945000001
+   },
+   {
+    "name": "Birch [680.8 kg/m3]",
+    "openrocket_name": "Birch",
+    "density": 680.8
+   },
+   {
+    "name": "Brass [8553.86 kg/m3]",
+    "openrocket_name": "Brass",
+    "density": 8553.8594556
+   },
+   {
+    "name": "Brass [8554 kg/m3]",
+    "openrocket_name": "Brass",
+    "density": 8554.0
+   },
+   {
+    "name": "Carbon fiber epoxy composite, Madcow FWCF, bulk",
+    "openrocket_name": "Carbon fiber epoxy composite, Madcow FWCF, bulk",
+    "density": 1250.0
+   },
+   {
+    "name": "Copper (rolled) [8906 kg/m3]",
+    "openrocket_name": "Copper (rolled)",
+    "density": 8906.0
+   },
+   {
+    "name": "Copper (rolled) [8906.27 kg/m3]",
+    "openrocket_name": "Copper (rolled)",
+    "density": 8906.2656504
+   },
+   {
+    "name": "Delrin [734.755 kg/m3]",
+    "openrocket_name": "Delrin",
+    "density": 734.7547784740698
+   },
+   {
+    "name": "Delrin [806.986 kg/m3]",
+    "openrocket_name": "Delrin",
+    "density": 806.986459971087
+   },
+   {
+    "name": "Delrin [964.303 kg/m3]",
+    "openrocket_name": "Delrin",
+    "density": 964.3031373843921
+   },
+   {
+    "name": "Delrin [997.013 kg/m3]",
+    "openrocket_name": "Delrin",
+    "density": 997.0129438821765
+   },
+   {
+    "name": "Delrin [998.527 kg/m3]",
+    "openrocket_name": "Delrin",
+    "density": 998.5274976789511
+   },
+   {
+    "name": "Delrin [1178.73 kg/m3]",
+    "openrocket_name": "Delrin",
+    "density": 1178.7278102349876
+   },
+   {
+    "name": "Delrin [1263.44 kg/m3]",
+    "openrocket_name": "Delrin",
+    "density": 1263.441086779584
+   },
+   {
+    "name": "Fiber",
+    "openrocket_name": "Fiber",
+    "density": 656.7569994
+   },
+   {
+    "name": "Fiber, bulk",
+    "openrocket_name": "Fiber, bulk",
+    "density": 657.0
+   },
+   {
+    "name": "Fiber, vulcanized, Coupler, BT-50, bulk",
+    "openrocket_name": "Fiber, vulcanized, Coupler, BT-50, bulk",
+    "density": 819.47
+   },
+   {
+    "name": "Fiber, vulcanized, Coupler, BT-55, bulk",
+    "openrocket_name": "Fiber, vulcanized, Coupler, BT-55, bulk",
+    "density": 1100.0
+   },
+   {
+    "name": "Fiber, vulcanized, Coupler, BT-60, bulk",
+    "openrocket_name": "Fiber, vulcanized, Coupler, BT-60, bulk",
+    "density": 986.74
+   },
+   {
+    "name": "Fiber, vulcanized, Coupler, BT-70, bulk",
+    "openrocket_name": "Fiber, vulcanized, Coupler, BT-70, bulk",
+    "density": 793.27
+   },
+   {
+    "name": "Fiber, vulcanized, Coupler, BT-80, bulk",
+    "openrocket_name": "Fiber, vulcanized, Coupler, BT-80, bulk",
+    "density": 773.92
+   },
+   {
+    "name": "Fiber, vulcanized, Coupler, thick, BT-50, bulk",
+    "openrocket_name": "Fiber, vulcanized, Coupler, thick, BT-50, bulk",
+    "density": 862.6
+   },
+   {
+    "name": "Fiber, vulcanized, Motor Mount, BT-50, bulk",
+    "openrocket_name": "Fiber, vulcanized, Motor Mount, BT-50, bulk",
+    "density": 1638.94
+   },
+   {
+    "name": "Fiberglass [128.148 kg/m3]",
+    "openrocket_name": "Fiberglass",
+    "density": 128.147704
+   },
+   {
+    "name": "Fiberglass [1081 kg/m3]",
+    "openrocket_name": "Fiberglass",
+    "density": 1081.0001265855267
+   },
+   {
+    "name": "Fiberglass [1291.66 kg/m3]",
+    "openrocket_name": "Fiberglass",
+    "density": 1291.6627150914574
+   },
+   {
+    "name": "Fiberglass [1320.93 kg/m3]",
+    "openrocket_name": "Fiberglass",
+    "density": 1320.9346191957006
+   },
+   {
+    "name": "Fiberglass, G10, bulk",
+    "openrocket_name": "Fiberglass, G10, bulk",
+    "density": 1800.0
+   },
+   {
+    "name": "Fiberglass, G12, filament wound tube, bulk",
+    "openrocket_name": "Fiberglass, G12, filament wound tube, bulk",
+    "density": 1820.0
+   },
+   {
+    "name": "Fiberglass, generic, bulk [1084.85 kg/m3]",
+    "openrocket_name": "Fiberglass, generic, bulk",
+    "density": 1084.8522505876388
+   },
+   {
+    "name": "Fiberglass, generic, bulk [1135.04 kg/m3]",
+    "openrocket_name": "Fiberglass, generic, bulk",
+    "density": 1135.0385490911451
+   },
+   {
+    "name": "Fiberglass, generic, bulk [1231.12 kg/m3]",
+    "openrocket_name": "Fiberglass, generic, bulk",
+    "density": 1231.1243423347887
+   },
+   {
+    "name": "Fiberglass, generic, bulk [1264.74 kg/m3]",
+    "openrocket_name": "Fiberglass, generic, bulk",
+    "density": 1264.7417324683274
+   },
+   {
+    "name": "Fiberglass, generic, bulk [1279.55 kg/m3]",
+    "openrocket_name": "Fiberglass, generic, bulk",
+    "density": 1279.546681841338
+   },
+   {
+    "name": "Fiberglass, generic, bulk [1336.9 kg/m3]",
+    "openrocket_name": "Fiberglass, generic, bulk",
+    "density": 1336.8975878716992
+   },
+   {
+    "name": "Fiberglass, generic, bulk [1483.49 kg/m3]",
+    "openrocket_name": "Fiberglass, generic, bulk",
+    "density": 1483.486434589024
+   },
+   {
+    "name": "Fiberglass, generic, bulk [2637.5 kg/m3]",
+    "openrocket_name": "Fiberglass, generic, bulk",
+    "density": 2637.5024507200023
+   },
+   {
+    "name": "Foam, urethane, bulk [66.4308 kg/m3]",
+    "openrocket_name": "Foam, urethane, bulk",
+    "density": 66.43084672567139
+   },
+   {
+    "name": "Foam, urethane, bulk [66.7085 kg/m3]",
+    "openrocket_name": "Foam, urethane, bulk",
+    "density": 66.7084756011406
+   },
+   {
+    "name": "Foam, urethane, bulk [69.3159 kg/m3]",
+    "openrocket_name": "Foam, urethane, bulk",
+    "density": 69.31589490160005
+   },
+   {
+    "name": "Foam, urethane, bulk [114.179 kg/m3]",
+    "openrocket_name": "Foam, urethane, bulk",
+    "density": 114.1791090594608
+   },
+   {
+    "name": "Foam, urethane, bulk [130.414 kg/m3]",
+    "openrocket_name": "Foam, urethane, bulk",
+    "density": 130.4142798612283
+   },
+   {
+    "name": "Foam, urethane, bulk [141.303 kg/m3]",
+    "openrocket_name": "Foam, urethane, bulk",
+    "density": 141.3033075690051
+   },
+   {
+    "name": "Kraft phenolic [564.418 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 564.4184226040621
+   },
+   {
+    "name": "Kraft phenolic [607.098 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 607.0978842436787
+   },
+   {
+    "name": "Kraft phenolic [739.275 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 739.2746330760608
+   },
+   {
+    "name": "Kraft phenolic [743.695 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 743.6949081985064
+   },
+   {
+    "name": "Kraft phenolic [782.228 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 782.2278823965997
+   },
+   {
+    "name": "Kraft phenolic [785.469 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 785.4690245190869
+   },
+   {
+    "name": "Kraft phenolic [859.554 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 859.5544301667925
+   },
+   {
+    "name": "Kraft phenolic [958.705 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 958.7050344900001
+   },
+   {
+    "name": "Kraft phenolic [959 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 959.0
+   },
+   {
+    "name": "Kraft phenolic [1188.61 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 1188.6076518747723
+   },
+   {
+    "name": "Kraft phenolic [8343.55 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 8343.548589122256
+   },
+   {
+    "name": "Kraft phenolic [9319.88 kg/m3]",
+    "openrocket_name": "Kraft phenolic",
+    "density": 9319.876229260268
+   },
+   {
+    "name": "Light Ply",
+    "openrocket_name": "Light Ply",
+    "density": 0.0
+   },
+   {
+    "name": "Mylar, bulk",
+    "openrocket_name": "Mylar, bulk",
+    "density": 1390.0
+   },
+   {
+    "name": "Nylon [212.73 kg/m3]",
+    "openrocket_name": "Nylon",
+    "density": 212.73036595434928
+   },
+   {
+    "name": "PML Quantum polymer",
+    "openrocket_name": "PML Quantum polymer",
+    "density": 1072.8
+   },
+   {
+    "name": "PML glassed phenolic",
+    "openrocket_name": "PML glassed phenolic",
+    "density": 1077.7
+   },
+   {
+    "name": "PML kraft phenolic [952.8 kg/m3]",
+    "openrocket_name": "PML kraft phenolic",
+    "density": 952.8
+   },
+   {
+    "name": "PML kraft phenolic [2947.52 kg/m3]",
+    "openrocket_name": "PML kraft phenolic",
+    "density": 2947.5184291545465
+   },
+   {
+    "name": "PML kraft phenolic [3035.49 kg/m3]",
+    "openrocket_name": "PML kraft phenolic",
+    "density": 3035.489421218394
+   },
+   {
+    "name": "PML kraft phenolic [3187.26 kg/m3]",
+    "openrocket_name": "PML kraft phenolic",
+    "density": 3187.2638922793135
+   },
+   {
+    "name": "PML kraft phenolic [3555.58 kg/m3]",
+    "openrocket_name": "PML kraft phenolic",
+    "density": 3555.5812836209075
+   },
+   {
+    "name": "PML kraft phenolic [3625.24 kg/m3]",
+    "openrocket_name": "PML kraft phenolic",
+    "density": 3625.241651626555
+   },
+   {
+    "name": "PML kraft phenolic [3702.7 kg/m3]",
+    "openrocket_name": "PML kraft phenolic",
+    "density": 3702.696006872336
+   },
+   {
+    "name": "PML kraft phenolic [4816.18 kg/m3]",
+    "openrocket_name": "PML kraft phenolic",
+    "density": 4816.176459544532
+   },
+   {
+    "name": "Paper [9.27735 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 9.277354525279051
+   },
+   {
+    "name": "Paper [92.5581 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 92.55806485958009
+   },
+   {
+    "name": "Paper [523.595 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 523.5948340553342
+   },
+   {
+    "name": "Paper [608.702 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 608.7016092000001
+   },
+   {
+    "name": "Paper [671.179 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 671.1787601020637
+   },
+   {
+    "name": "Paper [678.767 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 678.7672914552744
+   },
+   {
+    "name": "Paper [707.762 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 707.7619778704078
+   },
+   {
+    "name": "Paper [799.366 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 799.3657841836566
+   },
+   {
+    "name": "Paper [904.461 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 904.4614393809959
+   },
+   {
+    "name": "Paper [921.334 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 921.3339368683285
+   },
+   {
+    "name": "Paper [943.743 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 943.7432851449372
+   },
+   {
+    "name": "Paper [948.621 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 948.6205114247576
+   },
+   {
+    "name": "Paper [958.438 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 958.4384020325161
+   },
+   {
+    "name": "Paper [982.402 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 982.4021805224279
+   },
+   {
+    "name": "Paper [989.531 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 989.5313690603297
+   },
+   {
+    "name": "Paper [1100.84 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1100.8403336101699
+   },
+   {
+    "name": "Paper [1119.21 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1119.2084586035558
+   },
+   {
+    "name": "Paper [1121.29 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1121.2924380000002
+   },
+   {
+    "name": "Paper [1142.83 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1142.8295552783877
+   },
+   {
+    "name": "Paper [1157.29 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1157.293684051717
+   },
+   {
+    "name": "Paper [1180.64 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1180.637545786431
+   },
+   {
+    "name": "Paper [1183.66 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1183.6581827822317
+   },
+   {
+    "name": "Paper [1201.3 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1201.2962628317443
+   },
+   {
+    "name": "Paper [1381.74 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1381.7400442051246
+   },
+   {
+    "name": "Paper [1449.76 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1449.7579968869893
+   },
+   {
+    "name": "Paper [1464.46 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1464.4577951579736
+   },
+   {
+    "name": "Paper [1660.71 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1660.7081241354406
+   },
+   {
+    "name": "Paper [1672.08 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1672.0768159065726
+   },
+   {
+    "name": "Paper [1694.61 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1694.6069239506626
+   },
+   {
+    "name": "Paper [1695.22 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1695.2156189664495
+   },
+   {
+    "name": "Paper [1718.71 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1718.7085108678887
+   },
+   {
+    "name": "Paper [1768.81 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1768.8081807823712
+   },
+   {
+    "name": "Paper [1887.82 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1887.818967896635
+   },
+   {
+    "name": "Paper [1964.5 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 1964.5010724890014
+   },
+   {
+    "name": "Paper [2224.95 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 2224.9462904326115
+   },
+   {
+    "name": "Paper [8691.2 kg/m3]",
+    "openrocket_name": "Paper",
+    "density": 8691.196447002392
+   },
+   {
+    "name": "Paper, bulk",
+    "openrocket_name": "Paper, bulk",
+    "density": 0.0011
+   },
+   {
+    "name": "Paper, kraft glassine, LOC MMTHD avg",
+    "openrocket_name": "Paper, kraft glassine, LOC MMTHD avg",
+    "density": 1220.6
+   },
+   {
+    "name": "Paper, kraft glassine, LOC tube avg",
+    "openrocket_name": "Paper, kraft glassine, LOC tube avg",
+    "density": 855.2
+   },
+   {
+    "name": "Paper, kraft, 2.6\", bulk",
+    "openrocket_name": "Paper, kraft, 2.6\", bulk",
+    "density": 666.668
+   },
+   {
+    "name": "Paper, kraft, 29mm, heavy, bulk",
+    "openrocket_name": "Paper, kraft, 29mm, heavy, bulk",
+    "density": 850.3
+   },
+   {
+    "name": "Paper, kraft, LOC coupler avg",
+    "openrocket_name": "Paper, kraft, LOC coupler avg",
+    "density": 789.6
+   },
+   {
+    "name": "Paper, kraft, LOC coupler stiffener avg",
+    "openrocket_name": "Paper, kraft, LOC coupler stiffener avg",
+    "density": 603.3
+   },
+   {
+    "name": "Paper, kraft, heavy, BT-29, coupler, bulk",
+    "openrocket_name": "Paper, kraft, heavy, BT-29, coupler, bulk",
+    "density": 620.14
+   },
+   {
+    "name": "Paper, kraft, heavy, bulk",
+    "openrocket_name": "Paper, kraft, heavy, bulk",
+    "density": 937.5
+   },
+   {
+    "name": "Paper, spiral kraft glassine, 1/4\" Lugs, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, 1/4\" Lugs, bulk",
+    "density": 616.44
+   },
+   {
+    "name": "Paper, spiral kraft glassine, 1/8\" Lugs, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, 1/8\" Lugs, bulk",
+    "density": 2525.42
+   },
+   {
+    "name": "Paper, spiral kraft glassine, 3\", bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, 3\", bulk",
+    "density": 910.05
+   },
+   {
+    "name": "Paper, spiral kraft glassine, 3/16\" Lugs, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, 3/16\" Lugs, bulk",
+    "density": 1498.77
+   },
+   {
+    "name": "Paper, spiral kraft glassine, 4\", bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, 4\", bulk",
+    "density": 786.07
+   },
+   {
+    "name": "Paper, spiral kraft glassine, BMS T50 heavy, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, BMS T50 heavy, bulk",
+    "density": 1120.0
+   },
+   {
+    "name": "Paper, spiral kraft glassine, BMS T70 heavy, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, BMS T70 heavy, bulk",
+    "density": 1130.0
+   },
+   {
+    "name": "Paper, spiral kraft glassine, BMS T80 heavy, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, BMS T80 heavy, bulk",
+    "density": 1131.0
+   },
+   {
+    "name": "Paper, spiral kraft glassine, BMS avg, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, BMS avg, bulk",
+    "density": 894.4
+   },
+   {
+    "name": "Paper, spiral kraft glassine, BT-20, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, BT-20, bulk",
+    "density": 975.738
+   },
+   {
+    "name": "Paper, spiral kraft glassine, BT-50, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, BT-50, bulk",
+    "density": 948.431
+   },
+   {
+    "name": "Paper, spiral kraft glassine, BT-70, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, BT-70, bulk",
+    "density": 928.849
+   },
+   {
+    "name": "Paper, spiral kraft glassine, BT-80, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, BT-80, bulk",
+    "density": 816.18
+   },
+   {
+    "name": "Paper, spiral kraft glassine, Estes avg, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, Estes avg, bulk",
+    "density": 894.4
+   },
+   {
+    "name": "Paper, spiral kraft glassine, Rocketarium, bulk",
+    "openrocket_name": "Paper, spiral kraft glassine, Rocketarium, bulk",
+    "density": 782.88
+   },
+   {
+    "name": "Paper, spiral kraft glassine, bulk [782.88 kg/m3]",
+    "openrocket_name": "Paper, spiral kraft glassine, bulk",
+    "density": 782.88
+   },
+   {
+    "name": "Paper, spiral kraft glassine, bulk [798.85 kg/m3]",
+    "openrocket_name": "Paper, spiral kraft glassine, bulk",
+    "density": 798.85
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C188, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C188, bulk",
+    "density": 1123.0
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C204, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C204, bulk",
+    "density": 1177.0
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C300, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C300, bulk",
+    "density": 1126.0
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C50, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C50, bulk",
+    "density": 1113.0
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C52 heavy, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C52 heavy, bulk",
+    "density": 1124.0
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C55, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C55, bulk",
+    "density": 1125.0
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C60, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C60, bulk",
+    "density": 1120.0
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C70, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C70, bulk",
+    "density": 1122.0
+   },
+   {
+    "name": "Paper, spiral kraft, BMS C80, bulk",
+    "openrocket_name": "Paper, spiral kraft, BMS C80, bulk",
+    "density": 1122.0
+   },
+   {
+    "name": "Paper, spiral kraft, BT-20, Motor Mount, long, bulk",
+    "openrocket_name": "Paper, spiral kraft, BT-20, Motor Mount, long, bulk",
+    "density": 1145.11
+   },
+   {
+    "name": "Paper, spiral kraft, Coupler, 2.6\", bulk",
+    "openrocket_name": "Paper, spiral kraft, Coupler, 2.6\", bulk",
+    "density": 769.47
+   },
+   {
+    "name": "Paper, spiral kraft, Coupler, 3\", bulk",
+    "openrocket_name": "Paper, spiral kraft, Coupler, 3\", bulk",
+    "density": 1214.79
+   },
+   {
+    "name": "Paper, spiral kraft, Coupler, 38mm, bulk",
+    "openrocket_name": "Paper, spiral kraft, Coupler, 38mm, bulk",
+    "density": 446.29
+   },
+   {
+    "name": "Paper, spiral kraft, Coupler, 4\", bulk",
+    "openrocket_name": "Paper, spiral kraft, Coupler, 4\", bulk",
+    "density": 752.55
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, 29mm, 12\", bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, 29mm, 12\", bulk",
+    "density": 842.4
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, 29mm, 12\", thick, bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, 29mm, 12\", thick, bulk",
+    "density": 110.62
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, 29mm, 8\", bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, 29mm, 8\", bulk",
+    "density": 824.08
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, 29mm, bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, 29mm, bulk",
+    "density": 719.7
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, 38mm, bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, 38mm, bulk",
+    "density": 819.18
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, 54mm, bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, 54mm, bulk",
+    "density": 850.16
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, BT-50, bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, BT-50, bulk",
+    "density": 9072.0
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, BT-50, long, bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, BT-50, long, bulk",
+    "density": 887.12
+   },
+   {
+    "name": "Paper, spiral kraft, Motor Mount, bulk",
+    "openrocket_name": "Paper, spiral kraft, Motor Mount, bulk",
+    "density": 1279.71
+   },
+   {
+    "name": "Phenolic, kraft, bulk [941.93 kg/m3]",
+    "openrocket_name": "Phenolic, kraft, bulk",
+    "density": 941.93
+   },
+   {
+    "name": "Phenolic, kraft, bulk [943 kg/m3]",
+    "openrocket_name": "Phenolic, kraft, bulk",
+    "density": 943.0
+   },
+   {
+    "name": "Plastic [1135.96 kg/m3]",
+    "openrocket_name": "Plastic",
+    "density": 1135.9596854295733
+   },
+   {
+    "name": "Plastic [2142.15 kg/m3]",
+    "openrocket_name": "Plastic",
+    "density": 2142.145514323411
+   },
+   {
+    "name": "Plywood, Baltic birch, bulk",
+    "openrocket_name": "Plywood, Baltic birch, bulk",
+    "density": 680.0
+   },
+   {
+    "name": "Plywood, aircraft, 1/4 in. bulk",
+    "openrocket_name": "Plywood, aircraft, 1/4 in. bulk",
+    "density": 344.3
+   },
+   {
+    "name": "Plywood, aircraft, 1/8 in. bulk",
+    "openrocket_name": "Plywood, aircraft, 1/8 in. bulk",
+    "density": 337.5
+   },
+   {
+    "name": "Plywood, light, bulk",
+    "openrocket_name": "Plywood, light, bulk",
+    "density": 352.4
+   },
+   {
+    "name": "Polycarbonate [748.514 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 748.5143770307652
+   },
+   {
+    "name": "Polycarbonate [754.1 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 754.100305217562
+   },
+   {
+    "name": "Polycarbonate [1200 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 1200.0
+   },
+   {
+    "name": "Polycarbonate [1209.64 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 1209.6445953556204
+   },
+   {
+    "name": "Polycarbonate [1228.38 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 1228.375355823163
+   },
+   {
+    "name": "Polycarbonate [1240.6 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 1240.5987288639585
+   },
+   {
+    "name": "Polycarbonate [1246.3 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 1246.3004921845788
+   },
+   {
+    "name": "Polycarbonate [1259.74 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 1259.7437709760566
+   },
+   {
+    "name": "Polycarbonate [1293.03 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 1293.0266903401716
+   },
+   {
+    "name": "Polycarbonate [1350.87 kg/m3]",
+    "openrocket_name": "Polycarbonate",
+    "density": 1350.8741714296436
+   },
+   {
+    "name": "Polyethylene, HDPE, bulk [107.145 kg/m3]",
+    "openrocket_name": "Polyethylene, HDPE, bulk",
+    "density": 107.14484263610503
+   },
+   {
+    "name": "Polyethylene, HDPE, bulk [950 kg/m3]",
+    "openrocket_name": "Polyethylene, HDPE, bulk",
+    "density": 950.0
+   },
+   {
+    "name": "Polyethylene, HDPE, bulk [1373.04 kg/m3]",
+    "openrocket_name": "Polyethylene, HDPE, bulk",
+    "density": 1373.0383839976832
+   },
+   {
+    "name": "Polyethylene, HIPS, bulk [145.571 kg/m3]",
+    "openrocket_name": "Polyethylene, HIPS, bulk",
+    "density": 145.5709718429977
+   },
+   {
+    "name": "Polyethylene, HIPS, bulk [164.273 kg/m3]",
+    "openrocket_name": "Polyethylene, HIPS, bulk",
+    "density": 164.27333504158693
+   },
+   {
+    "name": "Polyethylene, HIPS, bulk [224.722 kg/m3]",
+    "openrocket_name": "Polyethylene, HIPS, bulk",
+    "density": 224.72223213228398
+   },
+   {
+    "name": "Polyethylene, HIPS, bulk [242.393 kg/m3]",
+    "openrocket_name": "Polyethylene, HIPS, bulk",
+    "density": 242.39307732648192
+   },
+   {
+    "name": "Polyethylene, HIPS, bulk [338.13 kg/m3]",
+    "openrocket_name": "Polyethylene, HIPS, bulk",
+    "density": 338.1295378915359
+   },
+   {
+    "name": "Polyethylene, HIPS, bulk [438.406 kg/m3]",
+    "openrocket_name": "Polyethylene, HIPS, bulk",
+    "density": 438.4060164702719
+   },
+   {
+    "name": "Polypropylene, bulk [946 kg/m3]",
+    "openrocket_name": "Polypropylene, bulk",
+    "density": 946.0
+   },
+   {
+    "name": "Polypropylene, bulk [1381.67 kg/m3]",
+    "openrocket_name": "Polypropylene, bulk",
+    "density": 1381.6651167248888
+   },
+   {
+    "name": "Polystyrene PS [423.803 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 423.80297895504094
+   },
+   {
+    "name": "Polystyrene PS [424.631 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 424.63114111041136
+   },
+   {
+    "name": "Polystyrene PS [475.202 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 475.2023488959733
+   },
+   {
+    "name": "Polystyrene PS [520.01 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 520.010406564574
+   },
+   {
+    "name": "Polystyrene PS [520.826 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 520.825874948009
+   },
+   {
+    "name": "Polystyrene PS [529.623 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 529.6230683246296
+   },
+   {
+    "name": "Polystyrene PS [532.484 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 532.4844750165864
+   },
+   {
+    "name": "Polystyrene PS [556.227 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 556.2266975228811
+   },
+   {
+    "name": "Polystyrene PS [565.317 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 565.3166099092573
+   },
+   {
+    "name": "Polystyrene PS [601.223 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 601.2229767724357
+   },
+   {
+    "name": "Polystyrene PS [601.86 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 601.8600227772012
+   },
+   {
+    "name": "Polystyrene PS [618.819 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 618.8189372534936
+   },
+   {
+    "name": "Polystyrene PS [621.754 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 621.7537329242006
+   },
+   {
+    "name": "Polystyrene PS [670.233 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 670.2328435344593
+   },
+   {
+    "name": "Polystyrene PS [706.518 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 706.5176635482446
+   },
+   {
+    "name": "Polystyrene PS [727.582 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 727.5818014068304
+   },
+   {
+    "name": "Polystyrene PS [863.029 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 863.0288544982939
+   },
+   {
+    "name": "Polystyrene PS [904.909 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 904.9092658221049
+   },
+   {
+    "name": "Polystyrene PS [911.757 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 911.7568423919836
+   },
+   {
+    "name": "Polystyrene PS [950.887 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 950.8869834228186
+   },
+   {
+    "name": "Polystyrene PS [1001.38 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1001.3846803731251
+   },
+   {
+    "name": "Polystyrene PS [1022.95 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1022.9460859317669
+   },
+   {
+    "name": "Polystyrene PS [1026.02 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1026.024064584035
+   },
+   {
+    "name": "Polystyrene PS [1045.01 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1045.0066366995836
+   },
+   {
+    "name": "Polystyrene PS [1049 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1049.0
+   },
+   {
+    "name": "Polystyrene PS [1049.21 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1049.2093527000002
+   },
+   {
+    "name": "Polystyrene PS [1076 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1076.0019754380144
+   },
+   {
+    "name": "Polystyrene PS [1102.26 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1102.2608877104071
+   },
+   {
+    "name": "Polystyrene PS [1103.87 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1103.8731421591663
+   },
+   {
+    "name": "Polystyrene PS [1141.58 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1141.5770114016182
+   },
+   {
+    "name": "Polystyrene PS [1228.19 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1228.1861732158036
+   },
+   {
+    "name": "Polystyrene PS [1246.56 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1246.560093693538
+   },
+   {
+    "name": "Polystyrene PS [1251.12 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1251.1247011003288
+   },
+   {
+    "name": "Polystyrene PS [1261 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1261.0047152600794
+   },
+   {
+    "name": "Polystyrene PS [1261 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1261.0047152600798
+   },
+   {
+    "name": "Polystyrene PS [1286.95 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1286.9495817617862
+   },
+   {
+    "name": "Polystyrene PS [1304.98 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1304.9823426885994
+   },
+   {
+    "name": "Polystyrene PS [1310.54 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1310.5392889631225
+   },
+   {
+    "name": "Polystyrene PS [1348.72 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1348.7190599009064
+   },
+   {
+    "name": "Polystyrene PS [1348.72 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1348.719059900907
+   },
+   {
+    "name": "Polystyrene PS [1353.53 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1353.5252298596724
+   },
+   {
+    "name": "Polystyrene PS [1364.56 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1364.5588777249086
+   },
+   {
+    "name": "Polystyrene PS [1368.65 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1368.6472913682223
+   },
+   {
+    "name": "Polystyrene PS [1370.94 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1370.9425567718247
+   },
+   {
+    "name": "Polystyrene PS [1477.27 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1477.2708492461645
+   },
+   {
+    "name": "Polystyrene PS [1477.47 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1477.4746530010102
+   },
+   {
+    "name": "Polystyrene PS [1518.19 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1518.1900661316356
+   },
+   {
+    "name": "Polystyrene PS [1532.97 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1532.974843882173
+   },
+   {
+    "name": "Polystyrene PS [1661.21 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1661.2074667843196
+   },
+   {
+    "name": "Polystyrene PS [1668.17 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1668.1662681337716
+   },
+   {
+    "name": "Polystyrene PS [1936.62 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1936.6201455596038
+   },
+   {
+    "name": "Polystyrene PS [1949.08 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 1949.0763309979284
+   },
+   {
+    "name": "Polystyrene PS [2038.71 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 2038.7123745196252
+   },
+   {
+    "name": "Polystyrene PS [2214.94 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 2214.9432890457597
+   },
+   {
+    "name": "Polystyrene PS [2262.76 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 2262.763448834118
+   },
+   {
+    "name": "Polystyrene PS [2279.47 kg/m3]",
+    "openrocket_name": "Polystyrene PS",
+    "density": 2279.469619676154
+   },
+   {
+    "name": "Polystyrene, cast, bulk [378.142 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 378.14178384859287
+   },
+   {
+    "name": "Polystyrene, cast, bulk [538.27 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 538.2704717716641
+   },
+   {
+    "name": "Polystyrene, cast, bulk [548.425 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 548.424935155921
+   },
+   {
+    "name": "Polystyrene, cast, bulk [556.131 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 556.1306353750871
+   },
+   {
+    "name": "Polystyrene, cast, bulk [557.892 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 557.8916261064919
+   },
+   {
+    "name": "Polystyrene, cast, bulk [565.317 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 565.3166099092573
+   },
+   {
+    "name": "Polystyrene, cast, bulk [577.649 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 577.6493379777538
+   },
+   {
+    "name": "Polystyrene, cast, bulk [700.044 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 700.044310332029
+   },
+   {
+    "name": "Polystyrene, cast, bulk [725.462 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 725.4616758696837
+   },
+   {
+    "name": "Polystyrene, cast, bulk [880.764 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 880.7644327434443
+   },
+   {
+    "name": "Polystyrene, cast, bulk [883.584 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 883.5840487411999
+   },
+   {
+    "name": "Polystyrene, cast, bulk [925.326 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 925.3257270343619
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1014.34 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1014.3383946535503
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1034.18 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1034.184026496509
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1050 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1050.0
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1095.73 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1095.7341359422264
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1170.05 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1170.050047493077
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1287.22 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1287.2189987437469
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1403.81 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1403.8149911588716
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1404.39 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1404.390666612934
+   },
+   {
+    "name": "Polystyrene, cast, bulk [1738.57 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 1738.5678977128068
+   },
+   {
+    "name": "Polystyrene, cast, bulk [2098.85 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 2098.852281397619
+   },
+   {
+    "name": "Polystyrene, cast, bulk [2163.13 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 2163.134740281643
+   },
+   {
+    "name": "Polystyrene, cast, bulk [2210.15 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 2210.1451429618446
+   },
+   {
+    "name": "Polystyrene, cast, bulk [2432.86 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 2432.8581855343855
+   },
+   {
+    "name": "Polystyrene, cast, bulk [2674.26 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 2674.255808282491
+   },
+   {
+    "name": "Polystyrene, cast, bulk [2674.26 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 2674.2558082824917
+   },
+   {
+    "name": "Polystyrene, cast, bulk [2724.96 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 2724.964366921005
+   },
+   {
+    "name": "Polystyrene, cast, bulk [3961.47 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 3961.473222564969
+   },
+   {
+    "name": "Polystyrene, cast, bulk [3961.47 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 3961.4732225649705
+   },
+   {
+    "name": "Polystyrene, cast, bulk [6521 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 6520.995834437709
+   },
+   {
+    "name": "Polystyrene, cast, bulk [6521 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 6520.995834437711
+   },
+   {
+    "name": "Polystyrene, cast, bulk [6525.52 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 6525.519499239709
+   },
+   {
+    "name": "Polystyrene, cast, bulk [6525.52 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 6525.519499239712
+   },
+   {
+    "name": "Polystyrene, cast, bulk [8048.77 kg/m3]",
+    "openrocket_name": "Polystyrene, cast, bulk",
+    "density": 8048.772759595242
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [318.479 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 318.47920672453125
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [749.96 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 749.9601466791125
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [750.749 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 750.7487483054839
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [753.186 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 753.1862442415405
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [851.909 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 851.9093547061734
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [864.961 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 864.9613820867651
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [865.432 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 865.4317254157952
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [865.432 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 865.4317254157953
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [869.004 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 869.0041470730389
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [887.051 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 887.0506287829293
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [916.339 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 916.3394739696656
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [923.729 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 923.7286000897466
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [927.727 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 927.7274251983603
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [934.842 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 934.8418603359803
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [937.418 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 937.4175242167385
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [937.418 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 937.4175242167386
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [937.961 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 937.9612698804374
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [962.717 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 962.717144898726
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [976.088 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 976.0882163556527
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [1012.86 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 1012.8586628622012
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [1047.66 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 1047.6648350683759
+   },
+   {
+    "name": "Spiral-Wound Paper/Glassine [1724.82 kg/m3]",
+    "openrocket_name": "Spiral-Wound Paper/Glassine",
+    "density": 1724.8206670779182
+   },
+   {
+    "name": "Spiral/Glassine [67.1682 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 67.16818989985254
+   },
+   {
+    "name": "Spiral/Glassine [74.8835 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 74.88345495591668
+   },
+   {
+    "name": "Spiral/Glassine [509.443 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 509.44326527883743
+   },
+   {
+    "name": "Spiral/Glassine [536.614 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 536.6135727603754
+   },
+   {
+    "name": "Spiral/Glassine [537.231 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 537.2310797485923
+   },
+   {
+    "name": "Spiral/Glassine [538.722 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 538.7216138580811
+   },
+   {
+    "name": "Spiral/Glassine [543.406 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 543.40614963076
+   },
+   {
+    "name": "Spiral/Glassine [543.406 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 543.4061496307601
+   },
+   {
+    "name": "Spiral/Glassine [549.875 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 549.8752704596975
+   },
+   {
+    "name": "Spiral/Glassine [554.496 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 554.4960710517959
+   },
+   {
+    "name": "Spiral/Glassine [588.69 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 588.6899954333234
+   },
+   {
+    "name": "Spiral/Glassine [611.332 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 611.3319183346049
+   },
+   {
+    "name": "Spiral/Glassine [647.852 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 647.8520080965556
+   },
+   {
+    "name": "Spiral/Glassine [679.845 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 679.8446998544084
+   },
+   {
+    "name": "Spiral/Glassine [683.16 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 683.1601642530829
+   },
+   {
+    "name": "Spiral/Glassine [683.16 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 683.160164253083
+   },
+   {
+    "name": "Spiral/Glassine [683.16 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 683.1601642530832
+   },
+   {
+    "name": "Spiral/Glassine [706.249 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 706.2487733111548
+   },
+   {
+    "name": "Spiral/Glassine [717.397 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 717.3965976243192
+   },
+   {
+    "name": "Spiral/Glassine [719.968 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 719.9679115942986
+   },
+   {
+    "name": "Spiral/Glassine [722.3 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 722.2998817954991
+   },
+   {
+    "name": "Spiral/Glassine [722.3 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 722.2998817954992
+   },
+   {
+    "name": "Spiral/Glassine [723.578 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 723.5782886659335
+   },
+   {
+    "name": "Spiral/Glassine [723.702 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 723.7024058378205
+   },
+   {
+    "name": "Spiral/Glassine [724.279 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 724.2787855812402
+   },
+   {
+    "name": "Spiral/Glassine [724.834 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 724.8342673456588
+   },
+   {
+    "name": "Spiral/Glassine [724.926 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 724.9264268202102
+   },
+   {
+    "name": "Spiral/Glassine [725.51 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 725.5101034923681
+   },
+   {
+    "name": "Spiral/Glassine [728.078 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 728.0782808498632
+   },
+   {
+    "name": "Spiral/Glassine [736.498 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 736.4984248422758
+   },
+   {
+    "name": "Spiral/Glassine [760.6 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 760.5997332625301
+   },
+   {
+    "name": "Spiral/Glassine [781.181 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 781.1812701806153
+   },
+   {
+    "name": "Spiral/Glassine [781.181 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 781.1812701806155
+   },
+   {
+    "name": "Spiral/Glassine [783.975 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 783.974521460891
+   },
+   {
+    "name": "Spiral/Glassine [799.29 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 799.2895787870108
+   },
+   {
+    "name": "Spiral/Glassine [799.765 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 799.7650217227243
+   },
+   {
+    "name": "Spiral/Glassine [800.844 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 800.844248018486
+   },
+   {
+    "name": "Spiral/Glassine [801.825 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 801.8247782399358
+   },
+   {
+    "name": "Spiral/Glassine [802.264 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 802.2642874156048
+   },
+   {
+    "name": "Spiral/Glassine [802.641 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 802.6412675967556
+   },
+   {
+    "name": "Spiral/Glassine [805.253 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 805.2529454586199
+   },
+   {
+    "name": "Spiral/Glassine [810.053 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 810.053261079834
+   },
+   {
+    "name": "Spiral/Glassine [811.342 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 811.3422425773082
+   },
+   {
+    "name": "Spiral/Glassine [823.126 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 823.1262938195847
+   },
+   {
+    "name": "Spiral/Glassine [823.312 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 823.3119269560393
+   },
+   {
+    "name": "Spiral/Glassine [827.811 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 827.8108992344878
+   },
+   {
+    "name": "Spiral/Glassine [828.711 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 828.7106936901773
+   },
+   {
+    "name": "Spiral/Glassine [829.311 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 829.3105566606372
+   },
+   {
+    "name": "Spiral/Glassine [829.705 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 829.7052033517291
+   },
+   {
+    "name": "Spiral/Glassine [830.06 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 830.0603853737119
+   },
+   {
+    "name": "Spiral/Glassine [830.382 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 830.3817405364582
+   },
+   {
+    "name": "Spiral/Glassine [831.41 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 831.4100770572463
+   },
+   {
+    "name": "Spiral/Glassine [833.359 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 833.359396286208
+   },
+   {
+    "name": "Spiral/Glassine [836.98 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 836.9799323363738
+   },
+   {
+    "name": "Spiral/Glassine [841.336 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 841.3360488231444
+   },
+   {
+    "name": "Spiral/Glassine [843.153 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 843.1528716898342
+   },
+   {
+    "name": "Spiral/Glassine [844.848 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 844.8477398337321
+   },
+   {
+    "name": "Spiral/Glassine [846.653 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 846.6530999410882
+   },
+   {
+    "name": "Spiral/Glassine [846.983 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 846.9825994863869
+   },
+   {
+    "name": "Spiral/Glassine [851.363 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 851.3627650596741
+   },
+   {
+    "name": "Spiral/Glassine [852.198 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 852.1977492879441
+   },
+   {
+    "name": "Spiral/Glassine [852.998 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 852.9980356768341
+   },
+   {
+    "name": "Spiral/Glassine [853.265 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 853.2650574834853
+   },
+   {
+    "name": "Spiral/Glassine [853.562 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 853.562187816832
+   },
+   {
+    "name": "Spiral/Glassine [854.647 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 854.6470125799035
+   },
+   {
+    "name": "Spiral/Glassine [855.304 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 855.3042593423578
+   },
+   {
+    "name": "Spiral/Glassine [857.705 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 857.7046564388686
+   },
+   {
+    "name": "Spiral/Glassine [858.284 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 858.2844135560944
+   },
+   {
+    "name": "Spiral/Glassine [858.608 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 858.6084948031051
+   },
+   {
+    "name": "Spiral/Glassine [858.832 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 858.8315583244772
+   },
+   {
+    "name": "Spiral/Glassine [859.068 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 859.0682568465617
+   },
+   {
+    "name": "Spiral/Glassine [859.233 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 859.233241388943
+   },
+   {
+    "name": "Spiral/Glassine [859.366 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 859.3656151909183
+   },
+   {
+    "name": "Spiral/Glassine [860.023 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 860.0227771319467
+   },
+   {
+    "name": "Spiral/Glassine [860.233 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 860.2329407667003
+   },
+   {
+    "name": "Spiral/Glassine [860.95 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 860.9503994328941
+   },
+   {
+    "name": "Spiral/Glassine [861.051 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 861.0514458821885
+   },
+   {
+    "name": "Spiral/Glassine [861.137 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 861.1366198155878
+   },
+   {
+    "name": "Spiral/Glassine [861.829 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 861.828920248642
+   },
+   {
+    "name": "Spiral/Glassine [861.829 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 861.8289202486421
+   },
+   {
+    "name": "Spiral/Glassine [861.925 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 861.9248455545448
+   },
+   {
+    "name": "Spiral/Glassine [861.925 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 861.924845554545
+   },
+   {
+    "name": "Spiral/Glassine [861.925 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 861.9248455545451
+   },
+   {
+    "name": "Spiral/Glassine [862.051 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 862.0511327383899
+   },
+   {
+    "name": "Spiral/Glassine [862.319 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 862.3194997878556
+   },
+   {
+    "name": "Spiral/Glassine [862.353 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 862.3533441106233
+   },
+   {
+    "name": "Spiral/Glassine [862.799 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 862.7987745569606
+   },
+   {
+    "name": "Spiral/Glassine [863.403 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 863.4027688151025
+   },
+   {
+    "name": "Spiral/Glassine [863.803 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 863.8026774620757
+   },
+   {
+    "name": "Spiral/Glassine [863.969 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 863.9693060649812
+   },
+   {
+    "name": "Spiral/Glassine [864 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.0004344852977
+   },
+   {
+    "name": "Spiral/Glassine [864.257 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.2572349004939
+   },
+   {
+    "name": "Spiral/Glassine [864.374 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.3739755291803
+   },
+   {
+    "name": "Spiral/Glassine [864.402 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.4015438911753
+   },
+   {
+    "name": "Spiral/Glassine [864.412 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.4119132914487
+   },
+   {
+    "name": "Spiral/Glassine [864.677 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.6774776273295
+   },
+   {
+    "name": "Spiral/Glassine [864.695 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.695035599943
+   },
+   {
+    "name": "Spiral/Glassine [864.841 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.8409018340187
+   },
+   {
+    "name": "Spiral/Glassine [864.841 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.8409018340188
+   },
+   {
+    "name": "Spiral/Glassine [864.914 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.9135348147789
+   },
+   {
+    "name": "Spiral/Glassine [864.972 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 864.9716411993819
+   },
+   {
+    "name": "Spiral/Glassine [865.026 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.0262785460982
+   },
+   {
+    "name": "Spiral/Glassine [865.102 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.1023805647386
+   },
+   {
+    "name": "Spiral/Glassine [865.257 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.2568907237895
+   },
+   {
+    "name": "Spiral/Glassine [865.257 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.2568907237963
+   },
+   {
+    "name": "Spiral/Glassine [865.257 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.2568907237965
+   },
+   {
+    "name": "Spiral/Glassine [865.332 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.3321016417171
+   },
+   {
+    "name": "Spiral/Glassine [865.353 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.3527109774757
+   },
+   {
+    "name": "Spiral/Glassine [865.399 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.3986431632989
+   },
+   {
+    "name": "Spiral/Glassine [865.432 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.4317254157952
+   },
+   {
+    "name": "Spiral/Glassine [865.495 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.4945986608085
+   },
+   {
+    "name": "Spiral/Glassine [865.54 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.5399043814738
+   },
+   {
+    "name": "Spiral/Glassine [865.543 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.5430206479776
+   },
+   {
+    "name": "Spiral/Glassine [865.643 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.6431661214341
+   },
+   {
+    "name": "Spiral/Glassine [865.643 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.6431661214342
+   },
+   {
+    "name": "Spiral/Glassine [865.669 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.6689178146172
+   },
+   {
+    "name": "Spiral/Glassine [865.859 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.8585822663787
+   },
+   {
+    "name": "Spiral/Glassine [865.887 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.8873266683039
+   },
+   {
+    "name": "Spiral/Glassine [865.934 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 865.9337159757814
+   },
+   {
+    "name": "Spiral/Glassine [866.14 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.1398059184057
+   },
+   {
+    "name": "Spiral/Glassine [866.207 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.2070389119966
+   },
+   {
+    "name": "Spiral/Glassine [866.362 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.3615205692752
+   },
+   {
+    "name": "Spiral/Glassine [866.405 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.4053473318955
+   },
+   {
+    "name": "Spiral/Glassine [866.445 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.4454304088498
+   },
+   {
+    "name": "Spiral/Glassine [866.514 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.5135150725663
+   },
+   {
+    "name": "Spiral/Glassine [866.681 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.6810935357065
+   },
+   {
+    "name": "Spiral/Glassine [866.76 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.759858154599
+   },
+   {
+    "name": "Spiral/Glassine [866.776 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.7755634987391
+   },
+   {
+    "name": "Spiral/Glassine [866.802 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.8019923143746
+   },
+   {
+    "name": "Spiral/Glassine [866.818 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.8177684135327
+   },
+   {
+    "name": "Spiral/Glassine [866.903 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.9029593490034
+   },
+   {
+    "name": "Spiral/Glassine [866.921 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 866.9211003167738
+   },
+   {
+    "name": "Spiral/Glassine [867.054 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 867.0544099009512
+   },
+   {
+    "name": "Spiral/Glassine [867.729 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 867.7290532687147
+   },
+   {
+    "name": "Spiral/Glassine [867.812 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 867.8116626606901
+   },
+   {
+    "name": "Spiral/Glassine [869.12 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 869.1196447002352
+   },
+   {
+    "name": "Spiral/Glassine [869.295 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 869.2952599042587
+   },
+   {
+    "name": "Spiral/Glassine [869.759 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 869.7588840428743
+   },
+   {
+    "name": "Spiral/Glassine [869.854 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 869.854318956112
+   },
+   {
+    "name": "Spiral/Glassine [870.349 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 870.348951128385
+   },
+   {
+    "name": "Spiral/Glassine [871.405 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 871.4047971402937
+   },
+   {
+    "name": "Spiral/Glassine [871.405 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 871.4047971402938
+   },
+   {
+    "name": "Spiral/Glassine [871.633 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 871.6333945899357
+   },
+   {
+    "name": "Spiral/Glassine [871.89 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 871.8901711278535
+   },
+   {
+    "name": "Spiral/Glassine [873.553 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 873.552738189982
+   },
+   {
+    "name": "Spiral/Glassine [876.25 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 876.2496219834928
+   },
+   {
+    "name": "Spiral/Glassine [877.499 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 877.4985369804356
+   },
+   {
+    "name": "Spiral/Glassine [878.829 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 878.8289289531924
+   },
+   {
+    "name": "Spiral/Glassine [879.742 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 879.7415238949966
+   },
+   {
+    "name": "Spiral/Glassine [879.742 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 879.7415238949967
+   },
+   {
+    "name": "Spiral/Glassine [879.742 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 879.7415238949968
+   },
+   {
+    "name": "Spiral/Glassine [880.522 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 880.522240955029
+   },
+   {
+    "name": "Spiral/Glassine [885.101 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 885.1006282661541
+   },
+   {
+    "name": "Spiral/Glassine [897.551 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 897.5514397886079
+   },
+   {
+    "name": "Spiral/Glassine [901.363 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 901.3630040545563
+   },
+   {
+    "name": "Spiral/Glassine [903.418 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 903.417789068272
+   },
+   {
+    "name": "Spiral/Glassine [904.356 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 904.3556393609426
+   },
+   {
+    "name": "Spiral/Glassine [935.895 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 935.8952381861668
+   },
+   {
+    "name": "Spiral/Glassine [940.749 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 940.7491026661345
+   },
+   {
+    "name": "Spiral/Glassine [943.84 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 943.8403381360058
+   },
+   {
+    "name": "Spiral/Glassine [947.641 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 947.6410374842014
+   },
+   {
+    "name": "Spiral/Glassine [950.349 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 950.3485833055847
+   },
+   {
+    "name": "Spiral/Glassine [954.559 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 954.5585250267019
+   },
+   {
+    "name": "Spiral/Glassine [956.77 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 956.7698575171111
+   },
+   {
+    "name": "Spiral/Glassine [959.781 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 959.7807527356382
+   },
+   {
+    "name": "Spiral/Glassine [959.781 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 959.7807527356383
+   },
+   {
+    "name": "Spiral/Glassine [960.363 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 960.363143969092
+   },
+   {
+    "name": "Spiral/Glassine [960.631 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 960.6314067327424
+   },
+   {
+    "name": "Spiral/Glassine [960.707 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 960.7071820336421
+   },
+   {
+    "name": "Spiral/Glassine [961.225 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 961.2245601779541
+   },
+   {
+    "name": "Spiral/Glassine [961.251 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 961.2511689306345
+   },
+   {
+    "name": "Spiral/Glassine [961.558 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 961.5581244999635
+   },
+   {
+    "name": "Spiral/Glassine [961.755 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 961.7552569675621
+   },
+   {
+    "name": "Spiral/Glassine [962.204 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 962.2044415051728
+   },
+   {
+    "name": "Spiral/Glassine [962.513 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 962.5131794019243
+   },
+   {
+    "name": "Spiral/Glassine [962.956 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 962.9555149748377
+   },
+   {
+    "name": "Spiral/Glassine [963.215 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 963.214673138985
+   },
+   {
+    "name": "Spiral/Glassine [963.347 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 963.3465241459952
+   },
+   {
+    "name": "Spiral/Glassine [963.68 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 963.6798620436235
+   },
+   {
+    "name": "Spiral/Glassine [964.458 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 964.457650471423
+   },
+   {
+    "name": "Spiral/Glassine [964.458 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 964.4576504714233
+   },
+   {
+    "name": "Spiral/Glassine [965.165 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 965.1647308603319
+   },
+   {
+    "name": "Spiral/Glassine [966.434 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 966.4341995122334
+   },
+   {
+    "name": "Spiral/Glassine [972.236 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 972.2355347494187
+   },
+   {
+    "name": "Spiral/Glassine [980.545 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 980.5452401746282
+   },
+   {
+    "name": "Spiral/Glassine [981.488 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 981.4879193685302
+   },
+   {
+    "name": "Spiral/Glassine [991.402 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 991.4019387560911
+   },
+   {
+    "name": "Spiral/Glassine [991.402 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 991.4019387560912
+   },
+   {
+    "name": "Spiral/Glassine [1003.79 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1003.7944629905423
+   },
+   {
+    "name": "Spiral/Glassine [1007.55 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1007.5532652001299
+   },
+   {
+    "name": "Spiral/Glassine [1040.97 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1040.9720356938958
+   },
+   {
+    "name": "Spiral/Glassine [1069.69 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1069.6857165541398
+   },
+   {
+    "name": "Spiral/Glassine [1079.75 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1079.7533468275924
+   },
+   {
+    "name": "Spiral/Glassine [1079.75 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1079.7533468275926
+   },
+   {
+    "name": "Spiral/Glassine [1118.95 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1118.9530524453844
+   },
+   {
+    "name": "Spiral/Glassine [1119.05 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1119.0484855415414
+   },
+   {
+    "name": "Spiral/Glassine [1121.13 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1121.1334336006466
+   },
+   {
+    "name": "Spiral/Glassine [1126.52 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1126.5156751597433
+   },
+   {
+    "name": "Spiral/Glassine [1580.44 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 1580.435226621169
+   },
+   {
+    "name": "Spiral/Glassine [34015.7 kg/m3]",
+    "openrocket_name": "Spiral/Glassine",
+    "density": 34015.65735459291
+   },
+   {
+    "name": "Urethane [847 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 847.0
+   },
+   {
+    "name": "Urethane [847.056 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 847.0563445920002
+   },
+   {
+    "name": "Urethane [848.441 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 848.4413147366812
+   },
+   {
+    "name": "Urethane [873.211 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 873.2107384203393
+   },
+   {
+    "name": "Urethane [881.929 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 881.9286504374002
+   },
+   {
+    "name": "Urethane [934.199 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 934.1990738196597
+   },
+   {
+    "name": "Urethane [1338.48 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 1338.4790093700651
+   },
+   {
+    "name": "Urethane [1340.95 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 1340.9523028496776
+   },
+   {
+    "name": "Urethane [1341.47 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 1341.474517960389
+   },
+   {
+    "name": "Urethane [1397.22 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 1397.2190975829249
+   },
+   {
+    "name": "Urethane [1459.14 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 1459.1356545859558
+   },
+   {
+    "name": "Urethane [1468.35 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 1468.3503000031712
+   },
+   {
+    "name": "Urethane [1503.02 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 1503.0195606144598
+   },
+   {
+    "name": "Urethane [1553.99 kg/m3]",
+    "openrocket_name": "Urethane",
+    "density": 1553.987843842955
+   },
+   {
+    "name": "Vulcanized Fiber [1153.5 kg/m3]",
+    "openrocket_name": "Vulcanized Fiber",
+    "density": 1153.5
+   },
+   {
+    "name": "Vulcanized Fiber [1250 kg/m3]",
+    "openrocket_name": "Vulcanized Fiber",
+    "density": 1250.0
+   },
+   {
+    "name": "[material:Aircraft plywood (LOC)]",
+    "openrocket_name": "[material:Aircraft plywood (LOC)]",
+    "density": 724.9956534840001
+   },
+   {
+    "name": "[material:Fiber]",
+    "openrocket_name": "[material:Fiber]",
+    "density": 656.7569994
+   },
+   {
+    "name": "[material:Kraft phenolic]",
+    "openrocket_name": "[material:Kraft phenolic]",
+    "density": 958.7050344900001
+   },
+   {
+    "name": "[material:Paper]",
+    "openrocket_name": "[material:Paper]",
+    "density": 1121.2924380000002
+   },
+   {
+    "name": "[material:Polystyrene PS]",
+    "openrocket_name": "[material:Polystyrene PS]",
+    "density": 1049.2093527000002
+   },
+   {
+    "name": "[material:Spiral/Glassine]",
+    "openrocket_name": "[material:Spiral/Glassine]",
+    "density": 848.9785602000001
+   },
+   {
+    "name": "[material:[material:Polystyrene PS]] [593.588 kg/m3]",
+    "openrocket_name": "[material:[material:Polystyrene PS]]",
+    "density": 593.5884252086739
+   },
+   {
+    "name": "[material:[material:Polystyrene PS]] [2191.75 kg/m3]",
+    "openrocket_name": "[material:[material:Polystyrene PS]]",
+    "density": 2191.7506545209003
+   },
+   {
+    "name": "[material:[material:Polystyrene PS]] [3039.95 kg/m3]",
+    "openrocket_name": "[material:[material:Polystyrene PS]]",
+    "density": 3039.94824942076
+   },
+   {
+    "name": "[material:[material:polystyrene PS]] [667.56 kg/m3]",
+    "openrocket_name": "[material:[material:polystyrene PS]]",
+    "density": 667.5599730162651
+   },
+   {
+    "name": "[material:[material:polystyrene PS]] [901.654 kg/m3]",
+    "openrocket_name": "[material:[material:polystyrene PS]]",
+    "density": 901.653550581243
+   },
+   {
+    "name": "[material:[material:polystyrene PS]] [932.871 kg/m3]",
+    "openrocket_name": "[material:[material:polystyrene PS]]",
+    "density": 932.8714345989581
+   },
+   {
+    "name": "[material:[material:polystyrene PS]] [1001.41 kg/m3]",
+    "openrocket_name": "[material:[material:polystyrene PS]]",
+    "density": 1001.4112401423203
+   },
+   {
+    "name": "[material:[material:polystyrene PS]] [1172.83 kg/m3]",
+    "openrocket_name": "[material:[material:polystyrene PS]]",
+    "density": 1172.829441374438
+   },
+   {
+    "name": "[material:[material:polystyrene PS]] [1262.26 kg/m3]",
+    "openrocket_name": "[material:[material:polystyrene PS]]",
+    "density": 1262.263614256378
+   },
+   {
+    "name": "[material:[material:polystyrene PS]] [1304.66 kg/m3]",
+    "openrocket_name": "[material:[material:polystyrene PS]]",
+    "density": 1304.6594416018493
+   },
+   {
+    "name": "[material:[material:polystyrene PS]] [2029.13 kg/m3]",
+    "openrocket_name": "[material:[material:polystyrene PS]]",
+    "density": 2029.127915992214
+   },
+   {
+    "name": "lite ply",
+    "openrocket_name": "lite ply",
+    "density": 352.40619480000004
+   }
+  ],
+  "surface": [
+   {
+    "name": "Mylar polyester film, 0.25 mil",
+    "openrocket_name": "Mylar polyester film, 0.25 mil",
+    "density": 0.00834
+   },
+   {
+    "name": "Mylar polyester film, 0.50 mil",
+    "openrocket_name": "Mylar polyester film, 0.50 mil",
+    "density": 0.0167
+   },
+   {
+    "name": "Mylar polyester film, 1.0 mil",
+    "openrocket_name": "Mylar polyester film, 1.0 mil",
+    "density": 0.0334
+   },
+   {
+    "name": "Mylar polyester film, 2.0 mil",
+    "openrocket_name": "Mylar polyester film, 2.0 mil",
+    "density": 0.0668
+   },
+   {
+    "name": "Nylon fabric, ripstop, 1.1 oz actual",
+    "openrocket_name": "Nylon fabric, ripstop, 1.1 oz actual",
+    "density": 0.0341
+   },
+   {
+    "name": "Nylon fabric, ripstop, 1.7 oz actual [0.0527 kg/m2]",
+    "openrocket_name": "Nylon fabric, ripstop, 1.7 oz actual",
+    "density": 0.0527
+   },
+   {
+    "name": "Nylon fabric, ripstop, 1.7 oz actual [0.05764 kg/m2]",
+    "openrocket_name": "Nylon fabric, ripstop, 1.7 oz actual",
+    "density": 0.05764
+   },
+   {
+    "name": "Nylon fabric, ripstop, 1.9 oz actual",
+    "openrocket_name": "Nylon fabric, ripstop, 1.9 oz actual",
+    "density": 0.0589
+   },
+   {
+    "name": "Paper [0 kg/m2]",
+    "openrocket_name": "Paper",
+    "density": 0.0
+   },
+   {
+    "name": "Paper [90 kg/m2]",
+    "openrocket_name": "Paper",
+    "density": 90.0
+   },
+   {
+    "name": "Paper, tracing, 63 gsm",
+    "openrocket_name": "Paper, tracing, 63 gsm",
+    "density": 0.063
+   },
+   {
+    "name": "Polyethylene LDPE",
+    "openrocket_name": "Polyethylene LDPE",
+    "density": 0.0
+   },
+   {
+    "name": "Polyethylene film, HDPE, 0.30 mil, bare",
+    "openrocket_name": "Polyethylene film, HDPE, 0.30 mil, bare",
+    "density": 0.00705
+   },
+   {
+    "name": "Polyethylene film, HDPE, 0.50 mil, bare",
+    "openrocket_name": "Polyethylene film, HDPE, 0.50 mil, bare",
+    "density": 0.0117
+   },
+   {
+    "name": "Polyethylene film, HDPE, 1.0 mil, bare",
+    "openrocket_name": "Polyethylene film, HDPE, 1.0 mil, bare",
+    "density": 0.0235
+   },
+   {
+    "name": "Polyethylene film, HDPE, 2.0 mil, bare",
+    "openrocket_name": "Polyethylene film, HDPE, 2.0 mil, bare",
+    "density": 0.047
+   },
+   {
+    "name": "Rip Stop Nylon",
+    "openrocket_name": "Rip Stop Nylon",
+    "density": 0.0
+   },
+   {
+    "name": "Rip stop nylon [6.685e-05 kg/m2]",
+    "openrocket_name": "Rip stop nylon",
+    "density": 6.685000000000001e-05
+   },
+   {
+    "name": "Rip stop nylon [0.06685 kg/m2]",
+    "openrocket_name": "Rip stop nylon",
+    "density": 0.06684999999999999
+   },
+   {
+    "name": "Rip stop nylon [0.06685 kg/m2]",
+    "openrocket_name": "Rip stop nylon",
+    "density": 0.06685
+   },
+   {
+    "name": "Ripstop Nylon, 1.9 oz 5 mil",
+    "openrocket_name": "Ripstop Nylon, 1.9 oz 5 mil",
+    "density": 0.058906483
+   },
+   {
+    "name": "Ripstop Nylon, lightweight, 1.3 oz. 4 mil",
+    "openrocket_name": "Ripstop Nylon, lightweight, 1.3 oz. 4 mil",
+    "density": 0.04030444
+   },
+   {
+    "name": "Ripstop Nylon, ultra-lightweight 66 oz 1 mil",
+    "openrocket_name": "Ripstop Nylon, ultra-lightweight 66 oz 1 mil",
+    "density": 0.020462254
+   },
+   {
+    "name": "Ripstop nylon, 1.9 oz 5 mil",
+    "openrocket_name": "Ripstop nylon, 1.9 oz 5 mil",
+    "density": 0.058906483
+   },
+   {
+    "name": "Ripstop nylon, bulletproof 3 mil",
+    "openrocket_name": "Ripstop nylon, bulletproof 3 mil",
+    "density": 0.035653924
+   },
+   {
+    "name": "Ripstop nylon, lightweight, 3 mil",
+    "openrocket_name": "Ripstop nylon, lightweight, 3 mil",
+    "density": 0.035653924
+   },
+   {
+    "name": "Ripstop nylon, ultra lightweight, 2 mil",
+    "openrocket_name": "Ripstop nylon, ultra lightweight, 2 mil",
+    "density": 0.035653924
+   },
+   {
+    "name": "[material:Rip stop nylon]",
+    "openrocket_name": "[material:Rip stop nylon]",
+    "density": 0.06684999999999999
+   }
+  ],
+  "line": [
+   {
+    "name": "0555 Nylon webbing #440 [flat 1/2 x 3/64 in (12.7 x 1 mm)]",
+    "openrocket_name": "0555 Nylon webbing #440 [flat 1/2 x 3/64 in (12.7 x 1 mm)]",
+    "density": 0.004090114
+   },
+   {
+    "name": "1/16 In. braided nylon",
+    "openrocket_name": "1/16 In. braided nylon",
+    "density": 0.00102
+   },
+   {
+    "name": "1/16 in. Braided Nylon",
+    "openrocket_name": "1/16 in. Braided Nylon",
+    "density": 0.00102
+   },
+   {
+    "name": "30 Lb. kevlar",
+    "openrocket_name": "30 Lb. kevlar",
+    "density": 0.000178
+   },
+   {
+    "name": "5625 Nylon woven tubular #2,250 [flat 5/8 x 7/64 in (15.8 x 2.5 mm)]",
+    "openrocket_name": "5625 Nylon woven tubular #2,250 [flat 5/8 x 7/64 in (15.8 x 2.5 mm)]",
+    "density": 0.023252562
+   },
+   {
+    "name": "5625 Nylon woven tubular #950 [flat 3/8 x 3/32 in (12.7 x 1.9 mm)]",
+    "openrocket_name": "5625 Nylon woven tubular #950 [flat 3/8 x 3/32 in (12.7 x 1.9 mm)]",
+    "density": 0.012401366
+   },
+   {
+    "name": "Braided Nylon #250 [Flat 6.35 mm, 1/4 in]",
+    "openrocket_name": "Braided Nylon #250 [Flat 6.35 mm, 1/4 in]",
+    "density": 0.003499563
+   },
+   {
+    "name": "Braided Polyester [Flat 9.5 mm, 3/8 in]",
+    "openrocket_name": "Braided Polyester [Flat 9.5 mm, 3/8 in]",
+    "density": 0.012029746
+   },
+   {
+    "name": "Carpet String",
+    "openrocket_name": "Carpet String",
+    "density": 0.00032972000000000003
+   },
+   {
+    "name": "Carpet Thread [0 kg/m]",
+    "openrocket_name": "Carpet Thread",
+    "density": 0.0
+   },
+   {
+    "name": "Carpet Thread [0.00033 kg/m]",
+    "openrocket_name": "Carpet Thread",
+    "density": 0.00033
+   },
+   {
+    "name": "Heavy poly",
+    "openrocket_name": "Heavy poly",
+    "density": 0.0
+   },
+   {
+    "name": "MIL-C-5040 Type IA paraline 1/16 in (1.6 mm)",
+    "openrocket_name": "MIL-C-5040 Type IA paraline 1/16 in (1.6 mm)",
+    "density": 0.00142
+   },
+   {
+    "name": "MIL-C-5040 Type IIA paracord #225 [flat 3/16 x 3/64 in (4.5 x 1.1 mm)]",
+    "openrocket_name": "MIL-C-5040 Type IIA paracord #225 [flat 3/16 x 3/64 in (4.5 x 1.1 mm)]",
+    "density": 0.003007331
+   },
+   {
+    "name": "Medium poly",
+    "openrocket_name": "Medium poly",
+    "density": 0.0
+   },
+   {
+    "name": "Nylon #200 IIa Paraline [flat 4.0 mm, 5/32 in]",
+    "openrocket_name": "Nylon #200 IIa Paraline [flat 4.0 mm, 5/32 in]",
+    "density": 0.002952756
+   },
+   {
+    "name": "Nylon #400 IIIa Paraline [flat 6.4 mm, 1/4 in]",
+    "openrocket_name": "Nylon #400 IIIa Paraline [flat 6.4 mm, 1/4 in]",
+    "density": 0.003718285
+   },
+   {
+    "name": "Nylon IIIa Paraline [flat 6.4 mm, 1/4 in]",
+    "openrocket_name": "Nylon IIIa Paraline [flat 6.4 mm, 1/4 in]",
+    "density": 0.0
+   },
+   {
+    "name": "Nylon Paracord, 110 lb, 1/16 in. dia.",
+    "openrocket_name": "Nylon Paracord, 110 lb, 1/16 in. dia.",
+    "density": 0.0016
+   },
+   {
+    "name": "Nylon Paracord, 275 lb, 2.38 mm dia.",
+    "openrocket_name": "Nylon Paracord, 275 lb, 2.38 mm dia.",
+    "density": 0.0035
+   },
+   {
+    "name": "Nylon cord, flat braid, 325 lb, 1/8 in.",
+    "openrocket_name": "Nylon cord, flat braid, 325 lb, 1/8 in.",
+    "density": 0.00417
+   },
+   {
+    "name": "Nylon thread, rod wrapping, size D",
+    "openrocket_name": "Nylon thread, rod wrapping, size D",
+    "density": 5.77e-05
+   },
+   {
+    "name": "Spectra #200 [Round 1.5 mm, 1/16 in]",
+    "openrocket_name": "Spectra #200 [Round 1.5 mm, 1/16 in]",
+    "density": 0.000656168
+   },
+   {
+    "name": "Spectra #400 [Oval 2.55 mm, 3/32in]",
+    "openrocket_name": "Spectra #400 [Oval 2.55 mm, 3/32in]",
+    "density": 0.001202975
+   },
+   {
+    "name": "Thin poly",
+    "openrocket_name": "Thin poly",
+    "density": 0.0
+   },
+   {
+    "name": "Tubular Nylon #2500 [12.7 mm, 1/2 in]",
+    "openrocket_name": "Tubular Nylon #2500 [12.7 mm, 1/2 in]",
+    "density": 0.012685914
+   },
+   {
+    "name": "[material:3/8 in. tubular nylon]",
+    "openrocket_name": "[material:3/8 in. tubular nylon]",
+    "density": 0.0
+   }
+  ]
+ }
+}

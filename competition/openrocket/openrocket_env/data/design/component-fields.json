@@ -1,0 +1,2601 @@
+{
+ "openrocket_version": "24.12",
+ "components": {
+  "rocket": {
+   "doc": "The whole design. Holds stages from the nose end down.",
+   "openrocket_class": "Rocket",
+   "preset_type": null,
+   "children": [
+    "stage"
+   ],
+   "blocks": [
+    "appearance",
+    "overrides"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "designer": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Designer."
+    },
+    "revision": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Revision."
+    },
+    "kit_name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Kit name."
+    },
+    "design_type": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Design type.",
+     "choices": [
+      {
+       "value": "original",
+       "label": "ORIGINAL"
+      },
+      {
+       "value": "commercial_kit",
+       "label": "COMMERCIAL_KIT"
+      },
+      {
+       "value": "clone_kit",
+       "label": "CLONE_KIT"
+      },
+      {
+       "value": "upscale_kit",
+       "label": "UPSCALE_KIT"
+      },
+      {
+       "value": "downscale_kit",
+       "label": "DOWNSCALE_KIT"
+      },
+      {
+       "value": "modified_kit",
+       "label": "MODIFIED_KIT"
+      },
+      {
+       "value": "kit_bash",
+       "label": "KIT_BASH"
+      }
+     ],
+     "default": "original"
+    },
+    "reference_type": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Length used to express stability in calibers.",
+     "needs_permission": "reference_length",
+     "choices": [
+      {
+       "value": "nosecone",
+       "label": "NOSECONE"
+      },
+      {
+       "value": "maximum",
+       "label": "MAXIMUM"
+      },
+      {
+       "value": "custom",
+       "label": "CUSTOM"
+      }
+     ]
+    },
+    "custom_reference_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Reference length when reference_type is custom.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "needs_permission": "reference_length"
+    }
+   }
+  },
+  "stage": {
+   "doc": "A stage in the main stack. Holds airframe sections joined end to end.",
+   "openrocket_class": "AxialStage",
+   "preset_type": null,
+   "children": [
+    "nose_cone",
+    "body_tube",
+    "transition"
+   ],
+   "blocks": [
+    "active",
+    "appearance",
+    "overrides",
+    "separation"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    }
+   }
+  },
+  "booster": {
+   "doc": "Strap-on stage(s) attached to a body tube; can carry motors and separate.",
+   "openrocket_class": "ParallelStage",
+   "preset_type": null,
+   "children": [
+    "nose_cone",
+    "body_tube",
+    "transition"
+   ],
+   "blocks": [
+    "active",
+    "angle",
+    "appearance",
+    "instances",
+    "overrides",
+    "position",
+    "radial",
+    "separation"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    }
+   }
+  },
+  "pod_set": {
+   "doc": "Side pods attached to a body tube; they stay attached.",
+   "openrocket_class": "PodSet",
+   "preset_type": null,
+   "children": [
+    "nose_cone",
+    "body_tube",
+    "transition"
+   ],
+   "blocks": [
+    "angle",
+    "appearance",
+    "instances",
+    "overrides",
+    "position",
+    "radial"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    }
+   }
+  },
+  "nose_cone": {
+   "doc": "Front cone of a stack. With flipped, a tail cone.",
+   "openrocket_class": "NoseCone",
+   "preset_type": "NOSE_CONE",
+   "children": [
+    "inner_tube",
+    "tube_coupler",
+    "centering_ring",
+    "bulkhead",
+    "engine_block",
+    "parachute",
+    "streamer",
+    "shock_cord",
+    "mass_component",
+    "freeform_fin_set"
+   ],
+   "blocks": [
+    "appearance",
+    "overrides",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "shape": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Profile shape.",
+     "choices": [
+      {
+       "value": "conical",
+       "label": "Conical"
+      },
+      {
+       "value": "ogive",
+       "label": "Ogive"
+      },
+      {
+       "value": "ellipsoid",
+       "label": "Ellipsoid"
+      },
+      {
+       "value": "power",
+       "label": "Power series"
+      },
+      {
+       "value": "parabolic",
+       "label": "Parabolic series"
+      },
+      {
+       "value": "haack",
+       "label": "Haack series"
+      }
+     ],
+     "default": "ogive"
+    },
+    "shape_parameter": {
+     "kind": "num",
+     "unit": "",
+     "doc": "Shape refinement; range depends on the shape.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "maximum": 1.0,
+     "default": 1.0
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.15000000000000002
+    },
+    "wall_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.002
+    },
+    "filled": {
+     "kind": "bool",
+     "unit": "",
+     "doc": "Solid instead of hollow.",
+     "default": false
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Polystyrene"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    },
+    "flipped": {
+     "kind": "bool",
+     "unit": "",
+     "doc": "Turn the nose cone into a tail cone.",
+     "default": false
+    },
+    "base_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Diameter at the base.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": 0.05
+    },
+    "shoulder_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Shoulder length.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "shoulder_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Shoulder outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "shoulder_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Shoulder wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "shoulder_capped": {
+     "kind": "bool",
+     "unit": "",
+     "doc": "Closed end on the shoulder.",
+     "default": false
+    }
+   }
+  },
+  "transition": {
+   "doc": "Shoulder or boattail between two diameters.",
+   "openrocket_class": "Transition",
+   "preset_type": "TRANSITION",
+   "children": [
+    "inner_tube",
+    "tube_coupler",
+    "centering_ring",
+    "bulkhead",
+    "engine_block",
+    "parachute",
+    "streamer",
+    "shock_cord",
+    "mass_component",
+    "freeform_fin_set"
+   ],
+   "blocks": [
+    "appearance",
+    "overrides",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "shape": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Profile shape.",
+     "choices": [
+      {
+       "value": "conical",
+       "label": "Conical"
+      },
+      {
+       "value": "ogive",
+       "label": "Ogive"
+      },
+      {
+       "value": "ellipsoid",
+       "label": "Ellipsoid"
+      },
+      {
+       "value": "power",
+       "label": "Power series"
+      },
+      {
+       "value": "parabolic",
+       "label": "Parabolic series"
+      },
+      {
+       "value": "haack",
+       "label": "Haack series"
+      }
+     ],
+     "default": "conical"
+    },
+    "shape_parameter": {
+     "kind": "num",
+     "unit": "",
+     "doc": "Shape refinement; range depends on the shape.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "maximum": 1.0
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.07500000000000001
+    },
+    "wall_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.002
+    },
+    "filled": {
+     "kind": "bool",
+     "unit": "",
+     "doc": "Solid instead of hollow.",
+     "default": false
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    },
+    "clipped": {
+     "kind": "bool",
+     "unit": "",
+     "doc": "Clip the shape (ellipsoid and power only)."
+    },
+    "fore_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Front diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "accepts_auto": true,
+     "default": "auto"
+    },
+    "aft_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Aft diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "accepts_auto": true,
+     "default": "auto"
+    },
+    "fore_shoulder_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Shoulder length.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "fore_shoulder_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Shoulder outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "fore_shoulder_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Shoulder wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "fore_shoulder_capped": {
+     "kind": "bool",
+     "unit": "",
+     "doc": "Closed end on the shoulder.",
+     "default": false
+    },
+    "aft_shoulder_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Shoulder length.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "aft_shoulder_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Shoulder outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "aft_shoulder_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Shoulder wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "aft_shoulder_capped": {
+     "kind": "bool",
+     "unit": "",
+     "doc": "Closed end on the shoulder.",
+     "default": false
+    }
+   }
+  },
+  "body_tube": {
+   "doc": "Airframe tube. Holds fins, guides, internal parts, recovery, boosters and pods.",
+   "openrocket_class": "BodyTube",
+   "preset_type": "BODY_TUBE",
+   "children": [
+    "trapezoidal_fin_set",
+    "elliptical_fin_set",
+    "freeform_fin_set",
+    "tube_fin_set",
+    "launch_lug",
+    "rail_button",
+    "booster",
+    "pod_set",
+    "inner_tube",
+    "tube_coupler",
+    "centering_ring",
+    "bulkhead",
+    "engine_block",
+    "parachute",
+    "streamer",
+    "shock_cord",
+    "mass_component"
+   ],
+   "blocks": [
+    "appearance",
+    "motor_mount",
+    "overrides",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.2
+    },
+    "outer_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": "auto"
+    },
+    "wall_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.002
+    },
+    "filled": {
+     "kind": "bool",
+     "unit": "",
+     "doc": "Solid tube.",
+     "default": false
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    }
+   }
+  },
+  "trapezoidal_fin_set": {
+   "doc": "Trapezoidal fins on the body surface.",
+   "openrocket_class": "TrapezoidFinSet",
+   "preset_type": null,
+   "children": [],
+   "blocks": [
+    "angle",
+    "appearance",
+    "overrides",
+    "position"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "fin_count": {
+     "kind": "int",
+     "unit": "",
+     "doc": "Number of fins.",
+     "minimum": 1,
+     "minimum_inclusive": true,
+     "maximum": 8,
+     "default": 3
+    },
+    "thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Fin thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.003
+    },
+    "cross_section": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Fin cross-section.",
+     "choices": [
+      {
+       "value": "square",
+       "label": "Square"
+      },
+      {
+       "value": "rounded",
+       "label": "Rounded"
+      },
+      {
+       "value": "airfoil",
+       "label": "Airfoil"
+      }
+     ],
+     "default": "square"
+    },
+    "cant_angle_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Cant angle.",
+     "minimum": -15.0,
+     "minimum_inclusive": true,
+     "maximum": 15.0,
+     "default": 0.0
+    },
+    "fillet_radius_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Root fillet radius.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "fillet_material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Fillet material (bulk material list).",
+     "default": "Balsa"
+    },
+    "tab_height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Height of the fin tab through the body wall.",
+     "minimum": 0.0,
+     "minimum_inclusive": true
+    },
+    "tab_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length of the fin tab along the root.",
+     "minimum": 0.0,
+     "minimum_inclusive": true
+    },
+    "tab_offset_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Tab position along the root, from tab_offset_from."
+    },
+    "tab_offset_from": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Where tab_offset_m is measured from.",
+     "choices": [
+      {
+       "value": "top",
+       "label": "Top of the parent component"
+      },
+      {
+       "value": "middle",
+       "label": "Middle of the parent component"
+      },
+      {
+       "value": "bottom",
+       "label": "Bottom of the parent component"
+      }
+     ]
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Balsa"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    },
+    "root_chord_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Root chord.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.05
+    },
+    "tip_chord_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Tip chord.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.05
+    },
+    "height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Fin height (span).",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.03
+    },
+    "sweep_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "How far the tip's leading edge sits behind the root's.",
+     "default": 0.025
+    },
+    "sweep_angle_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Leading-edge sweep angle.",
+     "minimum": -89.0,
+     "minimum_inclusive": true,
+     "maximum": 89.0
+    }
+   }
+  },
+  "elliptical_fin_set": {
+   "doc": "Elliptical fins on the body surface.",
+   "openrocket_class": "EllipticalFinSet",
+   "preset_type": null,
+   "children": [],
+   "blocks": [
+    "angle",
+    "appearance",
+    "overrides",
+    "position"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "fin_count": {
+     "kind": "int",
+     "unit": "",
+     "doc": "Number of fins.",
+     "minimum": 1,
+     "minimum_inclusive": true,
+     "maximum": 8,
+     "default": 3
+    },
+    "thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Fin thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.003
+    },
+    "cross_section": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Fin cross-section.",
+     "choices": [
+      {
+       "value": "square",
+       "label": "Square"
+      },
+      {
+       "value": "rounded",
+       "label": "Rounded"
+      },
+      {
+       "value": "airfoil",
+       "label": "Airfoil"
+      }
+     ],
+     "default": "square"
+    },
+    "cant_angle_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Cant angle.",
+     "minimum": -15.0,
+     "minimum_inclusive": true,
+     "maximum": 15.0,
+     "default": 0.0
+    },
+    "fillet_radius_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Root fillet radius.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "fillet_material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Fillet material (bulk material list).",
+     "default": "Balsa"
+    },
+    "tab_height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Height of the fin tab through the body wall.",
+     "minimum": 0.0,
+     "minimum_inclusive": true
+    },
+    "tab_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length of the fin tab along the root.",
+     "minimum": 0.0,
+     "minimum_inclusive": true
+    },
+    "tab_offset_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Tab position along the root, from tab_offset_from."
+    },
+    "tab_offset_from": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Where tab_offset_m is measured from.",
+     "choices": [
+      {
+       "value": "top",
+       "label": "Top of the parent component"
+      },
+      {
+       "value": "middle",
+       "label": "Middle of the parent component"
+      },
+      {
+       "value": "bottom",
+       "label": "Bottom of the parent component"
+      }
+     ]
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Balsa"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    },
+    "root_chord_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Root chord.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.05
+    },
+    "height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Fin height (span).",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.05
+    }
+   }
+  },
+  "freeform_fin_set": {
+   "doc": "Fins with an outline given as points.",
+   "openrocket_class": "FreeformFinSet",
+   "preset_type": null,
+   "children": [],
+   "blocks": [
+    "angle",
+    "appearance",
+    "overrides",
+    "points",
+    "position"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "fin_count": {
+     "kind": "int",
+     "unit": "",
+     "doc": "Number of fins.",
+     "minimum": 1,
+     "minimum_inclusive": true,
+     "maximum": 8,
+     "default": 3
+    },
+    "thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Fin thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.003
+    },
+    "cross_section": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Fin cross-section.",
+     "choices": [
+      {
+       "value": "square",
+       "label": "Square"
+      },
+      {
+       "value": "rounded",
+       "label": "Rounded"
+      },
+      {
+       "value": "airfoil",
+       "label": "Airfoil"
+      }
+     ],
+     "default": "square"
+    },
+    "cant_angle_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Cant angle.",
+     "minimum": -15.0,
+     "minimum_inclusive": true,
+     "maximum": 15.0,
+     "default": 0.0
+    },
+    "fillet_radius_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Root fillet radius.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "fillet_material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Fillet material (bulk material list).",
+     "default": "Balsa"
+    },
+    "tab_height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Height of the fin tab through the body wall.",
+     "minimum": 0.0,
+     "minimum_inclusive": true
+    },
+    "tab_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length of the fin tab along the root.",
+     "minimum": 0.0,
+     "minimum_inclusive": true
+    },
+    "tab_offset_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Tab position along the root, from tab_offset_from."
+    },
+    "tab_offset_from": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Where tab_offset_m is measured from.",
+     "choices": [
+      {
+       "value": "top",
+       "label": "Top of the parent component"
+      },
+      {
+       "value": "middle",
+       "label": "Middle of the parent component"
+      },
+      {
+       "value": "bottom",
+       "label": "Bottom of the parent component"
+      }
+     ]
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Balsa"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    }
+   }
+  },
+  "tube_fin_set": {
+   "doc": "Fins made of tubes around the body.",
+   "openrocket_class": "TubeFinSet",
+   "preset_type": "BODY_TUBE",
+   "children": [],
+   "blocks": [
+    "angle",
+    "appearance",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "fin_count": {
+     "kind": "int",
+     "unit": "",
+     "doc": "Number of tubes.",
+     "minimum": 1,
+     "minimum_inclusive": true,
+     "maximum": 8,
+     "default": 6
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.1
+    },
+    "outer_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": "auto"
+    },
+    "wall_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": NaN
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    }
+   }
+  },
+  "launch_lug": {
+   "doc": "Tube-style launch guide.",
+   "openrocket_class": "LaunchLug",
+   "preset_type": "LAUNCH_LUG",
+   "children": [],
+   "blocks": [
+    "angle",
+    "appearance",
+    "instances",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.03
+    },
+    "outer_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.01
+    },
+    "wall_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.001
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    }
+   }
+  },
+  "rail_button": {
+   "doc": "Button-style launch guide.",
+   "openrocket_class": "RailButton",
+   "preset_type": "RAIL_BUTTON",
+   "children": [],
+   "blocks": [
+    "angle",
+    "appearance",
+    "instances",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "outer_diameter_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Flange outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.0097
+    },
+    "inner_diameter_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Waist diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.008
+    },
+    "total_height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Total height; at least base plus flange.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.0097
+    },
+    "base_height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Base height.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.002
+    },
+    "flange_height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Flange height.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.002
+    },
+    "screw_height_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Screw head height.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Delrin"
+    },
+    "finish": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Surface finish.",
+     "choices": [
+      {
+       "value": "rough",
+       "label": "Rough (500 µm)"
+      },
+      {
+       "value": "roughunfinished",
+       "label": "Rough unfinished (250 µm)"
+      },
+      {
+       "value": "unfinished",
+       "label": "Unfinished (150 µm)"
+      },
+      {
+       "value": "normal",
+       "label": "Regular paint (60 µm)"
+      },
+      {
+       "value": "smooth",
+       "label": "Smooth paint (20 µm)"
+      },
+      {
+       "value": "optimum",
+       "label": "Optimum paint (5 µm)"
+      },
+      {
+       "value": "polished",
+       "label": "Aircraft sheet-metal (2 µm)"
+      },
+      {
+       "value": "finishpolished",
+       "label": "Finished/polished surface (0.5 µm)"
+      },
+      {
+       "value": "mirror",
+       "label": "Mirror surface (0 µm)"
+      }
+     ],
+     "default": "normal"
+    }
+   }
+  },
+  "inner_tube": {
+   "doc": "Tube inside another part; usually a motor mount. Can be clustered.",
+   "openrocket_class": "InnerTube",
+   "preset_type": "BODY_TUBE",
+   "children": [
+    "inner_tube",
+    "tube_coupler",
+    "centering_ring",
+    "bulkhead",
+    "engine_block",
+    "parachute",
+    "streamer",
+    "shock_cord",
+    "mass_component"
+   ],
+   "blocks": [
+    "appearance",
+    "cluster",
+    "motor_mount",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.07
+    },
+    "outer_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.019
+    },
+    "wall_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.0005000000000000004
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "cluster_scale": {
+     "kind": "num",
+     "unit": "",
+     "doc": "Cluster spacing in tube diameters (1 = touching).",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 1.0
+    },
+    "cluster_rotation_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Rotation of the cluster pattern.",
+     "default": 0.0
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    }
+   }
+  },
+  "tube_coupler": {
+   "doc": "Connector tube between airframe sections.",
+   "openrocket_class": "TubeCoupler",
+   "preset_type": "TUBE_COUPLER",
+   "children": [
+    "inner_tube",
+    "tube_coupler",
+    "centering_ring",
+    "bulkhead",
+    "engine_block",
+    "parachute",
+    "streamer",
+    "shock_cord",
+    "mass_component"
+   ],
+   "blocks": [
+    "appearance",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.06
+    },
+    "outer_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": "auto"
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    },
+    "wall_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.0
+    }
+   }
+  },
+  "centering_ring": {
+   "doc": "Ring between an inner tube and the airframe.",
+   "openrocket_class": "CenteringRing",
+   "preset_type": "CENTERING_RING",
+   "children": [],
+   "blocks": [
+    "appearance",
+    "instances",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.002
+    },
+    "outer_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": "auto"
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    },
+    "inner_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Inner diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": "auto"
+    }
+   }
+  },
+  "bulkhead": {
+   "doc": "Solid internal partition.",
+   "openrocket_class": "Bulkhead",
+   "preset_type": "BULK_HEAD",
+   "children": [],
+   "blocks": [
+    "appearance",
+    "instances",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.002
+    },
+    "outer_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": "auto"
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    }
+   }
+  },
+  "engine_block": {
+   "doc": "Thrust ring that stops the motor sliding forward.",
+   "openrocket_class": "EngineBlock",
+   "preset_type": "ENGINE_BLOCK",
+   "children": [],
+   "blocks": [
+    "appearance",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.005
+    },
+    "outer_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Outer diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": "auto"
+    },
+    "material": {
+     "kind": "mat_bulk",
+     "unit": "",
+     "doc": "Structural material (bulk material list).",
+     "default": "Cardboard"
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    },
+    "wall_thickness_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Wall thickness.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.0
+    }
+   }
+  },
+  "parachute": {
+   "doc": "Canopy recovery device.",
+   "openrocket_class": "Parachute",
+   "preset_type": "PARACHUTE",
+   "children": [],
+   "blocks": [
+    "appearance",
+    "deploy",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "cd": {
+     "kind": "num",
+     "unit": "",
+     "doc": "Drag coefficient; \"auto\" computes it.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "needs_permission": "manual_drag"
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    },
+    "packed_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length when packed.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.025
+    },
+    "packed_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Diameter when packed.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": 0.025
+    },
+    "diameter_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Canopy diameter.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.3
+    },
+    "material": {
+     "kind": "mat_surface",
+     "unit": "",
+     "doc": "Canopy material (surface material list).",
+     "default": "Ripstop nylon"
+    },
+    "line_count": {
+     "kind": "int",
+     "unit": "",
+     "doc": "Number of shroud lines.",
+     "minimum": 0,
+     "minimum_inclusive": true,
+     "default": 6
+    },
+    "line_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Shroud line length.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.3
+    },
+    "line_material": {
+     "kind": "mat_line",
+     "unit": "",
+     "doc": "Shroud line material (line material list).",
+     "default": "Elastic cord (round 2 mm, 1/16 in)"
+    }
+   }
+  },
+  "streamer": {
+   "doc": "Strip recovery device.",
+   "openrocket_class": "Streamer",
+   "preset_type": "STREAMER",
+   "children": [],
+   "blocks": [
+    "appearance",
+    "deploy",
+    "overrides",
+    "position",
+    "preset"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "cd": {
+     "kind": "num",
+     "unit": "",
+     "doc": "Drag coefficient; \"auto\" computes it.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "needs_permission": "manual_drag"
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    },
+    "packed_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length when packed.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.025
+    },
+    "packed_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Diameter when packed.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": 0.025
+    },
+    "strip_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Strip length.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.5
+    },
+    "strip_width_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Strip width.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.05
+    },
+    "material": {
+     "kind": "mat_surface",
+     "unit": "",
+     "doc": "Strip material (surface material list).",
+     "default": "Ripstop nylon"
+    }
+   }
+  },
+  "shock_cord": {
+   "doc": "Tether between parts of the rocket.",
+   "openrocket_class": "ShockCord",
+   "preset_type": null,
+   "children": [],
+   "blocks": [
+    "appearance",
+    "overrides",
+    "position"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    },
+    "packed_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length when packed.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.025
+    },
+    "packed_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Diameter when packed.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": 0.025
+    },
+    "cord_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Cord length.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.4
+    },
+    "material": {
+     "kind": "mat_line",
+     "unit": "",
+     "doc": "Cord material (line material list).",
+     "default": "Elastic cord (round 2 mm, 1/16 in)"
+    }
+   }
+  },
+  "mass_component": {
+   "doc": "A mass such as a payload, electronics or ballast.",
+   "openrocket_class": "MassComponent",
+   "preset_type": null,
+   "children": [],
+   "blocks": [
+    "appearance",
+    "overrides",
+    "position"
+   ],
+   "fields": {
+    "name": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Component name; give every part a distinct name."
+    },
+    "comment": {
+     "kind": "str",
+     "unit": "",
+     "doc": "Free text comment."
+    },
+    "radial_position_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Distance from the parent's axis.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "radial_direction_deg": {
+     "kind": "ang",
+     "unit": "deg",
+     "doc": "Direction of the radial offset around the axis.",
+     "default": 0.0
+    },
+    "packed_length_m": {
+     "kind": "len",
+     "unit": "m",
+     "doc": "Length when packed.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "default": 0.025
+    },
+    "packed_diameter_m": {
+     "kind": "dia",
+     "unit": "m",
+     "doc": "Diameter when packed.",
+     "minimum": 0.0,
+     "minimum_inclusive": false,
+     "accepts_auto": true,
+     "default": 0.025
+    },
+    "mass_kg": {
+     "kind": "num",
+     "unit": "kg",
+     "doc": "Mass.",
+     "minimum": 0.0,
+     "minimum_inclusive": true,
+     "default": 0.0
+    },
+    "density_kg_m3": {
+     "kind": "num",
+     "unit": "kg/m3",
+     "doc": "Density; mass comes from the packed size.",
+     "minimum": 0.0,
+     "minimum_inclusive": false
+    },
+    "mass_type": {
+     "kind": "enum",
+     "unit": "",
+     "doc": "Label such as payload or altimeter; masscomponent counts as ballast.",
+     "choices": [
+      {
+       "value": "masscomponent",
+       "label": "Mass Component"
+      },
+      {
+       "value": "altimeter",
+       "label": "Altimeter"
+      },
+      {
+       "value": "flightcomputer",
+       "label": "Flight Computer"
+      },
+      {
+       "value": "deploymentcharge",
+       "label": "Deployment Charge"
+      },
+      {
+       "value": "tracker",
+       "label": "Tracker"
+      },
+      {
+       "value": "payload",
+       "label": "Payload"
+      },
+      {
+       "value": "recoveryhardware",
+       "label": "Recovery Hardware"
+      },
+      {
+       "value": "battery",
+       "label": "Battery"
+      }
+     ],
+     "default": "masscomponent"
+    }
+   }
+  }
+ },
+ "blocks": {
+  "position": "Where the part sits along its parent: {from: top|middle|bottom|after|tip, offset_m}.",
+  "radial": "Distance of a booster or pod set from its parent's axis: {from: surface|surface_flush|center|coaxial, offset_m}.",
+  "angle": "Rotation around the rocket's axis: {method: relative|fixed|mirror_xy, offset_deg}.",
+  "instances": "Copies of the part: {count, separation_m (lugs, rail buttons, rings, bulkheads only)}.",
+  "preset": "A Parts Library preset ID loaded before the explicit fields, such as \"preset-2519\".",
+  "appearance": "Display colour only: {color: \"#rrggbb\"}.",
+  "overrides": "Replace computed mass, CG or drag (needs the overrides permission): {mass_kg, cg_m, cd, children_mass, children_cg, children_cd}.",
+  "motor_mount": "Make the tube a motor mount: {overhang_m, motor: {manufacturer, designation, digest}, ejection_delay_s, ignition: {event, delay_s}}.",
+  "cluster": "Cluster layout for an inner tube, such as \"3-ring\".",
+  "points": "Freeform fin outline: [[x, y], ...] in metres, from (0, 0) along the root back to y = 0.",
+  "deploy": "When a parachute or streamer opens: {event, altitude_m, delay_s}.",
+  "separation": "When a stage or booster separates: {event, altitude_m, delay_s}.",
+  "active": "Set false to leave the stage out of the flight."
+ },
+ "block_values": {
+  "position.from": [
+   {
+    "value": "tip",
+    "label": "Tip of the rocket"
+   },
+   {
+    "value": "after",
+    "label": "After the sibling component"
+   },
+   {
+    "value": "top",
+    "label": "Top of the parent component"
+   },
+   {
+    "value": "middle",
+    "label": "Middle of the parent component"
+   },
+   {
+    "value": "bottom",
+    "label": "Bottom of the parent component"
+   }
+  ],
+  "radial.from": [
+   {
+    "value": "coaxial",
+    "label": "Same axis as the target component"
+   },
+   {
+    "value": "center",
+    "label": "Center of the parent component"
+   },
+   {
+    "value": "surface",
+    "label": "Surface of the parent component"
+   },
+   {
+    "value": "surface_flush",
+    "label": "Surface of the parent component (without offset)"
+   }
+  ],
+  "angle.method": [
+   {
+    "value": "relative",
+    "label": "Relative to the parent component"
+   },
+   {
+    "value": "fixed",
+    "label": "Angle is fixed."
+   },
+   {
+    "value": "mirror_xy",
+    "label": "Mirror relative to the rocket's x-y plane"
+   }
+  ],
+  "deploy.event": [
+   {
+    "value": "launch",
+    "label": "Launch (plus NN seconds)"
+   },
+   {
+    "value": "ejection",
+    "label": "First ejection charge of this stage"
+   },
+   {
+    "value": "apogee",
+    "label": "Apogee"
+   },
+   {
+    "value": "altitude",
+    "label": "Specific altitude during descent"
+   },
+   {
+    "value": "lower_stage_separation",
+    "label": "Lower stage separation"
+   },
+   {
+    "value": "never",
+    "label": "Never"
+   }
+  ],
+  "separation.event": [
+   {
+    "value": "launch",
+    "label": "Launch"
+   },
+   {
+    "value": "ignition",
+    "label": "Current stage motor ignition"
+   },
+   {
+    "value": "burnout",
+    "label": "Current stage motor burnout"
+   },
+   {
+    "value": "ejection",
+    "label": "Current stage ejection charge"
+   },
+   {
+    "value": "upper_ignition",
+    "label": "Upper stage motor ignition"
+   },
+   {
+    "value": "altitude_ascending",
+    "label": "Specific altitude during ascent"
+   },
+   {
+    "value": "apogee",
+    "label": "Apogee"
+   },
+   {
+    "value": "altitude_descending",
+    "label": "Specific altitude during descent"
+   },
+   {
+    "value": "never",
+    "label": "Never"
+   }
+  ],
+  "motor_mount.ignition.event": [
+   {
+    "value": "automatic",
+    "label": "Automatic (launch or ejection charge)"
+   },
+   {
+    "value": "launch",
+    "label": "Launch"
+   },
+   {
+    "value": "ejection_charge",
+    "label": "First ejection charge of previous stage"
+   },
+   {
+    "value": "burnout",
+    "label": "First burnout of previous stage"
+   },
+   {
+    "value": "never",
+    "label": "Never"
+   }
+  ],
+  "cluster": [
+   {
+    "value": "single",
+    "label": "single"
+   },
+   {
+    "value": "double",
+    "label": "double"
+   },
+   {
+    "value": "3-row",
+    "label": "3-row"
+   },
+   {
+    "value": "4-row",
+    "label": "4-row"
+   },
+   {
+    "value": "3-ring",
+    "label": "3-ring"
+   },
+   {
+    "value": "4-ring",
+    "label": "4-ring"
+   },
+   {
+    "value": "5-ring",
+    "label": "5-ring"
+   },
+   {
+    "value": "6-ring",
+    "label": "6-ring"
+   },
+   {
+    "value": "3-star",
+    "label": "3-star"
+   },
+   {
+    "value": "4-star",
+    "label": "4-star"
+   },
+   {
+    "value": "5-star",
+    "label": "5-star"
+   },
+   {
+    "value": "6-star",
+    "label": "6-star"
+   },
+   {
+    "value": "9-grid",
+    "label": "9-grid"
+   },
+   {
+    "value": "9-star",
+    "label": "9-star"
+   }
+  ]
+ }
+}

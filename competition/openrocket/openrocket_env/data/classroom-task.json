@@ -1,0 +1,9 @@
+{
+  "task_id": "classroom-starter-01",
+  "brief": "Design a simulated classroom starter kit. Choose an approved recovery canopy and shock cord combination. Aim for a simulated peak altitude of 50 meters. Use the fixed Estes A8-3 motor. Payload mass is 0 kg.",
+  "target_peak_altitude_m": 50,
+  "allowed_parts": {
+    "recovery_canopy": ["nylon-canopy", "film-canopy"],
+    "shock_cord": ["round-cord", "flat-cord"]
+  }
+}

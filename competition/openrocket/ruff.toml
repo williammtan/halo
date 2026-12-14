@@ -1,0 +1,40 @@
+# Lint settings of the repository this folder was copied from. The code is kept as it ran, so it is checked
+# against the rules it was written under. That repository used a newer ruff than Halo pins, so the rules and the
+# two formatter results that differ between the versions are left out.
+target-version = "py311"
+line-length = 120
+
+[format]
+# The launchers are kept byte for byte as they ran.
+exclude = ["training/**", "halo_integration/environment.py", "openrocket_env/design/schema.py"]
+
+[lint]
+preview = true
+explicit-preview-rules = true
+select = [
+    "E", "F", "I", "UP", "B", "SIM", "RUF",
+    "N", "C4", "RET", "ARG", "TID", "TRY", "PERF",
+    "PT", "PTH", "PIE", "ASYNC", "EM", "ICN", "G",
+    "PLE", "PLW", "FURB", "D", "D401", "PLC0415",
+]
+ignore = [
+    "E501", "TRY003", "TRY300", "EM101", "EM102", "G004", "PERF203",
+    "PLW2901", "PLW0603", "ARG001", "ARG002", "ARG003", "ARG004", "ARG005",
+    "RET504", "TRY301", "RUF001", "RUF002", "RUF003", "RUF012", "PT011",
+    "TID252", "UP038",
+]
+
+[lint.isort]
+known-first-party = ["halo_integration", "openrocket_env"]
+
+[lint.pydocstyle]
+convention = "google"
+
+[lint.per-file-ignores]
+# The pinned ruff orders this file's imports differently from the newer one it was sorted with.
+"halo_integration/environment.py" = ["I001"]
+"tests/*" = ["RUF012", "ARG", "S101", "PLR2004", "PT012", "TID252"]
+"training/*" = [
+    "D", "PLC0415", "E402", "E701", "E702", "E731", "E741", "B", "SIM", "PTH", "N", "PERF", "RUF", "UP", "C4", "RET",
+    "TRY", "PLW", "FURB", "PT", "EM", "ASYNC", "F841", "G", "PIE", "I", "ICN", "E401", "F401",
+]

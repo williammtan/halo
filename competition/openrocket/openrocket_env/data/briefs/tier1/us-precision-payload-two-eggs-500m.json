@@ -1,0 +1,94 @@
+{
+  "brief_id": "us-precision-payload-two-eggs-500m",
+  "title": "US Model Rocket Sporting Code, Precision Dual Fragile Payload (500 m)",
+  "family": "sporting_code",
+  "tier": 1,
+  "source": {
+    "contest": "NAR United States Model Rocket Sporting Code",
+    "edition": "August 10, 2024 edition",
+    "url": "https://nar.org/wp-content/uploads/2024/04/USMRSC—August-10-2024.pdf",
+    "sections": "3.2, 3.4, 3.5 (p. 2); 4.2 (p. 2); 9.1 (p. 7); 23.3 Eggs (p. 19); 30.5 Separation; 61 Precision Payload, 61.1-61.7 (pp. 41-42). Read from https://swarmnar.weebly.com/uploads/2/2/2/2/22221456/71f787e32e74776ce917.pdf",
+    "verification": "secondary"
+  },
+  "units_shown": "m",
+  "mission": "In a single-stage model rocket that does not separate into unattached parts, carry two raw eggs, totally enclosed, to a target altitude of 500 m and recover it undamaged. (The event's 90 s duration target is outside this brief.)",
+  "objective": {
+    "kind": "point",
+    "shown": "500 m",
+    "target_m": 500.0
+  },
+  "payload": {
+    "kind": "eggs",
+    "count": 2,
+    "mass_kg": 0.06,
+    "mass_rule": "exact",
+    "min_container_diameter_m": 0.045,
+    "description": "Two raw eggs, 57 to 63 g each, at most 45 mm diameter"
+  },
+  "motors": {
+    "max_total_impulse_ns": 320.0,
+    "max_class": "G",
+    "max_motor_impulse_ns": 160.0,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "max_liftoff_mass_kg": 1.5
+  },
+  "recovery": {
+    "device": "any",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_landing_speed_mps": 4.572
+  },
+  "launch": {
+    "rod_length_m": 1.0,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "motors.boosters_allowed",
+    "motors.all_ignite_at_launch",
+    "safety.stability.min",
+    "safety.max_landing_speed_mps",
+    "launch.rod_length_m",
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "At most 125 g of propellant per entry (rules 3.3, 9.1)",
+    "Altitude from an approved barometric altimeter with temperature correction (rule 20)",
+    "Launcher height of at most 2 m and NAR safety code launch within 30 degrees of vertical (rule 5.5; safety code)",
+    "Egg survival beyond the landing-speed limit; a cracked egg disqualifies the flight (61.7)",
+    "Duration target of 90 s and the 3-points-per-second duration error (61.5)",
+    "The entry may not separate into unattached parts or eject its motor (61.3, 30.5); the format only checks that every part is recovered",
+    "No device may regulate altitude or duration (61.3); payload inspection procedures"
+  ],
+  "notes": "Source copy: nar.org refused automated requests (HTTP 403), so the August 10, 2024 edition was read from a copy hosted by a NAR section (https://swarmnar.weebly.com/uploads/2/2/2/2/22221456/71f787e32e74776ce917.pdf). NAR's ClubExpress page names a July 3, 2026 edition as current; it could not be fetched (HTTP 403), so any 2026 changes are unverified. Objective: 61.4, carry the payload to a target altitude of 500 m and target duration of 90 s; only the altitude part is used here (S = 1000 - |TA - A| - 3|TD - D|, summed over two flights). Payload: 61.2 and 23.3, raw eggs of 57-63 g and at most 45 mm diameter; mass_kg is the 60 g midpoint. Limits: 61.1 single-stage model rockets that totally enclose the payload; 3.2 gross mass at most 1,500 g; 4.2 a single motor at most 160.00 N-s; 9.1 at most 320.00 N-s per entry. Whether a cluster must all light on the ground is not stated, so that and the no-strap-on flag are defaults. Stability (3.7 is qualitative), landing speed (15 ft/s egg default), a 1.0 m vertical rod, site and wind are defaults."
+}

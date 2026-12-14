@@ -1,0 +1,553 @@
+{
+ "rocket": {
+  "type": "rocket",
+  "name": "Kitchen sink",
+  "comment": "Uses every field",
+  "designer": "Bench",
+  "revision": "r1",
+  "kit_name": "None",
+  "design_type": "original",
+  "reference_type": "custom",
+  "custom_reference_length_m": 0.05,
+  "appearance": {
+   "color": "#204080"
+  },
+  "children": [
+   {
+    "type": "stage",
+    "name": "Sustainer",
+    "comment": "upper",
+    "appearance": {
+     "color": "#808080"
+    },
+    "children": [
+     {
+      "type": "nose_cone",
+      "name": "Nose",
+      "comment": "c",
+      "shape": "ogive",
+      "shape_parameter": 0.8,
+      "length_m": 0.12,
+      "base_diameter_m": "auto",
+      "wall_thickness_m": 0.002,
+      "filled": false,
+      "flipped": false,
+      "material": "Polystyrene",
+      "finish": "smooth",
+      "shoulder_length_m": 0.03,
+      "shoulder_diameter_m": 0.0395,
+      "shoulder_thickness_m": 0.0015,
+      "shoulder_capped": true,
+      "appearance": {
+       "color": "#ff0000"
+      },
+      "children": [
+       {
+        "type": "mass_component",
+        "name": "Altimeter",
+        "mass_kg": 0.02,
+        "mass_type": "altimeter",
+        "packed_length_m": 0.03,
+        "packed_diameter_m": "auto",
+        "radial_position_m": 0.0,
+        "radial_direction_deg": 0.0,
+        "position": {
+         "from": "top",
+         "offset_m": 0.01
+        }
+       }
+      ]
+     },
+     {
+      "type": "body_tube",
+      "name": "Payload bay",
+      "length_m": 0.2,
+      "outer_diameter_m": 0.0416,
+      "wall_thickness_m": 0.0005,
+      "filled": false,
+      "material": "Blue tube",
+      "finish": "normal"
+     },
+     {
+      "type": "transition",
+      "name": "Adapter",
+      "shape": "power",
+      "shape_parameter": 0.5,
+      "length_m": 0.04,
+      "fore_diameter_m": "auto",
+      "aft_diameter_m": 0.0416,
+      "wall_thickness_m": 0.0015,
+      "filled": false,
+      "clipped": true,
+      "material": "Balsa",
+      "finish": "unfinished",
+      "fore_shoulder_length_m": 0.02,
+      "fore_shoulder_diameter_m": 0.0395,
+      "fore_shoulder_thickness_m": 0.001,
+      "fore_shoulder_capped": false,
+      "aft_shoulder_length_m": 0.02,
+      "aft_shoulder_diameter_m": 0.0395,
+      "aft_shoulder_thickness_m": 0.001,
+      "aft_shoulder_capped": true
+     },
+     {
+      "type": "body_tube",
+      "name": "Sustainer tube",
+      "length_m": 0.35,
+      "outer_diameter_m": "auto",
+      "wall_thickness_m": 0.0005,
+      "material": "Cardboard",
+      "finish": "normal",
+      "children": [
+       {
+        "type": "inner_tube",
+        "name": "Motor mount",
+        "length_m": 0.08,
+        "outer_diameter_m": 0.019,
+        "wall_thickness_m": 0.0005,
+        "material": "Kraft phenolic",
+        "cluster": "single",
+        "cluster_scale": 1.0,
+        "cluster_rotation_deg": 0.0,
+        "radial_position_m": 0.0,
+        "radial_direction_deg": 0.0,
+        "position": {
+         "from": "bottom",
+         "offset_m": 0.0
+        },
+        "motor_mount": {
+         "overhang_m": 0.005,
+         "motor": {
+          "manufacturer": "Estes",
+          "designation": "C6",
+          "digest": "c8743ef3fa99e14a89885cbe0ead47b2"
+         },
+         "ejection_delay_s": 5,
+         "ignition": {
+          "event": "burnout",
+          "delay_s": 0.0
+         }
+        },
+        "children": [
+         {
+          "type": "engine_block",
+          "name": "Thrust ring",
+          "length_m": 0.005,
+          "outer_diameter_m": "auto",
+          "wall_thickness_m": 0.002,
+          "material": "Cardboard",
+          "position": {
+           "from": "top",
+           "offset_m": 0.0
+          }
+         }
+        ]
+       },
+       {
+        "type": "centering_ring",
+        "name": "Rings",
+        "length_m": 0.003,
+        "outer_diameter_m": "auto",
+        "inner_diameter_m": "auto",
+        "material": "Plywood (birch)",
+        "position": {
+         "from": "bottom",
+         "offset_m": -0.07
+        },
+        "instances": {
+         "count": 2,
+         "separation_m": 0.06
+        }
+       },
+       {
+        "type": "bulkhead",
+        "name": "Bulkhead",
+        "length_m": 0.005,
+        "outer_diameter_m": "auto",
+        "material": "Balsa",
+        "position": {
+         "from": "top",
+         "offset_m": 0.0
+        },
+        "overrides": {
+         "mass_kg": 0.01,
+         "cg_m": 0.0025,
+         "cd": 0.01,
+         "children_mass": false,
+         "children_cg": false,
+         "children_cd": false
+        }
+       },
+       {
+        "type": "tube_coupler",
+        "name": "Coupler",
+        "length_m": 0.05,
+        "outer_diameter_m": "auto",
+        "wall_thickness_m": 0.001,
+        "material": {
+         "name": "Test resin",
+         "density": 1200
+        },
+        "position": {
+         "from": "top",
+         "offset_m": -0.02
+        }
+       },
+       {
+        "type": "parachute",
+        "name": "Main chute",
+        "diameter_m": 0.45,
+        "cd": "auto",
+        "material": "Ripstop nylon",
+        "line_count": 8,
+        "line_length_m": 0.4,
+        "line_material": "Braided nylon (2 mm, 1/16 in)",
+        "packed_length_m": 0.05,
+        "packed_diameter_m": "auto",
+        "position": {
+         "from": "top",
+         "offset_m": 0.06
+        },
+        "deploy": {
+         "event": "apogee",
+         "delay_s": 0.5
+        }
+       },
+       {
+        "type": "streamer",
+        "name": "Drogue streamer",
+        "strip_length_m": 0.6,
+        "strip_width_m": 0.05,
+        "material": "Mylar",
+        "cd": 0.6,
+        "packed_length_m": 0.03,
+        "packed_diameter_m": 0.02,
+        "radial_position_m": 0.0,
+        "radial_direction_deg": 0.0,
+        "position": {
+         "from": "top",
+         "offset_m": 0.12
+        },
+        "deploy": {
+         "event": "altitude",
+         "altitude_m": 50,
+         "delay_s": 0.0
+        }
+       },
+       {
+        "type": "shock_cord",
+        "name": "Shock cord",
+        "cord_length_m": 1.0,
+        "material": "Kevlar 12-strand (3.2 mm, 1/8 in)",
+        "packed_length_m": 0.03,
+        "packed_diameter_m": "auto",
+        "radial_position_m": 0.0,
+        "radial_direction_deg": 0.0,
+        "position": {
+         "from": "top",
+         "offset_m": 0.16
+        }
+       },
+       {
+        "type": "trapezoidal_fin_set",
+        "name": "Sustainer fins",
+        "fin_count": 4,
+        "root_chord_m": 0.07,
+        "tip_chord_m": 0.035,
+        "height_m": 0.05,
+        "sweep_angle_deg": 30,
+        "thickness_m": 0.003,
+        "cross_section": "rounded",
+        "cant_angle_deg": 0.5,
+        "fillet_radius_m": 0.002,
+        "fillet_material": "Balsa",
+        "tab_height_m": 0.008,
+        "tab_length_m": 0.05,
+        "tab_offset_from": "top",
+        "tab_offset_m": 0.01,
+        "material": "Basswood",
+        "finish": "smooth",
+        "position": {
+         "from": "bottom",
+         "offset_m": 0.0
+        },
+        "angle": {
+         "method": "fixed",
+         "offset_deg": 10
+        }
+       },
+       {
+        "type": "launch_lug",
+        "name": "Lug",
+        "preset": "preset-2519",
+        "length_m": 0.05,
+        "outer_diameter_m": 0.008,
+        "wall_thickness_m": 0.0005,
+        "material": "Cardboard",
+        "finish": "normal",
+        "position": {
+         "from": "middle",
+         "offset_m": 0.0
+        },
+        "angle": {
+         "method": "relative",
+         "offset_deg": 45
+        },
+        "instances": {
+         "count": 2,
+         "separation_m": 0.1
+        }
+       },
+       {
+        "type": "rail_button",
+        "name": "Rail buttons",
+        "outer_diameter_m": 0.0097,
+        "inner_diameter_m": 0.008,
+        "total_height_m": 0.0097,
+        "base_height_m": 0.002,
+        "flange_height_m": 0.0015,
+        "screw_height_m": 0.002,
+        "material": "Delrin",
+        "finish": "normal",
+        "position": {
+         "from": "middle",
+         "offset_m": 0.02
+        },
+        "angle": {
+         "method": "relative",
+         "offset_deg": 135
+        },
+        "instances": {
+         "count": 2,
+         "separation_m": 0.15
+        }
+       },
+       {
+        "type": "tube_fin_set",
+        "name": "Tube fins",
+        "fin_count": 6,
+        "length_m": 0.05,
+        "outer_diameter_m": "auto",
+        "wall_thickness_m": 0.0005,
+        "material": "Cardboard",
+        "finish": "normal",
+        "position": {
+         "from": "bottom",
+         "offset_m": -0.15
+        },
+        "angle": {
+         "method": "mirror_xy",
+         "offset_deg": 30
+        }
+       },
+       {
+        "type": "pod_set",
+        "name": "Side pods",
+        "instances": {
+         "count": 2
+        },
+        "position": {
+         "from": "middle",
+         "offset_m": 0.0
+        },
+        "radial": {
+         "from": "surface",
+         "offset_m": 0.0
+        },
+        "angle": {
+         "method": "relative",
+         "offset_deg": 90
+        },
+        "children": [
+         {
+          "type": "nose_cone",
+          "name": "Pod nose",
+          "shape": "conical",
+          "length_m": 0.03,
+          "base_diameter_m": 0.015,
+          "wall_thickness_m": 0.001,
+          "material": "Polystyrene"
+         },
+         {
+          "type": "body_tube",
+          "name": "Pod tube",
+          "length_m": 0.08,
+          "outer_diameter_m": 0.015,
+          "wall_thickness_m": 0.0005,
+          "material": "Cardboard",
+          "children": [
+           {
+            "type": "freeform_fin_set",
+            "name": "Pod fins",
+            "fin_count": 2,
+            "thickness_m": 0.002,
+            "material": "Balsa",
+            "points": [
+             [
+              0.0,
+              0.0
+             ],
+             [
+              0.02,
+              0.015
+             ],
+             [
+              0.03,
+              0.015
+             ],
+             [
+              0.03,
+              0.0
+             ]
+            ],
+            "position": {
+             "from": "bottom",
+             "offset_m": 0.0
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "stage",
+    "name": "Booster stage",
+    "separation": {
+     "event": "burnout",
+     "delay_s": 0.1
+    },
+    "active": true,
+    "children": [
+     {
+      "type": "body_tube",
+      "name": "Booster tube",
+      "length_m": 0.12,
+      "outer_diameter_m": "auto",
+      "wall_thickness_m": 0.0005,
+      "material": "Cardboard",
+      "children": [
+       {
+        "type": "inner_tube",
+        "name": "Booster cluster",
+        "length_m": 0.07,
+        "outer_diameter_m": 0.019,
+        "wall_thickness_m": 0.0005,
+        "material": "Cardboard",
+        "cluster": "3-ring",
+        "cluster_scale": 1.0,
+        "cluster_rotation_deg": 15,
+        "position": {
+         "from": "bottom",
+         "offset_m": 0.0
+        },
+        "motor_mount": {
+         "overhang_m": 0.0,
+         "motor": {
+          "manufacturer": "Estes",
+          "designation": "C6",
+          "digest": "c8743ef3fa99e14a89885cbe0ead47b2"
+         },
+         "ejection_delay_s": 0,
+         "ignition": {
+          "event": "launch",
+          "delay_s": 0.0
+         }
+        }
+       },
+       {
+        "type": "elliptical_fin_set",
+        "name": "Booster fins",
+        "fin_count": 3,
+        "root_chord_m": 0.08,
+        "height_m": 0.06,
+        "thickness_m": 0.003,
+        "cross_section": "airfoil",
+        "material": "Balsa",
+        "position": {
+         "from": "bottom",
+         "offset_m": 0.0
+        }
+       },
+       {
+        "type": "booster",
+        "name": "Strap-ons",
+        "instances": {
+         "count": 2
+        },
+        "position": {
+         "from": "bottom",
+         "offset_m": 0.0
+        },
+        "radial": {
+         "from": "center",
+         "offset_m": 0.035
+        },
+        "angle": {
+         "method": "fixed",
+         "offset_deg": 20
+        },
+        "separation": {
+         "event": "burnout",
+         "delay_s": 0.0
+        },
+        "children": [
+         {
+          "type": "nose_cone",
+          "name": "Strap nose",
+          "shape": "haack",
+          "shape_parameter": 0.333,
+          "length_m": 0.04,
+          "base_diameter_m": 0.019,
+          "filled": true,
+          "material": "Balsa"
+         },
+         {
+          "type": "body_tube",
+          "name": "Strap tube",
+          "length_m": 0.1,
+          "outer_diameter_m": 0.019,
+          "wall_thickness_m": 0.0004,
+          "material": "Cardboard",
+          "motor_mount": {
+           "overhang_m": 0.0,
+           "motor": {
+            "manufacturer": "Estes",
+            "designation": "A8",
+            "digest": "f3a785e1523935caf239c7366cf81fee"
+           },
+           "ejection_delay_s": 0,
+           "ignition": {
+            "event": "launch",
+            "delay_s": 0.0
+           }
+          },
+          "children": [
+           {
+            "type": "trapezoidal_fin_set",
+            "name": "Strap fins",
+            "fin_count": 3,
+            "root_chord_m": 0.03,
+            "tip_chord_m": 0.015,
+            "height_m": 0.02,
+            "sweep_m": 0.01,
+            "thickness_m": 0.002,
+            "position": {
+             "from": "bottom",
+             "offset_m": 0.0
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

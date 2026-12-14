@@ -1,0 +1,80 @@
+{
+  "brief_id": "battle-of-the-rockets-target-altitude",
+  "title": "Battle of the Rockets 2026-27, Target Altitude (upscale) event",
+  "family": "club",
+  "tier": 1,
+  "source": {
+    "contest": "Battle of the Rockets",
+    "edition": "Competition guide 2026-2027, Rev 1.4 (Aug 15, 2026)",
+    "url": "https://www.rocketbattle.org/BOR_2027_guide_r1.4.pdf",
+    "sections": "Launch Systems rail table (p. 6); Common Rules for All Events items 3, 12, 13, 18-20, 22 (pp. 6-7); Event 3 Target Altitude, Upscale, requirements and scoring (p. 22)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Design and build, from scratch, an upscaled Estes Luna Bug to reach 1100 feet on a commercial F motor, carrying a commercial altimeter. Two successful flights out of three count; each scores its distance from 1100 ft, lowest total wins.",
+  "objective": {
+    "kind": "point",
+    "shown": "1100 ft",
+    "target_m": 335.28
+  },
+  "payload": null,
+  "motors": {
+    "max_total_impulse_ns": 80.0,
+    "max_class": "F",
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {},
+  "recovery": {
+    "device": "any",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "min_thrust_to_weight": 5.0,
+    "max_landing_speed_mps": 6.096,
+    "max_apogee_m": 1828.8
+  },
+  "launch": {
+    "rod_length_m": 1.8288,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "safety.stability.min",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "The rocket must be an upscale of the Estes Luna Bug with its fins and landing pads (requirement 4)",
+    "Designed and built from scratch; no kits or downloaded design files (requirement 6)",
+    "Two successful flights of the same rocket out of three attempts; scores summed",
+    "No launches in winds over 20 mph; first-flight and inspection rules",
+    "Commercial altimeter; positive motor retention; no metal airframe parts"
+  ],
+  "notes": "Target: Event 3, 'Design and build a rocket to reach 1100 feet using a commercial F motor'; score is |1100 - altitude in feet|; 1100 ft = 335.28 m. Motors: Event 3 requirement 2, any commercial certified F motor (F class, at most 80 N-s); common rule 3, a single motor, no clustering or staging; rule 12, currently certified NAR/Tripoli commercial motors only. Safety: common rule 13, average thrust-to-weight at least 5:1; rule 18, maximum descent rate 20 ft/s (6.096 m/s, a rule value); rules 19-20, the rocket must land immediately flyable and no structural part or motor may free fall; rule 22, at most 6,000 ft (1828.8 m) due to waiver limits. Launch: Launch Systems, pads with six-foot 1010 rails (for motors up to J) and 8 ft 1515 rails; 'The rails are to be vertical. They cannot be angled at all.' Event 3 requirement 5 bans rods. rod_length_m = 6 ft = 1.8288 m (the 1010 rail matched to F motors), rod_angle_deg = 0 from the rule. Recovery device is not specified beyond a recovery system, so device = any. Stability, site and wind are defaults; the venue is not named in the guide."
+}

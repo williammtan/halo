@@ -1,0 +1,89 @@
+{
+  "brief_id": "koshien-2026-qualifier-c",
+  "title": "Space Koshien 2026 Rocket Division regional qualifier, C motor",
+  "family": "school_egg",
+  "tier": 1,
+  "source": {
+    "contest": "Space Koshien (宇宙甲子園) Rocket Division",
+    "edition": "2026 regional qualifier recognition guidelines (地方予選会 認定要項), 別紙2 common competition rules, 2026-04-14",
+    "url": "https://space-koshien.com/rule_rocket_local2026.pdf",
+    "sections": "別紙2: 1 機体の規定 items 1-8 and 2 搭載物の要件 (p. 3); 3 発射台規格 (p. 3); 4 目標値とポイント計算 items 3-4 (pp. 3-4)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Carry one raw quail egg and an altimeter on a single C motor to 459 ft, with a flight time of 25 to 28 seconds. The motor section and the egg-and-altimeter section separate and each lands safely under its own parachute; the egg must return uncracked.",
+  "objective": {
+    "kind": "point",
+    "shown": "459 ft",
+    "target_m": 139.9032
+  },
+  "payload": {
+    "kind": "quail_eggs",
+    "count": 1,
+    "mass_kg": 0.01,
+    "mass_rule": "exact",
+    "description": "One raw quail egg (about 10 g), fully protected with non-metal material"
+  },
+  "motors": {
+    "max_total_impulse_ns": 10.0,
+    "max_class": "C",
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "max_liftoff_mass_kg": 0.15,
+    "min_length_m": 0.3
+  },
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_landing_speed_mps": 4.572
+  },
+  "launch": {
+    "rod_length_m": 0.6,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "safety.stability.min",
+    "safety.max_landing_speed_mps",
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Flight time window of 25 to 28 s and its 4 points per second penalty (4-4)",
+    "Separate parachutes for the motor section and the egg/altimeter section; the format only checks that every section is recovered",
+    "5-point bonus for landing the egg section within 5 m of the pad",
+    "Quail egg size (no diameter is given in the rules); egg survival beyond the landing-speed limit",
+    "Approved altimeters, painting, JAR licence marking, kit ban, mechanical motor retention, ban on slender nose spikes"
+  ],
+  "notes": "Target: 4-3, C-type engine 459 ft (140 m); 459 ft = 139.9032 m. Motor: 1-3, one model rocket engine of at most 10 N-s total impulse (C-class equivalent); this brief is the C-motor class, so max_class = C. Airframe: 1-1 length at least 300 mm including fin sweep; 1-2 no body diameter limit; 1-4 parachute only; 1-5 at most 150 g; 1-7 one stage, with the engine section and the quail-egg-and-altimeter section separating and each recovered by its own recovery device. Payload: 2-1, raw quail egg 'about 10 g' (約10g); no range or diameter is given, so mass_kg = 0.010 and no container diameter is set. Launch: 3, launch rod 3 mm diameter stainless steel, at least 600 mm from deflector to tip; rod_length_m uses the 600 mm minimum. No angle is given, so vertical is a default. Regional events may set their own procedures (e.g. organiser-supplied B motors in Kagoshima); these national common rules are used here. Stability, landing speed (15 ft/s egg default), site and wind are defaults."
+}

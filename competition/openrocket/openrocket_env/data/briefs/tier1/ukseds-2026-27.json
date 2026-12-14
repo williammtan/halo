@@ -1,0 +1,219 @@
+{
+  "brief_id": "ukseds-2026-27",
+  "title": "UKSEDS National Rocketry Championship 2026-27",
+  "family": "university",
+  "tier": 1,
+  "source": {
+    "contest": "UKSEDS National Rocketry Championship",
+    "edition": "Requirements Specification NRC-RS-002, issue two (03/11/2026)",
+    "url": "https://drive.google.com/file/d/1xIj3KjhHeahdeLRUWuPMqRiN2pQR5DOF",
+    "sections": "RS-TSN-SMN-001 L/D (p. 11); SMN-003, SMN-004, SMN-005 (p. 12); RS-TSN-RRS-002, RRS-003 (p. 22); RS-MRD-MIS-001 (p. 31); MIS-002, MIS-003 (p. 32); MIS-004, MIS-005 (p. 33); MIS-007 (p. 34); Customer payload section 10 (p. 35)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Launch a single-motor rocket on a two-grain 29 mm G motor to an apogee of 2000 ft, carrying a team rideshare payload of at least 100 g and the 75 g customer payload handed over on launch day, and recover it safely within the landowner's boundary.",
+  "objective": {
+    "kind": "point",
+    "shown": "2000 ft",
+    "target_m": 609.6
+  },
+  "payload": {
+    "kind": "mass",
+    "count": 1,
+    "mass_kg": 0.175,
+    "mass_rule": "min",
+    "description": "Rideshare payload of at least 100 g plus the 75 g customer payload (excluding its adapter)"
+  },
+  "motors": {
+    "max_total_impulse_ns": 130.0,
+    "max_class": "G",
+    "allowed": [
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G54W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G74W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G142"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G38FJ"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G104T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G53FJ"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G33"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G40W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G40"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G77R"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G35"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G77R/L"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G72DM-14A"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G79W/L"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G71R"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G79W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G78G/L"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G25W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G75M"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G76G"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G64W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "HP-G75M"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "G125T"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "84G88-11A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "93G80-14A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "107G83-14A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "108G57-12A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "108G68-13A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "110G250-14A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "116G126-13A"
+      }
+    ],
+    "diameter_m": 0.029,
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "min_length_to_diameter": 15.0
+  },
+  "recovery": {
+    "device": "any",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.75,
+      "max": 2.75
+    },
+    "min_rail_exit_mps": 20.0,
+    "max_mach": 1.0,
+    "max_landing_speed_mps": 15.0,
+    "max_drift_m": 1000.0,
+    "max_apogee_m": 1066.8
+  },
+  "launch": {
+    "rod_length_m": 2.0,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      },
+      {
+        "id": "wind-15",
+        "wind_speed_mps": 15.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Normal-force coefficient slope between 12 and 30 per radian (SMN-002)",
+    "Above 3000 ft a dual-deployment system is required and the flight is severely penalised (MIS-002)",
+    "Two-grain requirement for Cesaroni reloads, and UKSEDS's orderable list (not yet published)",
+    "Customer payload power, connector and adapter interface; 45-minute power budget (section 10)",
+    "Structural, electrical and recovery-hardware requirements (sections 5-7)",
+    "Report and presentation marks (half of the 1,200 points)"
+  ],
+  "notes": "Target: MIS-001, 'The launch vehicle shall reach an apogee of 2000ft'; 2000 ft = 609.6 m. Motors: MIS-004, a 2-grain 29 mm G-class APCP motor with total impulse under 130 N-s, limited to 2-grain 29 mm Cesaroni G reloads and 29 mm AeroTech G motors under 130 N-s; MIS-005, Cesaroni or AeroTech only. Allowed list: every AeroTech and Cesaroni motor in OpenRocket 24.12 with 29 mm diameter and catalogue total impulse between 80 and 130 N-s, excluding Cesaroni 125G131-14A (187 mm long, which matches a three-grain Pro29 casing rather than two-grain). Grain count is not in the catalogue, so this mapping is a judgement call. Stability: SMN-001 L/D at least 15; SMN-003 below Mach 1 in all phases; SMN-004 at least 20 m/s leaving the rail; SMN-005 static margin 1.75-2.75 diameters before apogee. Recovery: RRS-001 COTS or UKRA-qualified recovery system ('usually' a parachute; section 8 allows alternative recovery), so device = any. RRS-002 vertical landing speed below 15 m/s. RRS-003 drift at most 1 km after apogee at wind speeds of 15 m/s. Ceiling: MIS-003, NOTAM limit of 3500 ft (1066.8 m), hard rule; MIS-002 additionally bars flights above 3000 ft without dual deploy. Payload: MIS-007 rideshare at least 100 g; section 10 customer payload 75 g, so mass_kg = 0.175 as a minimum. Dimensions of the customer payload are in a CAD file, not the specification. Launch: SMN-004 notes 'At Midlands Rocketry Club NRC launch vehicles usually fly with 2m rails'; rod_length_m = 2.0. No angle is given (vertical is a default). Conditions: the default 2, 5 and 8 m/s set plus a rule-derived 15 m/s case for the RRS-003 drift limit. The launch site is not named, so site altitude and latitude are defaults."
+}

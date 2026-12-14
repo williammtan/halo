@@ -1,0 +1,93 @@
+{
+  "brief_id": "nasa-sl-2027-college",
+  "title": "NASA Student Launch 2027 (college and university)",
+  "family": "university",
+  "tier": 1,
+  "source": {
+    "contest": "NASA Student Launch",
+    "edition": "2027 Student Launch Handbook and Request for Proposal (August 5, 2026)",
+    "url": "https://www.nasa.gov/wp-content/uploads/2026/08/g-739882-2027-sli-handbook-508-aug5.pdf",
+    "sections": "Launch rails 1.9 (p. 6); Vehicle Requirements 2.1, 2.3, 2.5 (p. 11), 2.7-2.9, 2.11, 2.12, 2.14 (p. 12), 2.20.4, 2.20.6, 2.20.7 (p. 13); Recovery 3.1, 3.1.1 (p. 13), 3.2, 3.10, 3.11 (p. 14); FRR analysis incl. predicted altitude at 5, 10, 15 and 20 mph (p. 34); page numbers are the handbook's printed numbers",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Deliver the payload to an apogee the team declares in advance, between 4,000 and 6,000 ft above ground level, on a single commercial solid motor. The vehicle is recovered with a drogue at apogee and a main parachute lower down, every section landing gently and close to the pad.",
+  "objective": {
+    "kind": "declared",
+    "shown": "declared target between 4,000 and 6,000 ft AGL",
+    "min_m": 1219.2,
+    "max_m": 1828.8
+  },
+  "payload": null,
+  "motors": {
+    "max_total_impulse_ns": 5120.0,
+    "max_class": "L",
+    "max_motors": 1,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "max_ballast_fraction": 0.1
+  },
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true,
+    "dual_deploy": {
+      "main_min_altitude_m": 152.4
+    }
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 2.0
+    },
+    "min_rail_exit_mps": 15.8496,
+    "min_thrust_to_weight": 5.0,
+    "max_mach": 1.0,
+    "max_landing_energy_j": 101.6863,
+    "max_descent_time_s": 100.0,
+    "max_drift_m": 762.0
+  },
+  "launch": {
+    "rod_length_m": 3.6576,
+    "rod_angle_deg": 5.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-5mph",
+        "wind_speed_mps": 2.2352
+      },
+      {
+        "id": "wind-10mph",
+        "wind_speed_mps": 4.4704
+      },
+      {
+        "id": "wind-15mph",
+        "wind_speed_mps": 6.7056
+      },
+      {
+        "id": "wind-20mph",
+        "wind_speed_mps": 8.9408
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg"
+  ],
+  "not_modelled": [
+    "At most four independent sections; coupler and nose-cone shoulder lengths (2.5)",
+    "Apogee event delay of at most 2 s; motor ejection may not be used for deployment; redundant COTS altimeters, shear pins, arming switches (3.1.2, 3.1.3, 3.3-3.8)",
+    "The payload mission itself; NASA gives no payload mass",
+    "Altitude-score eligibility: teams below 3,500 ft or above 6,500 ft score zero altitude points (2.1)",
+    "Mass scoring of 5, 3 or 0 points by vehicle weight (2.21); 3-hour pad hold; subscale and demonstration flights",
+    "Ballast composition and retention rules (2.20.7.1-2.20.7.4); requirements must hold at both minimum and maximum ballast",
+    "No hybrid, forward-firing or sparky motors; NASA's supported motor list is advisory, not a restriction (2.7)"
+  ],
+  "notes": "Objective: 2.1, apogee between 4,000 and 6,000 ft AGL; 2.3, the target declared at CDR 'shall be used to determine the team's altitude score'. Window in SI: 1219.2-1828.8 m. Motors: 2.7 commercial APCP solid motor certified by NAR/TRA/CAR; 2.8 single motor propulsion system; total impulse at most 5,120 N-s (L-class); no clusters (prohibitions list). Staging is not addressed separately; one motor implies one stage. Safety: static stability margin at least 2.0 on the pad (the checker reads stability over the rail-exit-to-burnout window, see METRIC_PROPOSAL section 8); thrust-to-weight at least 5.0:1; at least 52 fps at rail exit = 15.8496 m/s; never above Mach 1; each independent section at most 75 ft-lbf kinetic energy at landing = 101.686 J; descent time apogee to touchdown at most 100 s; recovery area within a 2,500 ft radius = 762 m (used as max_drift_m). Recovery: 3.1 drogue at apogee and main at a lower altitude (streamer or tumble allowed before the main); 3.1.1 main deployed no lower than 500 ft = 152.4 m. No landing-speed limit is set because the rule limits landing energy instead. Ballast: at most 10% of the unballasted pad weight. Launch: 1.9, 12-foot 1515 rails (3.6576 m) canted 5-10 degrees away from the crowd depending on wind; rod_angle_deg uses 5. Whether the cant is into the wind is not stated, so into_wind is a default. Conditions: the FRR must give predicted altitude with a 5, 10, 15 and 20 mph wind, so those four speeds (2.2352, 4.4704, 6.7056, 8.9408 m/s) replace the default wind set. Site: Launch Week is at NASA's launch complex in Huntsville, Alabama, but teams may also fly at a local field and no elevation or coordinates are given, so site altitude and latitude are defaults."
+}

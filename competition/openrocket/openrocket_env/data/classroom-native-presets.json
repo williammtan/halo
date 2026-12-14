@@ -1,0 +1,113 @@
+{
+  "reference_body": {
+    "manufacturer": "MPC",
+    "part_number": "T-25, 32530",
+    "digest": "d4f367898597966a2bbdbbfcdc3e1b25"
+  },
+  "slots": {
+    "nose_cone": {
+      "preset-2837": {
+        "manufacturer": "MPC",
+        "part_number": "625A",
+        "digest": "f2ba4082256427761982da2f682ca627"
+      },
+      "preset-2838": {
+        "manufacturer": "MPC",
+        "part_number": "625PA",
+        "digest": "c12d8e7590a608ce2169f054babd4aff"
+      },
+      "preset-2927": {
+        "manufacturer": "Quest",
+        "part_number": "PNC25",
+        "digest": "bb0da59c3b67d528b1932686b12a5268"
+      },
+      "preset-2948": {
+        "manufacturer": "SEMROC",
+        "part_number": "BC-08542",
+        "digest": "a87e783fa8fe492c70e9a189181d99fd"
+      },
+      "preset-3278": {
+        "manufacturer": "SEMROC",
+        "part_number": "BC-T2534",
+        "digest": "6d0ffda2f8604e82e8d9d19224862b22"
+      },
+      "preset-3521": {
+        "manufacturer": "SEMROC Astronautics",
+        "part_number": "BC-08542",
+        "digest": "9f82b025932d6d03db636cb36bf0df7a"
+      }
+    },
+    "parachute": {
+      "preset-3808": {
+        "manufacturer": "Estes",
+        "part_number": "302262",
+        "digest": "a5385241de7d1fef5ed7f7733acc2c18"
+      },
+      "preset-3813": {
+        "manufacturer": "Estes",
+        "part_number": "PK-10, 2262",
+        "digest": "b595c8a31baaf325291d5c957f3940f8"
+      },
+      "preset-3820": {
+        "manufacturer": "Estes",
+        "part_number": "PK-8, 2260",
+        "digest": "9a96b8806749e790db29bacfbc70eb1e"
+      },
+      "preset-3825": {
+        "manufacturer": "Estes",
+        "part_number": "parachute_9in, 002268",
+        "digest": "a430723e59c1f55278e8bef7aca57545"
+      },
+      "preset-3891": {
+        "manufacturer": "Generic competition",
+        "part_number": "chute_Mylar_0.25_9in",
+        "digest": "eaef858c2b2b92f1d548c2c738a35ab0"
+      },
+      "preset-3899": {
+        "manufacturer": "Generic competition",
+        "part_number": "chute_Mylar_0.5_9in",
+        "digest": "39f1be26966c887da092ecc5d5691f69"
+      },
+      "preset-3907": {
+        "manufacturer": "Generic competition",
+        "part_number": "chute_poly_0.3_9in",
+        "digest": "7270a527c7bbd3d49bd76606e129ed40"
+      },
+      "preset-3915": {
+        "manufacturer": "Generic competition",
+        "part_number": "chute_poly_0.5_9in",
+        "digest": "39b9cadb380c4745b31b1212c6d1306c"
+      },
+      "preset-3952": {
+        "manufacturer": "MPC",
+        "part_number": "110",
+        "digest": "581d5ecb52e689dcc56e629277be5002"
+      },
+      "preset-4196": {
+        "manufacturer": "Top Flight Recovery",
+        "part_number": "PAR-9",
+        "digest": "c41840da4da851aa642fb17bda08986d"
+      },
+      "preset-4198": {
+        "manufacturer": "Top Flight Recovery",
+        "part_number": "PAR-9TM",
+        "digest": "794e00259e5a2065145cbdd739f7fe9b"
+      }
+    },
+    "launch_lug": {
+      "preset-2519": {
+        "manufacturer": "SEMROC",
+        "part_number": "LL-310",
+        "digest": "d76dd04f7c2a6f1d1222971d20928fda"
+      },
+      "preset-2539": {
+        "manufacturer": "SEMROC Astronautics",
+        "part_number": "LL-310",
+        "digest": "7ff6b760953f6f012d231bb2814f184f"
+      }
+    }
+  },
+  "openrocket_version": "24.12",
+  "built_in_preset_count": 5228,
+  "parts_library_sha256": "fa1e9d700439214bebf44167ac596347dddae008f0a4e56884f70724938ea26e"
+}

@@ -1,0 +1,320 @@
+{
+  "brief_id": "arc-2027",
+  "title": "American Rocketry Challenge 2027 (qualification flight)",
+  "family": "school_egg",
+  "tier": 1,
+  "source": {
+    "contest": "American Rocketry Challenge",
+    "edition": "2027 Rules, ARC-1 revision 27 (AIA/NAR); NAR Certified Model Rocket Motors Approved for ARC 2027, as of June 29, 2026",
+    "url": "https://www.rocketrychallenge.org/wp-content/uploads/2027-American-Rocketry-Challenge-Rules-.pdf",
+    "sections": "Rules 4.3 Rocket requirements and 4.4 Payload (sheet 5); 4.5 Duration scoring and 4.6 Altitude scoring (sheets 5-6); 4.8 Safe recovery and 4.10 Launch systems (sheet 7); approved motor list pp. 2-3 (https://www.rocketrychallenge.org/wp-content/uploads/Rocket-Motors-Approved-for-ARC-2027-6-Jul-2026.pdf)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Carry two raw hen's eggs, fully enclosed, to an altitude of 800 ft and bring them back uncracked, with a flight of 37 to 40 seconds from first motion to first touchdown. All parts must descend tethered together under parachute.",
+  "objective": {
+    "kind": "point",
+    "shown": "800 ft",
+    "target_m": 243.84
+  },
+  "payload": {
+    "kind": "eggs",
+    "count": 2,
+    "mass_kg": 0.059,
+    "mass_rule": "exact",
+    "min_container_diameter_m": 0.045,
+    "description": "Two raw hen's eggs, 55 to 63 g each, up to 45 mm diameter, completely enclosed"
+  },
+  "motors": {
+    "max_total_impulse_ns": 80.0,
+    "max_class": "F",
+    "allowed": [
+      {
+        "manufacturer": "Estes",
+        "designation": "1/2A3"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "A3"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "A10"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "C6"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "C11"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "D12"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "E16"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "E30"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "F15"
+      },
+      {
+        "manufacturer": "Estes",
+        "designation": "F50"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "C12"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "C18W"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "D8"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "E35W"
+      },
+      {
+        "manufacturer": "Quest",
+        "designation": "F41W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "D22W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E26W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E16W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E20W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E23T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E24C"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "E30T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F20W/L"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F25W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F26FJ"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F27R/L"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F30FJ"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F32T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F35W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F37W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F40W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F42T/L"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F44W"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F50T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F51NT"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F52C"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F52T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F62T"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F63R"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F67C"
+      },
+      {
+        "manufacturer": "AeroTech",
+        "designation": "F67W"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "24E22-13A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "26E31-15A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "25E75-17A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "55F29-12A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "73F30-6A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "56F31-12A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "53F32-12A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "41F36-11A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "51F36-14A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "50F51-13A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "75F51-12A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "57F59-12A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "53F70-14A"
+      },
+      {
+        "manufacturer": "Cesaroni Technology",
+        "designation": "68F79-13A"
+      }
+    ],
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "max_liftoff_mass_kg": 0.65,
+    "min_length_m": 0.65,
+    "two_diameters": {
+      "min_large_diameter_m": 0.066,
+      "min_large_length_m": 0.3,
+      "min_difference_m": 0.009
+    }
+  },
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_landing_speed_mps": 4.572
+  },
+  "launch": {
+    "rod_length_m": 1.8288,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "safety.stability.min",
+    "safety.max_landing_speed_mps",
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Flight duration window of 37-40 s and its 4 points per second penalty (rule 4.5)",
+    "Egg survival beyond the landing-speed limit; eggs must be uncracked (rule 4.4)",
+    "Approved scoring altimeter types and their handling (rule 4.6)",
+    "National Finals targets of 775-825 ft announced on site (rule 4.6)",
+    "Paint requirement at the Finals and its 5-point penalty (rule 4.3)",
+    "Ban on commercial egg-lofting kits; positive motor retention; no extra pyrotechnics (rule 4.3)",
+    "Total impulse is judged on the ARC list's NAR-tested values, which differ from OpenRocket's catalogue values for some motors",
+    "Motors with average thrust above 80 N or sparky propellant are excluded from the list by definition",
+    "Team composition, qualification-flight count and observer rules (rules 4.2, 4.7)"
+  ],
+  "notes": "Target: rule 4.6, 'The altitude performance goal for qualification flights is 800 feet (244 meters)'; 800 ft = 243.84 m. Payload: rule 4.4, two raw hen's eggs of 55-63 g and up to 45 mm diameter; mass_kg is the 59 g midpoint. Airframe: rule 4.3, liftoff mass at most 650 g, overall length at least 650 mm including fins, body tubes of at least two diameters with one section at least 66 mm OD and 300 mm long and the other section(s) at least 9 mm different in OD; one stage; parachute recovery with all parts tethered. Motors: rule 4.3, commercially made model rocket motors of class F or lower from the ARC Certified Motor List, any number, combined total impulse at most 80 N-s by the list's ratings, all ignited on the ground. Allowed list: every motor on the June 29, 2026 list that is not highlighted and lined out (checked by rendering the PDF pages). Struck out and excluded: D9W, D13W, D15T, D16, D20W, D24T, E12, E18W, E28T, F22J, F23FJ, F24W, F39T, F62FJ. Some delays are also struck: C12-8, D22W-10, F25W-9, F26FJ-9, F52C-12, F67C-14 (delay limits are not expressible in the brief format). Catalogue mapping: QJet/AT D22W and E26W are listed in OpenRocket under AeroTech; Estes F50T is Estes 'F50'; Estes A10-0T and A10-3T both map to Estes 'A10'. The Estes-branded F26FJ-6 is missing from OpenRocket 24.12 under Estes, so the identical AeroTech F26FJ (already approved) covers it. Launch: rule 4.10 requires at least six feet of rigid guidance (6 ft = 1.8288 m); the rules give no launch angle (the NAR Model Rocket Safety Code allows up to 30 degrees from vertical), so a vertical rail is a benchmark default. Stability, landing speed (15 ft/s egg default), site and wind conditions are benchmark defaults; rule 4.8 only asks for a velocity 'that presents no hazard'. Finals site is not named in the rules, so site altitude and latitude are defaults."
+}

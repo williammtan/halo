@@ -1,0 +1,53 @@
+# Use the Inkling 2 rollout image from the Halo Mini adapter-sync backport.
+# Pass a fresh shared --rollout_adapter_dir at launch.
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+model_revision: fcd43a4241eb71e9f56f5f4d4bb125438cc613d9
+pad_token: '<|endoftext|>'
+expert_parallel_size: 1
+moe_balancing: none
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.(?:[6-9]|1[0-7])\.self_attn\.k_proj\.linear'
+
+environment_type: openrocket_classroom
+environment_kwargs:
+  tokenizer_name: thinkingmachines/Inkling-2-Mini
+  tokenizer_revision: fcd43a4241eb71e9f56f5f4d4bb125438cc613d9
+rewards:
+  - source: environment
+dataset: ./runs/halo-classroom-finals-mcp
+eval_strategy: 'no'
+
+rollout_backend: vllm
+rollout_server_url: http://localhost:8003
+rollout_adapter_sync: true
+rollout_connection_timeout: 600.0
+request_timeout: 900.0
+rollout_actor_budget: 4
+max_concurrent_rollouts: 8
+rollout_temperature: 1.0
+rollout_top_p: 1.0
+rollout_max_tokens: 60000
+rollout_max_episode_tokens: 65536
+rollout_reasoning_end_token: '<|end_message|>'
+enable_prefetch: false
+
+max_prompt_length: 3072
+num_generations: 4
+beta: 0.0
+loss_type: dapo
+scale_rewards: batch
+loss_forward_importance_weights: true
+use_chunked_grpo_logprobs: true
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+max_steps: 30
+learning_rate: 3.0e-6
+save_steps: 10
+output_dir: runs/inkling-2-mini-grpo
+report_to: none
+seed: 42

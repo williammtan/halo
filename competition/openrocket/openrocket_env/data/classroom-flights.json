@@ -1,0 +1,28 @@
+{
+  "engine_version": "24.12",
+  "scenario": "classroom-calm-v1",
+  "fixture_sha256": "6a3dda0edfb464df1514e8a92c667056ab47619da2c92021c77331022654d14d",
+  "flights": [
+    {
+      "parts": {
+        "recovery_canopy": "nylon-canopy",
+        "shock_cord": "round-cord"
+      },
+      "peak_altitude_m": 51.05382008139654
+    },
+    {
+      "parts": {
+        "recovery_canopy": "film-canopy",
+        "shock_cord": "round-cord"
+      },
+      "peak_altitude_m": 55.67259766435468
+    },
+    {
+      "parts": {
+        "recovery_canopy": "nylon-canopy",
+        "shock_cord": "flat-cord"
+      },
+      "peak_altitude_m": 50.91117830644919
+    }
+  ]
+}

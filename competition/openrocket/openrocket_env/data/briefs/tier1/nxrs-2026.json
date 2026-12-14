@@ -1,0 +1,83 @@
+{
+  "brief_id": "nxrs-2026",
+  "title": "Oregon Rocketry NXRS 2026, Mt. Hood Challenge (Sea to Summit)",
+  "family": "club",
+  "tier": 1,
+  "source": {
+    "contest": "Oregon Rocketry (OROC) Northwest Xtreme Rocket Show",
+    "edition": "NXRS 2026 contests page (event June 25-28, 2026, Brothers, Oregon)",
+    "url": "https://www.oregonrocketry.org/nxrs-2026-contests/",
+    "sections": "Mt. Hood Challenge rules and scoring; General Contest Rules; launch site elevation note (contests page). Motor and pad limits: NXRS 2026 event page (https://www.oregonrocketry.org/nxrs-2026/)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Fly closest to 11,250 ft above ground level, the height of Mt. Hood above sea level, carrying an altimeter and recovering the rocket safely so the altitude can be verified. Flights may be over or under; the smallest difference wins.",
+  "objective": {
+    "kind": "point",
+    "shown": "11,250 ft AGL",
+    "target_m": 3429.0
+  },
+  "payload": null,
+  "motors": {
+    "max_total_impulse_ns": 20480.0,
+    "max_class": "N",
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {},
+  "recovery": {
+    "device": "any",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_mach": 1.0,
+    "max_landing_speed_mps": 11.0
+  },
+  "launch": {
+    "rod_length_m": 3.6576,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 1381.7,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "motors.max_stages",
+    "motors.boosters_allowed",
+    "motors.all_ignite_at_launch",
+    "safety.stability.min",
+    "safety.max_mach",
+    "safety.max_landing_speed_mps",
+    "launch.rod_length_m",
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Pad-specific motor limits (single N or complex M on the far pads) and waiver ceilings of about 33,750-36,636 ft AGL",
+    "Junior and Senior divisions; entry on the flight card; altimeter verification",
+    "Tripoli Unified Safety Code and OROC range procedures",
+    "The separate 'On the Level' 6,700 ft target and the Apogee Accuracy contest"
+  ],
+  "notes": "Target: Mt. Hood Challenge, 'Mt. Hood Sea to Summit: 11,250 ft AGL'; score is the absolute difference between target and verified altitude, lowest wins. 11,250 ft = 3429.0 m. Motors: the NXRS 2026 event page allows fliers up to N impulse subject to pad assignment and waiver (single N or complex M on the NW Away Cell), so max_class = N (20,480 N-s). The contest itself sets no motor limit. One stage with all motors lit on the ground is a benchmark default. Recovery: 'the rocket must be safely recovered so the altitude can be verified'; no device is specified (device = any). Site: the contests page gives the OROC Brothers launch site at approximately 4,533 ft AMSL, so site_altitude_m = 1381.7 m (rule value). Latitude is not given and uses the default. Rail length and angle are not given, so the high-power default (12 ft vertical) is used. Stability, landing speed (11 m/s), max_mach and wind are defaults."
+}

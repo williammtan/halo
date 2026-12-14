@@ -1,0 +1,94 @@
+{
+  "prompts": {
+    "standard": "Choose a nose cone, parachute, and launch lug from the OpenRocket Parts Library for the fixed classroom layout. The target peak altitude is {target_peak_altitude_m:.2f} m. {kit_requirements} {fixed_motor_and_payload}",
+    "target-first": "The target peak altitude is {target_peak_altitude_m:.2f} m. {kit_requirements} Choose a nose cone, parachute, and launch lug from the OpenRocket Parts Library for the fixed classroom layout. {fixed_motor_and_payload}",
+    "kit-first": "{kit_requirements} Choose a nose cone, parachute, and launch lug from the OpenRocket Parts Library for the fixed classroom layout. The target peak altitude is {target_peak_altitude_m:.2f} m. {fixed_motor_and_payload}",
+    "kit-before-target": "Choose a nose cone, parachute, and launch lug from the OpenRocket Parts Library for the fixed classroom layout. {kit_requirements} The target peak altitude is {target_peak_altitude_m:.2f} m. {fixed_motor_and_payload}"
+  },
+  "inventories": {
+    "full-catalog": {
+      "requirements": "Consider every listed preset for each slot.",
+      "allowed_parts": {
+        "nose_cone": [
+          "preset-2837",
+          "preset-2838",
+          "preset-2927",
+          "preset-2948",
+          "preset-3278",
+          "preset-3521"
+        ],
+        "parachute": [
+          "preset-3808",
+          "preset-3813",
+          "preset-3820",
+          "preset-3825",
+          "preset-3891",
+          "preset-3899",
+          "preset-3907",
+          "preset-3915",
+          "preset-3952",
+          "preset-4196",
+          "preset-4198"
+        ],
+        "launch_lug": [
+          "preset-2519",
+          "preset-2539"
+        ]
+      }
+    },
+    "one-lug": {
+      "requirements": "Use the SEMROC LL-310 launch lug.",
+      "allowed_parts": {
+        "nose_cone": [
+          "preset-2837",
+          "preset-2838",
+          "preset-2927",
+          "preset-2948",
+          "preset-3278",
+          "preset-3521"
+        ],
+        "parachute": [
+          "preset-3808",
+          "preset-3813",
+          "preset-3820",
+          "preset-3825",
+          "preset-3891",
+          "preset-3899",
+          "preset-3907",
+          "preset-3915",
+          "preset-3952",
+          "preset-4196",
+          "preset-4198"
+        ],
+        "launch_lug": [
+          "preset-2519"
+        ]
+      }
+    },
+    "one-nose": {
+      "requirements": "Use the MPC 625A nose cone.",
+      "allowed_parts": {
+        "nose_cone": [
+          "preset-2837"
+        ],
+        "parachute": [
+          "preset-3808",
+          "preset-3813",
+          "preset-3820",
+          "preset-3825",
+          "preset-3891",
+          "preset-3899",
+          "preset-3907",
+          "preset-3915",
+          "preset-3952",
+          "preset-4196",
+          "preset-4198"
+        ],
+        "launch_lug": [
+          "preset-2519",
+          "preset-2539"
+        ]
+      }
+    }
+  }
+}

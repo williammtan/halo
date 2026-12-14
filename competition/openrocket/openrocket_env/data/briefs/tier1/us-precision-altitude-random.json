@@ -1,0 +1,89 @@
+{
+  "brief_id": "us-precision-altitude-random",
+  "title": "US Model Rocket Sporting Code, Precision Altitude (Random Altitude)",
+  "family": "sporting_code",
+  "tier": 1,
+  "source": {
+    "contest": "NAR United States Model Rocket Sporting Code",
+    "edition": "August 10, 2024 edition",
+    "url": "https://nar.org/wp-content/uploads/2024/04/USMRSC—August-10-2024.pdf",
+    "sections": "3.2 Gross launching mass, 3.4 Stages, 3.5 Reusability (p. 2); 4.2 Limits (p. 2); 5.4-5.5 (pp. 3-4); 9.1 Total impulse limit (p. 7); 27 Precision Altitude, 27.2.3 Random Altitude, 27.4-27.6 (p. 22). Read from https://swarmnar.weebly.com/uploads/2/2/2/2/22221456/71f787e32e74776ce917.pdf",
+    "verification": "secondary"
+  },
+  "units_shown": "m",
+  "mission": "Fly to a target altitude the contest director draws at random just before the event: a multiple of 5 m between 100 and 300 m. One official flight; the score is the percentage error from the target, closest to zero wins.",
+  "objective": {
+    "kind": "drawn",
+    "shown": "random target, a multiple of 5 m from 100 to 300 m (frozen at 200 m)",
+    "target_m": 200.0,
+    "draw_min_m": 100.0,
+    "draw_max_m": 300.0,
+    "draw_step_m": 5.0
+  },
+  "payload": null,
+  "motors": {
+    "max_total_impulse_ns": 320.0,
+    "max_class": "G",
+    "max_motor_impulse_ns": 160.0,
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "max_liftoff_mass_kg": 1.5
+  },
+  "recovery": {
+    "device": "any",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_landing_speed_mps": 6.096
+  },
+  "launch": {
+    "rod_length_m": 1.0,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "motors.max_stages",
+    "motors.boosters_allowed",
+    "motors.all_ignite_at_launch",
+    "safety.stability.min",
+    "safety.max_landing_speed_mps",
+    "launch.rod_length_m",
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "At most 125 g of propellant per entry (rules 3.3, 9.1)",
+    "Altitude from an approved barometric altimeter with temperature correction (rule 20)",
+    "Launcher height of at most 2 m and NAR safety code launch within 30 degrees of vertical (rule 5.5; safety code)",
+    "No device whose purpose is to control altitude may be carried (27.5)",
+    "Up to three stages are allowed by rule 3.4; the brief restricts to one"
+  ],
+  "notes": "Source copy: nar.org refused automated requests (HTTP 403), so the August 10, 2024 edition was read from a copy hosted by a NAR section (https://swarmnar.weebly.com/uploads/2/2/2/2/22221456/71f787e32e74776ce917.pdf). NAR's ClubExpress page names a July 3, 2026 edition as current; it could not be fetched (HTTP 403), so any 2026 changes are unverified. Objective: 27.2.3, the Contest Director randomly selects the target just before the event; it must be a multiple of 5 m between 100 and 300 m. The target is frozen at 200 m for the benchmark (per the brief spec), with the draw range recorded. Scoring 27.6: percentage error, closest to zero wins; one official flight (27.4). Limits: 3.2 gross launching mass at most 1,500 g; 4.2 a single motor at most 160.00 N-s; 9.1 total at most 320.00 N-s per entry; 3.4 at most three stages; 3.5 every unattached part must have a means of retarding descent. Precision Altitude is open to any model rocket (27.1), so the single-stage, ground-ignition restriction is a benchmark default. Stability (rule 3.7 is qualitative), landing speed (20 ft/s model default), a 1.0 m vertical rod, site and wind are defaults."
+}

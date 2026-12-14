@@ -1,0 +1,88 @@
+{
+  "brief_id": "fai-s2p-precision-payload",
+  "title": "FAI Sporting Code class S2/P, Precision Fragile Payload",
+  "family": "sporting_code",
+  "tier": 1,
+  "source": {
+    "contest": "FAI Sporting Code, Section 4, Volume S (Space Models)",
+    "edition": "2026 Edition, Version 1, effective January 1st 2026",
+    "url": "https://www.fai.org/sites/default/files/document/file/SC4_volume_S_Space_2026.pdf",
+    "sections": "1.1 and 2.1-2.4 (pp. 10-11); 4.4.3 Launching device; 4.8.4 Launch safety (p. 20); 6.2 Class S2/P, 6.2.1-6.2.6 (pp. 25-26). Read from a mirror (http://aeroklub.wloclawek.pl/modele/2026echs/ciam_sporting_code/SC4_volume_S_Space_2026_0.pdf); weight and propellant limits (CIAM General Rules B.2.3) taken from METRIC_PROPOSAL Appendix A",
+    "verification": "secondary"
+  },
+  "units_shown": "m",
+  "mission": "With one single-stage model, wholly enclosing one fragile payload (a raw egg), come as close as possible to a target altitude of 300 metres in each of three flights without breaking the payload, recovering by parachute only. (The 60 s duration target is outside this brief.)",
+  "objective": {
+    "kind": "point",
+    "shown": "300 m",
+    "target_m": 300.0
+  },
+  "payload": {
+    "kind": "eggs",
+    "count": 1,
+    "mass_kg": 0.06,
+    "mass_rule": "exact",
+    "min_container_diameter_m": 0.05,
+    "description": "One fragile payload (raw egg), 60 +/- 3 g, diameter 45 +/- 5 mm, provided by the organisers"
+  },
+  "motors": {
+    "max_total_impulse_ns": 160.0,
+    "max_class": "G",
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {
+    "max_liftoff_mass_kg": 1.5
+  },
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_landing_speed_mps": 4.572
+  },
+  "launch": {
+    "rod_length_m": 1.0,
+    "rod_angle_deg": 10.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "safety.stability.min",
+    "safety.max_landing_speed_mps",
+    "launch.rod_length_m",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Duration target of 60 s and the 3-points-per-second duration error (6.2.5)",
+    "Three flights with one model and one payload; 500 points for a disqualified flight",
+    "No part other than parachute protectors or wadding may be detached or jettisoned (6.2.2)",
+    "Egg survival beyond the landing-speed limit",
+    "Propellant limit and FAI-certified motors (CIAM General Rules B.2.3, not fetched)"
+  ],
+  "notes": "Source copy: fai.org and ciam.fai.org refused automated requests (HTTP 403), so Volume S 2026 was read from a copy hosted by a Polish aeroclub; the CIAM General Rules 2026 (which hold the weight and propellant limits referenced by 2.1-2.2) could not be fetched anywhere, so the 1,500 g and 160 N-s limits come from METRIC_PROPOSAL Appendix A [C] and are unverified in this pass. Objective: 6.2.1, 'come as close as possible to the target altitude of 300 meters and a flight duration of 60 seconds in each of three flights with one model without breaking the payload'; scoring 6.2.5 B = |H - 300| + 3|T - 60|, lowest wins. Only the altitude part is used. Model: 6.2.2, one stage, any weight and motor combination complying with 2.1-2.2; wholly encloses the fragile payload; one or more parachutes as the sole recovery device. Motors ignited simultaneously count as one stage (2.3a), so all motors light at launch. max_class = G matches the 160 N-s total. Payload: 6.2.3, diameter 45 +/- 5 mm and weight 60 +/- 3 g; mass_kg = 60 g, min_container_diameter_m = 50 mm (the largest allowed payload). Launch: 4.4.3 requires a launching angle of more than 60 degrees from horizontal; 4.8.4 (Space Model Safety Code) requires the launch device within 30 degrees of vertical and, for clusters, multiple stages or motors exceeding 20 N-s, at least 10 degrees from vertical. A 300 m egg flight will normally need more than 20 N-s, so rod_angle_deg = 10 from 4.8.4 (a judgement call: a design under 20 N-s could fly vertically). The rod length is not specified (1.0 m default). Stability, landing speed (15 ft/s egg default), site and wind are defaults."
+}

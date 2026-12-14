@@ -1,0 +1,98 @@
+{
+  "brief_id": "irec-2027-10k-cots",
+  "title": "IREC 2027 10,000 ft COTS category",
+  "family": "university",
+  "tier": 1,
+  "source": {
+    "contest": "Intercollegiate Rocket Engineering Competition (ESRA)",
+    "edition": "2027 Rules and Requirements rev P1 and 2027 Design, Test and Evaluation Guide rev P1 (effective October 15, 2026)",
+    "url": "https://www.esrarocket.org/s/2027-IREC-RR-REV-P1-tcda.pdf",
+    "sections": "R&R-3.1.1-3.1.2 and Table 3-1 (p. 7); R&R-3.4.1.1 (p. 9); R&R-3.4.5 and Table 3-2 (p. 11); R&R-6.6.1 (p. 28); 10.2 definitions (p. 35). DTEG (https://static1.squarespace.com/static/687d3841f7d71450d1ba824d/t/6ad64a9f7bca727e90f32d2a/1792428703896/2027+IREC+DTEG+REV+P1.pdf): D&T-5.1.1, 5.3.1 (pp. 18-19); 6.1.1, 6.3.3, 6.4.1, 6.4.3 and footnote 9 (pp. 26-27); 10.1.1, 10.2.1, 10.2.4, 10.3.1 (pp. 43-44); 11.1.2 (p. 45)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Design, build and launch a single-stage rocket on commercial motors carrying a payload of at least 4.4 lb to a target apogee of 10,000 ft above ground level, with dual-event parachute recovery.",
+  "objective": {
+    "kind": "point",
+    "shown": "10,000 ft AGL",
+    "target_m": 3048.0
+  },
+  "payload": {
+    "kind": "mass",
+    "count": 1,
+    "mass_kg": 1.9958,
+    "mass_rule": "min",
+    "min_container_diameter_m": 0.1386,
+    "min_container_length_m": 0.298,
+    "description": "Non-functional payload of at least 4.4 lb carried as a 3U Payload Cube Unit (100 x 100 x 300 mm, +/-2 mm)"
+  },
+  "motors": {
+    "max_total_impulse_ns": 40960.0,
+    "max_class": "O",
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {},
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true,
+    "dual_deploy": {
+      "main_max_altitude_m": 457.0,
+      "drogue_min_mps": 20.0,
+      "drogue_max_mps": 40.0
+    }
+  },
+  "safety": {
+    "stability": {
+      "basis": "length_percent",
+      "min": 7.5,
+      "max": 25.0,
+      "max_at_rail_exit": 18.0
+    },
+    "min_rail_exit_mps": 25.0,
+    "max_mach": 1.0,
+    "max_landing_speed_mps": 11.0
+  },
+  "launch": {
+    "rod_length_m": 5.1816,
+    "rod_angle_deg": 6.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "motors.max_total_impulse_ns",
+    "motors.max_class",
+    "motors.all_ignite_at_launch",
+    "safety.max_mach",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Supersonic flights need a 10% of length minimum margin (D&T-10.2.1); the brief caps Mach at 1 instead",
+    "Fin span at least 0.8 calibers of the largest tube (D&T-10.2.4)",
+    "Rail exit is judged on the effective rail length (rail minus aft-button height), D&T-5.3.2",
+    "Payload weigh-in tolerance of 95% of 4.4 lb; functional payloads may use other form factors",
+    "Report, design and build scores (650 of 1,000 points); recovery points (150)",
+    "COTS altimeter, avionics, tracking and arming requirements"
+  ],
+  "notes": "Target: R&R Table 3-1, COTS 10K category, target apogee 10,000 ft AGL, COTS solid or hybrid; 10,000 ft = 3048 m. Scoring R&R-6.6.1 is linear to zero at 30% off. Payload: R&R-3.1.1 and 3.4.1.1, nominal mass not less than 4.4 lb = 1.9958 kg. R&R-3.4.5.1: non-functional payload mass is carried as a 3U Payload Cube Unit, 100 x 100 x 300 mm with +/-2 mm tolerance. min_container_diameter_m = 0.1386 is derived: the diagonal of the smallest allowed 98 x 98 mm cross-section (98 x sqrt 2 mm); min_container_length_m = 0.298 is the 300 mm length at minimum tolerance. Motors: D&T-5.1.1, COTS motors certified by CAR, Tripoli or NAR on the combined list. The rules print no total-impulse cap for this category; 40,960 N-s (O class) is taken from the FAA Class 2 amateur rocket definition in R&R 10.2 and the DTEG's Level 3 coverage of M-O motors, so it is listed as a default. Clusters are mentioned (D&T-5.3.5) and air-starts are regulated (D&T-5.11-5.15) but the category is single-stage (two-stage categories are separate); requiring all motors lit on the ground is a default. Stability: D&T-10.2.1, at least 7.5% of rocket length from launch through burnout for subsonic flights (10% if supersonic); D&T-10.3.1, at most 18% of length at launch (stored as max_at_rail_exit) and 25% through flight. The footnote names OpenRocket. max_mach = 1.0 is a default so the 7.5% subsonic floor applies. Rail exit: D&T-5.3.1, at least 25 m/s (82 ft/s). Recovery: D&T-6.1.1 dual-event above 457 m (1,500 ft); 6.3.3 drogue descent 20-40 m/s; 6.4.1 main at or below 457 m AGL; 6.4.3 landing under 11 m/s (36 ft/s). Launch: D&T-11.1.2, ESRA rails at least 5.2 m (17 ft) for single-stage solids; rod_length_m = 17 ft = 5.1816 m. D&T-10.1.1, single-stage rockets typically launch at 84 +/- 2 degrees elevation, so rod_angle_deg = 6. Site: DTEG footnote 9 says the 2027 location was not yet known, so site altitude and latitude are defaults."
+}

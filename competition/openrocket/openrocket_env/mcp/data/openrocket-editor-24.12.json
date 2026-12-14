@@ -1,0 +1,538 @@
+{
+  "openrocket_version": "24.12",
+  "components": {
+    "stage": {
+      "name": "Stage",
+      "editor_name": "Stage",
+      "preset_type": null,
+      "panels": [
+        "Separation",
+        "Override",
+        "Comment"
+      ],
+      "fields": [
+        "Component name"
+      ]
+    },
+    "booster": {
+      "name": "Boosters",
+      "editor_name": "Booster Set",
+      "preset_type": null,
+      "panels": [
+        "Separation",
+        "General",
+        "Override",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Radius relative to",
+        "Radial Distance",
+        "Angle",
+        "Number of Copies"
+      ]
+    },
+    "pod": {
+      "name": "Pods",
+      "editor_name": "Pod Set",
+      "preset_type": null,
+      "panels": [
+        "General",
+        "Override",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Radius relative to",
+        "Radial Distance",
+        "Angle",
+        "Number of Copies"
+      ]
+    },
+    "nose_cone": {
+      "name": "Nose Cone",
+      "editor_name": "Nose Cone",
+      "preset_type": "NOSE_CONE",
+      "panels": [
+        "General",
+        "Shoulder",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Nose cone shape",
+        "Shape parameter",
+        "Length",
+        "Base diameter",
+        "Wall thickness",
+        "Transition shape",
+        "Fore diameter",
+        "Aft diameter"
+      ]
+    },
+    "body_tube": {
+      "name": "Body Tube",
+      "editor_name": "Body Tube",
+      "preset_type": "BODY_TUBE",
+      "panels": [
+        "General",
+        "Motor",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Length",
+        "Outer diameter",
+        "Inner diameter",
+        "Wall thickness"
+      ]
+    },
+    "transition": {
+      "name": "Transition",
+      "editor_name": "Transition",
+      "preset_type": "TRANSITION",
+      "panels": [
+        "General",
+        "Shoulder",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Transition shape",
+        "Shape parameter",
+        "Length",
+        "Fore diameter",
+        "Aft diameter",
+        "Wall thickness"
+      ]
+    },
+    "trapezoidal_fin_set": {
+      "name": "Trapezoidal",
+      "editor_name": "Trapezoidal Fin Set",
+      "preset_type": null,
+      "panels": [
+        "General",
+        "Fin tabs",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Number of fins",
+        "Fin cant",
+        "Root chord",
+        "Tip chord",
+        "Height",
+        "Sweep length",
+        "Sweep angle",
+        "Fin cross section",
+        "Thickness",
+        "Fin rotation",
+        "Tab length",
+        "Tab height",
+        "Tab position",
+        "relative to",
+        "Fillet radius",
+        "Fillet material"
+      ]
+    },
+    "elliptical_fin_set": {
+      "name": "Elliptical",
+      "editor_name": "Elliptical Fin Set",
+      "preset_type": null,
+      "panels": [
+        "General",
+        "Fin tabs",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Number of fins",
+        "Fin cant",
+        "Root chord",
+        "Height",
+        "Fin cross section",
+        "Thickness",
+        "Fin rotation",
+        "Tab length",
+        "Tab height",
+        "Tab position",
+        "relative to",
+        "Fillet radius",
+        "Fillet material"
+      ]
+    },
+    "freeform_fin_set": {
+      "name": "Freeform",
+      "editor_name": "Freeform Fin Set",
+      "preset_type": null,
+      "panels": [
+        "General",
+        "Shape",
+        "Fin tabs",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Number of fins",
+        "Fin cant",
+        "Fin cross section",
+        "Thickness",
+        "Fin rotation",
+        "Tab length",
+        "Tab height",
+        "Tab position",
+        "relative to",
+        "Fillet radius",
+        "Fillet material"
+      ]
+    },
+    "tube_fin_set": {
+      "name": "Tube Fins",
+      "editor_name": "Tube Fin Set",
+      "preset_type": "BODY_TUBE",
+      "panels": [
+        "General",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Number of fins",
+        "Length",
+        "Outer diameter",
+        "Inner diameter",
+        "Thickness",
+        "Fin rotation"
+      ]
+    },
+    "rail_button": {
+      "name": "Rail Button",
+      "editor_name": "Rail Button",
+      "preset_type": "RAIL_BUTTON",
+      "panels": [
+        "General",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Outer Diameter",
+        "Inner Diameter",
+        "Base Height",
+        "Flange Height",
+        "Total Height (excl. screw)",
+        "Screw Height",
+        "Rotation"
+      ]
+    },
+    "launch_lug": {
+      "name": "Launch Lug",
+      "editor_name": "Launch Lug",
+      "preset_type": "LAUNCH_LUG",
+      "panels": [
+        "General",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Length",
+        "Outer diameter",
+        "Inner diameter",
+        "Thickness",
+        "Rotation"
+      ]
+    },
+    "inner_tube": {
+      "name": "Inner Tube",
+      "editor_name": "Inner Tube",
+      "preset_type": "BODY_TUBE",
+      "panels": [
+        "General",
+        "Motor",
+        "Cluster",
+        "Radial position",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Length",
+        "Outer diameter",
+        "Inner diameter",
+        "Wall thickness",
+        "Radial distance",
+        "Radial direction",
+        "Select cluster configuration",
+        "Tube separation",
+        "Relative",
+        "Absolute",
+        "Rotation"
+      ]
+    },
+    "tube_coupler": {
+      "name": "Tube Coupler",
+      "editor_name": "Tube Coupler",
+      "preset_type": "TUBE_COUPLER",
+      "panels": [
+        "General",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name"
+      ]
+    },
+    "centering_ring": {
+      "name": "Centering Ring",
+      "editor_name": "Centering Ring",
+      "preset_type": "CENTERING_RING",
+      "panels": [
+        "General",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name"
+      ]
+    },
+    "bulkhead": {
+      "name": "Bulkhead",
+      "editor_name": "Bulkhead",
+      "preset_type": "BULK_HEAD",
+      "panels": [
+        "General",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name"
+      ]
+    },
+    "engine_block": {
+      "name": "Engine Block",
+      "editor_name": "Engine Block",
+      "preset_type": "ENGINE_BLOCK",
+      "panels": [
+        "General",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name"
+      ]
+    },
+    "parachute": {
+      "name": "Parachute",
+      "editor_name": "Parachute",
+      "preset_type": "PARACHUTE",
+      "panels": [
+        "General",
+        "Radial position",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Diameter",
+        "Spill hole diameter",
+        "Material",
+        "Number of lines",
+        "Line length",
+        "Packed length",
+        "Packed diameter",
+        "Deploys at",
+        "Altitude",
+        "Radial distance",
+        "Radial direction"
+      ]
+    },
+    "streamer": {
+      "name": "Streamer",
+      "editor_name": "Streamer",
+      "preset_type": "STREAMER",
+      "panels": [
+        "General",
+        "Radial position",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Strip length",
+        "Strip width",
+        "Strip area",
+        "Aspect ratio",
+        "Material",
+        "Packed length",
+        "Packed diameter",
+        "Deploys at",
+        "Altitude",
+        "Radial distance",
+        "Radial direction"
+      ]
+    },
+    "shock_cord": {
+      "name": "Shock Cord",
+      "editor_name": "Shock Cord",
+      "preset_type": null,
+      "panels": [
+        "General",
+        "Radial position",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Shock cord length",
+        "Packed length",
+        "Packed diameter",
+        "Radial distance",
+        "Radial direction"
+      ]
+    },
+    "mass_component": {
+      "name": "Mass Component",
+      "editor_name": "Mass Component",
+      "preset_type": null,
+      "panels": [
+        "General",
+        "Radial position",
+        "Override",
+        "Appearance",
+        "Comment"
+      ],
+      "fields": [
+        "Component name",
+        "Mass type",
+        "Mass",
+        "Approximate density",
+        "Length",
+        "Diameter",
+        "Radial distance",
+        "Radial direction"
+      ]
+    }
+  },
+  "direct_children": {
+    "rocket": [
+      "stage"
+    ],
+    "stage": [
+      "nose_cone",
+      "body_tube",
+      "transition"
+    ],
+    "booster": [
+      "nose_cone",
+      "body_tube",
+      "transition"
+    ],
+    "pod": [
+      "nose_cone",
+      "body_tube",
+      "transition"
+    ],
+    "nose_cone": [
+      "freeform_fin_set",
+      "inner_tube",
+      "tube_coupler",
+      "centering_ring",
+      "bulkhead",
+      "engine_block",
+      "parachute",
+      "streamer",
+      "shock_cord",
+      "mass_component"
+    ],
+    "body_tube": [
+      "booster",
+      "pod",
+      "trapezoidal_fin_set",
+      "elliptical_fin_set",
+      "freeform_fin_set",
+      "tube_fin_set",
+      "rail_button",
+      "launch_lug",
+      "inner_tube",
+      "tube_coupler",
+      "centering_ring",
+      "bulkhead",
+      "engine_block",
+      "parachute",
+      "streamer",
+      "shock_cord",
+      "mass_component"
+    ],
+    "transition": [
+      "freeform_fin_set",
+      "inner_tube",
+      "tube_coupler",
+      "centering_ring",
+      "bulkhead",
+      "engine_block",
+      "parachute",
+      "streamer",
+      "shock_cord",
+      "mass_component"
+    ],
+    "trapezoidal_fin_set": [],
+    "elliptical_fin_set": [],
+    "freeform_fin_set": [],
+    "tube_fin_set": [],
+    "rail_button": [],
+    "launch_lug": [],
+    "inner_tube": [
+      "inner_tube",
+      "tube_coupler",
+      "centering_ring",
+      "bulkhead",
+      "engine_block",
+      "parachute",
+      "streamer",
+      "shock_cord",
+      "mass_component"
+    ],
+    "tube_coupler": [
+      "inner_tube",
+      "tube_coupler",
+      "centering_ring",
+      "bulkhead",
+      "engine_block",
+      "parachute",
+      "streamer",
+      "shock_cord",
+      "mass_component"
+    ],
+    "centering_ring": [],
+    "bulkhead": [],
+    "engine_block": [],
+    "parachute": [],
+    "streamer": [],
+    "shock_cord": [],
+    "mass_component": []
+  }
+}

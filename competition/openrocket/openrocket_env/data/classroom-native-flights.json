@@ -1,0 +1,1064 @@
+{
+  "engine_version": "24.12",
+  "scenario": "classroom-calm-v1",
+  "fixture_sha256": "82bbeb1078026ee48ec5f9d8faacdb82498557fefd75488a1b9aa4aaf3804d0c",
+  "preset_catalog_sha256": "983bf90a3571c4662f78f379db2c70dbc41aaeea5a1df9fced12fa000f0dfc85",
+  "flights": [
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 99.7334402627757
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 99.36751689015036
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 95.66487093112048
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 95.32508502590092
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 97.21653007421254
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 96.86687632302586
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 96.4563850155066
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 96.1118367921911
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 98.89600349729079
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 98.5418576754112
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 98.05290048572127
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 97.7020746885176
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 99.02631094462339
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 98.67165342641925
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 98.55686141577272
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 98.20404687678155
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 96.88608118219143
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 96.54146378736827
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 89.39378557302378
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 89.07644724647513
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 91.20496701260642
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2837",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 90.88067993665052
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 86.75450320070561
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 86.44123490066352
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 83.26070548009858
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 82.96947492879758
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 84.58608252615396
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 84.28635956148042
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 83.94362634561956
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 83.64826751990856
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 86.22041722707476
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 85.91647316387382
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 85.43222390267188
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 85.13125654585664
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 86.3423678119965
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 86.0379677566877
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 85.90318707971991
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 85.60043555544922
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 84.39641854693812
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 84.10100720127592
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 77.41790018242052
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 77.14727392308393
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 79.08192276144766
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2838",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 78.80494778658175
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 83.34128390218709
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 83.03982476342661
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 79.96501428244653
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 79.68452809297257
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 81.24226106749056
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 80.9536353718649
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 80.62466372011455
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 80.34015879352613
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 82.87282145992654
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 82.57973307709914
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 82.09402620846403
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 81.8038918728802
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 82.99336693323121
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 82.69982215226304
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 82.55930762524011
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 82.2674091512371
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 81.08534781155052
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 80.80060571768817
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 74.21082428911357
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 73.9514647378162
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 75.8418311612499
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2927",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 75.57592096758215
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 96.50180666453537
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 96.15974962758281
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 92.80187889805883
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 92.48245551926534
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 94.21631152336835
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 93.88822045580902
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 93.52664849008193
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 93.20302317601534
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 95.8113126438074
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 95.47948576646404
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 95.02249421958098
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 94.69349260172994
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 95.93316073623932
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 95.6008968937604
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 95.49409847676228
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 95.1634093426847
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 93.94733873227673
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 93.62378438505343
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 86.8790714195517
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 86.57916963322629
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 88.58826752157148
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-2948",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 88.28224425541445
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 100.50822875061992
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 100.13840420436044
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 96.39219246983208
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 96.0488048743193
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 97.9618597141339
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 97.60852084430778
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 97.19237878218547
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 96.84418608274801
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 99.64836732418122
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 99.29046267027577
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 98.79964726331437
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 98.44509593776493
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 99.7795392801948
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 99.42111644328925
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 99.30696952982744
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 98.95041387216236
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 97.62175955090727
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 97.27347875019055
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 90.08173861481654
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 89.76115699423214
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 91.90537869292183
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3278",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 91.57775954814703
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 94.70537234419383
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3808",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 94.37114331658351
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 91.09116549453574
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3813",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 90.77893593672553
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 92.4720368291393
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3820",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 92.15136489177327
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 91.79938419262228
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3825",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 91.48332973344122
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 94.05832873611655
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3891",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 93.73400031744283
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 93.2783707452744
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3899",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 92.95681257913442
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 94.17882319133531
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3907",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 93.85406935800992
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 93.74466121759049
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3915",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 93.42144037051287
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 92.223032766128
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-3952",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 91.90681797808416
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 85.2360884914391
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-4196",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 84.94330509650923
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2519"
+      },
+      "peak_altitude_m": 86.92164867847659
+    },
+    {
+      "parts": {
+        "nose_cone": "preset-3521",
+        "parachute": "preset-4198",
+        "launch_lug": "preset-2539"
+      },
+      "peak_altitude_m": 86.62257005177811
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Run from the Halo checkout root after generating runs/halo-classroom-finals-mcp.
+# Use the same checkpoint and harmony template on the Halo vLLM server.
+model_name_or_path: unsloth/gpt-oss-20b-BF16
+attn_implementation: eager
+reset_sinks: false
+chat_template: jinja-templates/gpt-oss/gpt-oss-harmony.jinja
+force_chat_template: true
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj]
+expert_parallel_size: 1
+moe_balancing: none
+
+environment_type: openrocket_classroom
+environment_kwargs:
+  tokenizer_name: unsloth/gpt-oss-20b-BF16
+  tokenizer_template: jinja-templates/gpt-oss/gpt-oss-harmony.jinja
+rewards:
+  - source: environment
+dataset: ./runs/halo-classroom-finals-mcp
+rollout_backend: vllm
+request_timeout: 900.0
+rollout_server_configs:
+  - url: http://localhost:8000
+    group_port: 51216
+max_prompt_length: 3072
+rollout_max_tokens: 60000
+rollout_max_episode_tokens: 65536
+rollout_temperature: 1.0
+num_generations: 4
+use_chunked_grpo_logprobs: true
+beta: 0.0
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 30
+learning_rate: 3.0e-6
+save_steps: 10
+output_dir: checkpoints/openrocket-classroom-gpt-oss-20b
+report_to: none
+seed: 42

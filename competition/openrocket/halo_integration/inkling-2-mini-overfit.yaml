@@ -1,0 +1,109 @@
+# Overfit check of the competition track (ft-inkling): Inkling-2-Mini with all-linear LoRA, trained on one brief,
+# koshien-2026-qualifier-b, to prove the training loop can learn it. Write the dataset first:
+#   python -m halo_integration.dataset_briefs --overfit-brief koshien-2026-qualifier-b
+# A checkpoint from this run must not be reported on that brief. Setup, prerequisites and what to watch:
+# docs/INKLING_OVERFIT.md.
+#
+# Needs a Halo checkout with Mini adapter sync (whitecircle/halo#407, unmerged) and expert-LoRA serving for Mini,
+# which no Halo ref ships yet: apply halo_patches/ (its README says how). Blackwell GPUs only, since Halo's vLLM
+# expert-LoRA patch is Blackwell-only. These are the settings of the second 60-step run (docs/handoff/HANDOFF.md).
+#
+# Base model on this brief (16 samples, OpenRouter, reasoning effort low, all reasoning kept): mean reward 0.269,
+# 7/16 legal and safe, best Quality 0.72, none solved; most failures are the minimum stability check.
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+model_revision: fcd43a4241eb71e9f56f5f4d4bb125438cc613d9
+pad_token: '<|endoftext|>'
+expert_parallel_size: 1
+moe_balancing: none
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+# All-linear: attention plus the routed experts, as a list (a regex string drops the expert targets). Rank and
+# scaling are shared, since the engine serves one of each. The message gates in the looped layers 6-17 are left out:
+# vLLM stores them as plain parameters and adapter sync refuses them. Check that the q/k/v entries stay off the
+# vision tower, whose attention uses the same names.
+lora_target_modules:
+  - q_proj.linear
+  - k_proj.linear
+  - v_proj.linear
+  - relative_position_bias.linear
+  - o_proj.linear
+  - gate_up_proj
+  - down_proj
+
+environment_type: openrocket_competition
+environment_kwargs:
+  tokenizer_name: thinkingmachines/Inkling-2-Mini
+  tokenizer_revision: fcd43a4241eb71e9f56f5f4d4bb125438cc613d9
+  # Inkling's template renders every past turn's reasoning; carry_reasoning keeps it in each request, so the model
+  # runs in its native mode. Effort low ("Thinking effort level: 0.2") keeps the rows short enough to fit.
+  carry_reasoning: true
+  reasoning_effort: low
+  # Each rollout actor flies its own designs in a local OpenRocket subprocess (OPENROCKET_APP from the image).
+  grading_backend: local
+  # The environment's own transcript budget (prompt, tool replies and sampled tokens, each counted once), set to the
+  # served window so the engine's limits below bind first.
+  episode_token_limit: 32768
+rewards:
+  - source: environment
+dataset: ./runs/halo-competition-overfit
+eval_strategy: 'no'
+
+rollout_backend: vllm
+rollout_server_url: http://localhost:8003
+rollout_adapter_sync: true
+rollout_connection_timeout: 600.0
+# Under the 1800 s watchdog with room to spare; 900 trips Halo's warning.
+request_timeout: 300.0
+# One group of 64 in flight at once; each actor holds its own MCP catalog and OpenRocket grader.
+rollout_actor_budget: 8
+max_concurrent_rollouts: 64
+rollout_temperature: 1.0
+rollout_top_p: 1.0
+# Sized from the base model's 16 episodes at effort low with all reasoning kept: largest turn about 3.9k sampled
+# tokens, sampled tokens per episode 6.8k median and 9.8k max. Halo ends an episode once its remaining episode budget
+# is smaller than one full turn's cap, so the episode cap must exceed the largest episode by a whole turn: 12288 and
+# 16384 ended episodes after 4,096 tokens, before most had submitted. Serve with --max-model-len 32768.
+rollout_max_tokens: 6144
+rollout_max_episode_tokens: 20480
+rollout_reasoning_end_token: '<|end_message|>'
+enable_prefetch: true
+
+max_prompt_length: 4096
+# One row per episode: the whole transcript, re-rendered, with every turn's sampled tokens trained, instead of one
+# row per turn that repeats the prefix. The row cap equals the served window, so no episode leaves the batch for
+# length (sampling/rows_over_cap_frac). On one B200 this loop measured about 56 GiB plus 2.75 GiB per 1,000 tokens
+# of a packed micro-batch: 38,000 peaked at 163 GiB of 179 over 60 steps, and 44,000 ran out of memory on the
+# second step with 64 episodes.
+train_on_sampled_tokens: false
+max_train_row_tokens: 32768
+packed_microbatch_tokens: 38000
+# Group size 64: one brief, one group per optimizer step. At 32 the update was mostly noise. Halo groups
+# advantages per rank, so the per-rank rows (per_device_train_batch_size x gradient_accumulation_steps) must
+# divide by num_generations.
+num_generations: 64
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 64
+beta: 0.0
+loss_type: dapo
+# Clip-higher (DAPO).
+epsilon_high: 0.28
+# With one prompt per step the batch std is the group std; the floor stops a near-converged group from amplifying
+# small reward differences.
+scale_rewards: batch
+scale_rewards_std_floor: 0.1
+# Must be off with one row per episode and beta 0; the trainer refuses it otherwise.
+loss_forward_importance_weights: false
+use_chunked_grpo_logprobs: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+# LoRA learns best at about 10x the full fine-tune rate (LoRA Without Regret); Halo's Inkling 2 LoRA recipes run 2e-5.
+learning_rate: 2.0e-5
+lr_scheduler_type: constant_with_warmup
+warmup_steps: 5
+max_steps: 60
+save_steps: 5
+output_dir: runs/inkling-2-mini-competition-overfit
+report_to: none
+seed: 42

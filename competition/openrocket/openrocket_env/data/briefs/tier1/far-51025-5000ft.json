@@ -1,0 +1,85 @@
+{
+  "brief_id": "far-51025-5000ft",
+  "title": "FAR 51025 competition, 5,000 ft division",
+  "family": "club",
+  "tier": 1,
+  "source": {
+    "contest": "Friends of Amateur Rocketry FAR 51025",
+    "edition": "2023 FAR-51025 Rocket Competition specification sheet and scoring (2 pages; newest edition found)",
+    "url": "https://friendsofamateurrocketry.org/wp-content/uploads/2022/12/2023-FAR-51025-competition.pdf",
+    "sections": "Specification sheet: competition class, motor class and total impulse, launch rail, drogue and main chute fields (p. 1); FAR 51025 Scoring: Altitude (p. 2)",
+    "verification": "rule_book"
+  },
+  "units_shown": "ft",
+  "mission": "Fly to the 5,000 ft division target: one point per foot up to 5,000 ft and one point off per foot above it. Rockets carry drogue and main parachutes, two altimeters, and must be recovered and returned to be scored.",
+  "objective": {
+    "kind": "point",
+    "shown": "5,000 ft",
+    "target_m": 1524.0
+  },
+  "payload": null,
+  "motors": {
+    "max_total_impulse_ns": 40960.0,
+    "max_class": "O",
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {},
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true,
+    "dual_deploy": {}
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.0
+    },
+    "max_mach": 1.0,
+    "max_landing_speed_mps": 11.0
+  },
+  "launch": {
+    "rod_length_m": 3.6576,
+    "rod_angle_deg": 0.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "motors.max_stages",
+    "motors.boosters_allowed",
+    "motors.all_ignite_at_launch",
+    "safety.stability.min",
+    "safety.max_mach",
+    "safety.max_landing_speed_mps",
+    "launch.rod_length_m",
+    "launch.rod_angle_deg",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "Minimum motor size: the sheet asks for a K-O motor with total impulse '> 12800 & < 40,960 N-sec' (see notes); the format has no minimum",
+    "Bonus points for experimental motors, water-ballast nose cone, payload missions and build video",
+    "Two altimeters with a mandatory COTS scoring altimeter; GPS or RF tracking",
+    "FAR facility procedures (trenches, inspection, battery life)"
+  ],
+  "notes": "Target: specification sheet competition classes 5,000', 10,000', 25,000' and Unlimited; scoring 'a point is awarded for every foot of altitude reached up to the target of the division entered. A point is deducted for every foot of altitude over the division target.' 5,000 ft = 1524.0 m. Motors: the sheet asks for 'Motor class (K-O)' and 'total impulse (> 12800 & < 40,960 N-sec)'. The upper bound gives max_total_impulse_ns = 40,960 (O). The printed lower bound of 12,800 N-s contradicts the K-O range (K starts at 1,280.01 N-s) and is probably a typo for 1,280; neither minimum is enforced because the format has no field for it. Commercial or experimental, solid, liquid or hybrid motors are allowed; only catalogue motors apply here. Staging: a 2-stage bonus exists only for the 25,000 ft division; the sheet does not state limits for this division, so one stage with all motors lit on the ground is a default. Recovery: the sheet asks for drogue and main chute colours, read as dual-deploy parachute recovery with no altitudes or rates specified (dual_deploy is empty). This is an inference from a form field. Launch: the sheet offers 1010, 1515, adjustable tower or bring-your-own rails without lengths or angles, so the high-power default (12 ft vertical) is used. Stability, landing speed (11 m/s), max_mach, site and wind are defaults; the FAR site is not described in the sheet. Uncertainty: this is the 2023 edition; no later FAR 51025 sheet was found."
+}

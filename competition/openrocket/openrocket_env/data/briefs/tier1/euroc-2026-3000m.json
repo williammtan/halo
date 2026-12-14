@@ -1,0 +1,95 @@
+{
+  "brief_id": "euroc-2026-3000m",
+  "title": "EuRoC 2026 3,000 m category (solid, COTS motor)",
+  "family": "university",
+  "tier": 1,
+  "source": {
+    "contest": "European Rocketry Challenge (EuRoC), Portuguese Space Agency",
+    "edition": "2026 Competition Rules v1.1 and System Requirements Document v1.1 (30/04/2026)",
+    "url": "https://euroc.pt/wp-content/uploads/2026/05/PTS_EDU_EuRoC_ST_001905_CR_v1.1.pdf",
+    "sections": "Competition Rules §4.1 Flight categories (p. 11), §4.3 Total impulse, §4.4 COTS motors (p. 12). SRD (https://euroc.pt/wp-content/uploads/2026/05/PTS_EDU_EuRoC_ST_001928_SRD_v1.1.pdf): LV-RQT-0015 (p. 14); LV-RQT-0350-0380 recovery (pp. 28-29); LV-RQT-0850, 0860 payload (pp. 55-56); LV-RQT-1000, 1100 (p. 62); LV-RQT-1030 (p. 63); Appendix I launch rails (p. 93)",
+    "verification": "rule_book"
+  },
+  "units_shown": "m",
+  "mission": "Design, build and launch a rocket carrying no less than 1 kg of payload to a target apogee of 3000 m above ground level, here with a commercial solid motor (category S3-c). The first flight counts; recovery is by drogue and main parachute.",
+  "objective": {
+    "kind": "point",
+    "shown": "3000 m AGL",
+    "target_m": 3000.0
+  },
+  "payload": {
+    "kind": "mass",
+    "count": 1,
+    "mass_kg": 1.0,
+    "mass_rule": "min",
+    "min_container_diameter_m": 0.066,
+    "min_container_length_m": 0.345,
+    "description": "At least 1000 g of payload in CanSat, CubeSat or PocketSat form factors (smallest envelope: three 66 mm x 115 mm CanSats)"
+  },
+  "motors": {
+    "max_total_impulse_ns": 40960.0,
+    "max_class": "O",
+    "max_stages": 1,
+    "boosters_allowed": false,
+    "all_ignite_at_launch": true
+  },
+  "airframe": {},
+  "recovery": {
+    "device": "parachute",
+    "every_section_recovered": true,
+    "dual_deploy": {
+      "main_max_altitude_m": 450.0,
+      "drogue_min_mps": 23.0,
+      "drogue_max_mps": 46.0
+    }
+  },
+  "safety": {
+    "stability": {
+      "basis": "calibers",
+      "min": 1.5
+    },
+    "min_rail_exit_mps": 30.0,
+    "max_mach": 1.0,
+    "max_landing_speed_mps": 9.0
+  },
+  "launch": {
+    "rod_length_m": 12.0,
+    "rod_angle_deg": 6.0,
+    "into_wind": true,
+    "site_altitude_m": 0.0,
+    "latitude_deg": 40.0,
+    "conditions": [
+      {
+        "id": "wind-2",
+        "wind_speed_mps": 2.0
+      },
+      {
+        "id": "wind-5",
+        "wind_speed_mps": 5.0
+      },
+      {
+        "id": "wind-8",
+        "wind_speed_mps": 8.0
+      }
+    ]
+  },
+  "permissions": [],
+  "benchmark_defaults": [
+    "motors.max_stages",
+    "motors.boosters_allowed",
+    "motors.all_ignite_at_launch",
+    "safety.max_mach",
+    "launch.into_wind",
+    "launch.site_altitude_m",
+    "launch.latitude_deg",
+    "launch.conditions"
+  ],
+  "not_modelled": [
+    "COTS motors must come from the official EuRoC Motors List (RD02), not public at the time of writing",
+    "Over-stability guidance (margin significantly above 2, e.g. above 6 calibres, should be avoided)",
+    "Payload mass increments per form factor and weigh-in tolerance of 50 g (LV-RQT-0860, 0870)",
+    "Required RocketPy simulation file; CATS Vega tracking; redundant COTS recovery electronics",
+    "Report, design and team scores (650 of 1,000 points); post-recovery state of the rocket"
+  ],
+  "notes": "Target: CR §4.1, 'no less than 1 kg of payload to a target apogee of either 3000 m or 9000 m above ground level'; this brief is the 3000 m solid category flown on a COTS motor (S3-c). No altitude formula is published. Motors: CR §4.3, installed total impulse at most 40 960 N-s; §4.4 and SRD LV-RQT-0015, COTS motors only from the official EuRoC list. CR §4.1 allows multistage and clustered vehicles; restricting to one stage with all motors lit on the ground is a benchmark default. Payload: LV-RQT-0860, at least 1000 g; LV-RQT-0850, CanSat (66 mm diameter x 115 mm), CubeSat 1U (100 mm cube) or PocketSat (50 mm cube) or stacks. The container size uses the smallest-diameter option, a stack of three CanSats (66 mm x 345 mm); three CanSats reach 1000 g within the 300-350 g per-CanSat increment of LV-RQT-0870. Stability: LV-RQT-1030, at least 1.5 calibres throughout flight after leaving the rail. Rail exit: LV-RQT-1100, higher than 30 m/s. Recovery: LV-RQT-0350 dual-event above 450 m AGL; 0360 initial deployment descent 23-46 m/s; 0370 main at no more than 450 m AGL; 0380 main descent below 9 m/s (used as the landing-speed limit). Launch: Appendix I, rail length 12 m; LV-RQT-1000, nominal elevation 84 +/- 1 degrees, so rod_angle_deg = 6. max_mach = 1.0 is the high-power default (the SRD mentions wave drag from Mach 0.5 but sets no Mach limit). The launch site is not named in these documents, so site altitude and latitude are defaults."
+}
