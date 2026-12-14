@@ -4,6 +4,20 @@ This folder holds the code behind the `ft-inkling` submission on `thinkingmachin
 
 The code was written in a separate repository and copied here as plain files. The launchers are kept as they ran. Nothing in this folder changes Halo's own code: the Halo changes the runs needed are ordinary commits on this branch.
 
+## Where to look first
+
+| To check | Open |
+|---|---|
+| The submission's fields and its one-page description | [submission.yaml](../submission.yaml), [SUBMISSION.md](../SUBMISSION.md) |
+| The measured result, with logs and every episode | [results](results/README.md): the matched pairs of the base model against the submitted adapter at 65,536 and 32,768 tokens per turn, the SFT adapter on the same seeds, the other saves, and an MMLU check |
+| The one command that scores a model | [Scoring a model](#scoring-a-model); the launcher is `training/sft_eval/sft_eval.py` |
+| The recipe the submitted adapter was trained with | `training/grpo/grpo_files/recipe.yaml`, launched by `training/grpo/grpo_run.py`; the SFT recipe is the `RECIPE` string in `training/sft/sft_run.py` |
+| The reward and the Quality metric | `openrocket_env/quality.py` and the adapter in `halo_integration/competition_env.py` |
+| The eval set | `openrocket_env/data/briefs/tier1/`, 25 briefs, never trained on |
+| The training data and how it was made | `data/`, [docs/SFT_DATA.md](docs/SFT_DATA.md), [docs/SYNTHETIC_BRIEFS.md](docs/SYNTHETIC_BRIEFS.md); the published copy is [williamhtan/openrocket-rocket-design-training](https://huggingface.co/datasets/williamhtan/openrocket-rocket-design-training) |
+| The adapter | [williamhtan/Inkling-2-Mini-OpenRocket](https://huggingface.co/williamhtan/Inkling-2-Mini-OpenRocket) |
+| The Halo changes | The commits on this branch before this folder was added: Mini's routed-expert adapters through adapter sync, the kernel fix at Mini's expert width, and the fused loss for Inkling 2 |
+
 ## Layout
 
 | Path | What it is |
@@ -12,6 +26,7 @@ The code was written in a separate repository and copied here as plain files. Th
 | `openrocket_env/data/briefs/tier1/` | The 25 tier 1 briefs. They are the eval set and never enter training |
 | `halo_integration/` | The Halo side: the environment adapter (`competition_env.py`, `environment.py`), the eval entry point (`evaluate.py`), the episode token budget (`token_budget.py`), the brief generator (`generate_briefs.py`, `witness_search.py`), the dataset builders (`dataset_briefs.py`, `build_sft_dataset.py`), earlier recipes (`*.yaml`) and the first Modal launcher (`modal_loop/`) |
 | `training/` | The Modal launchers for SFT, GRPO, the tier 1 eval, the brief probe and the model download |
+| `results/` | The measured results the manifest reports: per-seed summaries, full episodes and eval logs, and the MMLU records |
 | `evals/halo/` | The scripts that ran models through API providers: the teacher rollouts (`train-rollouts/`) and the benchmark runs (`run*.sh`), with the set-up script and the import shims they use off the Halo image |
 | `data/gen-v2-train2k/` | The 1,765 generated briefs the teacher ran on, and the list of the 800 rollouts SFT used |
 | `data/gen-v2-seed3/` | The 1,091 generated briefs drawn for GRPO, and the list of the 1,028 used |
@@ -82,6 +97,8 @@ HALO_DIR=<repository root> HALO_MODAL_GPU=B200 uvx modal run --detach sft_eval.p
 HALO_DIR=<repository root> HALO_MODAL_GPU=B200 uvx modal run --detach sft_eval.py --run grpo-0f251d --step <N> --workers 25 \
     --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-<N>
 ```
+
+The matched pairs behind the manifest's result add `--pair --split --seed N --max-tokens 65536 --request-timeout 2400 --episode-timeout 4200` to the second command: `--pair` scores the base model in the same job with the same sampling seed, and `--split` gives it a server of its own. `sft_eval/mmlu_eval.py` runs the MMLU check on the base model and the adapter from one server.
 
 `sft_eval/eval_when_saved.sh` waits for a save and runs the second command. `sft_eval/eval_final_max.sh` runs it with `--effort 0.99 --max-tokens 131072 --request-timeout 3600`. `grpo_run.py::score --run <run-id> --step <N>` scores a save and the base model on one server under the GRPO recipe's limits.
 
