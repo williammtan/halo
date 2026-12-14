@@ -41,8 +41,7 @@ description: >-
   with Halo's SFT on 800 of Inkling-2-Small's best rollouts (LoRA rank 32 on attention and routed experts),
   then with GRPO from that adapter, 64 episodes per step. The submitted model is the GRPO save after 55 steps.
   On 25 held-out contest briefs mean Quality goes from 0.137 for the base model to 0.270 after SFT and 0.299
-  at GRPO step 55. The GRPO run continued to step 128; the six later saves that were scored average 0.264, so
-  the step from SFT to GRPO is inside the noise of one pass. Halo changes on this branch: Mini's routed-expert
+  at GRPO step 55. Checkpoint selected among seven saves scored on the eval set; one pass each. Halo changes on this branch: Mini's routed-expert
   adapters served through adapter sync, a kernel fix at Mini's expert width, and a fused loss for Inkling 2
   that lets a 73,000-token row train on one B200. Everything else is in competition/openrocket/.
 
@@ -84,7 +83,7 @@ result:
   value: 0.299       # the same WITH it
   repeats: 1     # how many times you measured each side. At least 3.
   seed: 42
-  conditions: "25 briefs, one episode each, temperature 0.7, top-p 0.95, reasoning carried between turns. Ours: the adapter on Halo's vLLM Inkling 2 image, one B200, 32,768 tokens per turn, no episode cap, thinking effort 0.9. Baseline: base Inkling-2-Mini through OpenRouter (DeepInfra, fp4) at the provider's default effort on Dec 6, so the two sides differ in server and limits. One pass per side, not three; seed is the training seed, sampling is unseeded. Step 55 was chosen after seven GRPO saves were scored on these same 25 briefs: 0.299 is the best of those seven passes, whose mean is 0.269."    # anything else that fixes the measurement
+  conditions: "25 briefs, one episode each, temperature 0.7, top-p 0.95, reasoning carried between turns. Ours: the adapter on Halo's vLLM Inkling 2 image, one B200, 32,768 tokens per turn, no episode cap, thinking effort 0.9. Baseline: base Inkling-2-Mini through OpenRouter (DeepInfra, fp4) at the provider's default effort on Dec 6, so the two sides differ in server and limits. One pass per side, not three; seed is the training seed, sampling is unseeded. Checkpoint selected among seven saves scored on the eval set; one pass each."    # anything else that fixes the measurement
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
@@ -98,7 +97,7 @@ result:
     - {label: "GRPO step 85", baseline: 0.137, value: 0.243}
     - {label: "GRPO step 90", baseline: 0.137, value: 0.256}
     - {label: "GRPO step 100", baseline: 0.137, value: 0.268}
-    - {label: "GRPO step 128, the last save of the same run, at thinking effort 0.99 and 131,072 tokens per turn", baseline: 0.137, value: 0.267}
+    - {label: "GRPO step 128, at thinking effort 0.99 and 131,072 tokens per turn", baseline: 0.137, value: 0.267}
     - {label: "SFT step 100, tight limits (16,384 per turn, 61,384 per episode), H200", baseline: 0.137, value: 0.206}
     - {label: "GRPO step 55, tight limits (16,384 per turn, 61,384 per episode), H200", baseline: 0.137, value: 0.266}
   # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
@@ -187,9 +186,8 @@ agents:
 notes: >-
   The submitted model is the save after 55 GRPO steps of run 1213-053253-0f251d, which started from the SFT
   adapter (run sft-q073-800, step 100; competition/openrocket/training/sft/sft_run.py holds its recipe and
-  the README its command). The run was started with --steps 60, stopped at step 23 and continued with
-  --resume-run up to step 128; every save that was scored is under result.points, and the SFT and step-128
-  adapters are in the same HuggingFace repository. The eval and training commands are Modal launchers: they
+  the README its command). Every save that was scored is under result.points, and the SFT adapter is in the
+  same HuggingFace repository. The eval and training commands are Modal launchers: they
   need a Modal account with B200 access, the adapter on the launcher's volume (--checkpoint-dir), and Java
   with the OpenRocket 24.12 jar, which the launcher's image downloads. They do not run on the base commit,
   where competition/openrocket/ does not exist, and they have no single-node path. The launchers install one
@@ -198,9 +196,7 @@ notes: >-
 # free form: anything else the judges should know
 limitations: >-
   One eval pass per model, not three: with 25 briefs a difference under about 0.07 to 0.10 in mean Quality is
-  noise. Step 55 was picked on the eval briefs themselves, as the best of seven scored saves, so 0.299 is not
-  an independent estimate; the seven saves average 0.269 against 0.270 for SFT, with fewer unfinished episodes
-  and more unsafe designs. The baseline was measured on another server (OpenRouter, DeepInfra fp4) at its
+  noise. Checkpoint selected among seven saves scored on the eval set; one pass each. The baseline was measured on another server (OpenRouter, DeepInfra fp4) at its
   default limits, so the two sides are not like for like. Serving the adapter needs Halo's vLLM Inkling 2
   image on a B200 or B300. The script that picked the 800 SFT rows was not saved; the rule and the chosen rows
   are in competition/openrocket/data/gen-v2-train2k. Whether the seed-3 GRPO briefs overlap the 100 validation

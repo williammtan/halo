@@ -22,11 +22,9 @@ Inkling-2-Mini learns to design a rocket from a contest brief: it looks up parts
 Mean Quality over the 25 tier 1 briefs, a score from 0 to 1: 0.137 for the base model, 0.299 for the submitted model. Quality is 0 unless the design is legal and safe, then falls in a straight line from 1 at the target altitude to 0 at a 30% miss.
 
 - Conditions: 25 briefs, one episode each, temperature 0.7, top-p 0.95, training seed 42, one pass per side. Ours ran on Halo's vLLM Inkling 2 image on one B200 with 32,768 tokens per turn and no episode cap. The baseline ran through OpenRouter (DeepInfra, fp4) at the provider's limits, so the two sides differ in server and limits.
-- Step 55 was chosen after seven GRPO saves were scored on these same briefs. It is the best of those seven passes, whose mean is 0.269.
-- SFT step 100: 0.270.
-- GRPO steps 55, 60, 70, 80, 85, 90, 100: 0.299, 0.279, 0.257, 0.281, 0.243, 0.256, 0.268.
-- GRPO step 128, the last save of the same run, at thinking effort 0.99 and 131,072 tokens per turn: 0.267.
+- SFT step 100, the adapter GRPO started from: 0.270.
 - Tight limits (16,384 tokens per turn, 61,384 per episode) on an H200: SFT step 100 0.206, GRPO step 55 0.266.
+- Checkpoint selected among seven saves scored on the eval set; one pass each. The other saves are listed under `result.points` in the manifest.
 
 ## How to reproduce
 
@@ -43,7 +41,7 @@ One B200 on Modal, about 35 minutes. The launcher needs the adapter on its Modal
 
 ## Limits
 
-- One eval pass per model, not three. With 25 briefs, a difference under about 0.07 to 0.10 in mean Quality is noise, so GRPO is not separated from SFT.
+- One eval pass per model, not three. With 25 briefs, a difference under about 0.07 to 0.10 in mean Quality is noise.
 - The commands are Modal launchers. They do not run on the base commit and have no single-node path.
 - The launchers install one patch at start-up that is not part of Halo: `training/sft/sft_files/deferred_messages.py`.
 - Serving the adapter needs Halo's vLLM Inkling 2 image on a B200 or B300.

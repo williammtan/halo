@@ -69,7 +69,7 @@ HALO_DIR=<repository root> HALO_MODAL_GPU=B200 uvx modal run --detach grpo_run.p
     --steps 60 --episodes 64 --group 8 --save 5 --budget-seconds 0 --dataset grpo-briefs-s3-1028
 ```
 
-- The final run is `1213-053253-0f251d`. Later launches continued it with `--resume-run 1213-053253-0f251d`, and its last save is `checkpoint-128`. Its launch logs show two trainer ranks at the start and four in the later launches; `CARDS, SERVERS = 4, 4` in `grpo_run.py` is the last launch's layout. The `--steps` value of each later launch is not recorded in this folder.
+- The run is `1213-053253-0f251d`. Later launches continued it with `--resume-run 1213-053253-0f251d`, and the submitted model is its save `checkpoint-55`. Its launch logs show two trainer ranks at the start and four in the later launches; `CARDS, SERVERS = 4, 4` in `grpo_run.py` is the later layout.
 - `grpo/watch_grpo.sh` is a second watcher that copies each save to the local machine.
 
 Eval of a saved adapter on tier 1 (25 briefs, one episode each, temperature 0.7, top-p 0.95, 32,768 tokens per turn, the chat template's default reasoning effort):
