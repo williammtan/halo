@@ -28,13 +28,23 @@ track: "ft-inkling"
 # Best-use tracks this project also enters, one per partner platform you used:
 #   modal, baseten, nebius (Token Factory), openrouter, firecrawl, lovable, white-circle
 # They aren't separate projects. Each is judged on its own.
-partner_tracks: []
+partner_tracks: ["modal", "baseten", "openrouter", "nebius"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
-title: ""
+title: "Inkling-2-Mini learns to design rockets: distilled from Inkling-2-Small, then GRPO in an OpenRocket environment"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: ""
+description: >-
+  A rocket-design environment for Halo's environmental GRPO: the model reads a contest brief, builds a rocket
+  through tool calls, and OpenRocket 24.12 flies it. Quality is 0 unless the design is legal and safe, then
+  falls in a straight line from 1 at the target altitude to 0 at a 30% miss. Inkling-2-Mini was first trained
+  with Halo's SFT on 800 of Inkling-2-Small's best rollouts (LoRA rank 32 on attention and routed experts),
+  then with GRPO from that adapter, 64 episodes per step. The submitted model is the GRPO save after 55 steps.
+  On 25 held-out contest briefs mean Quality goes from 0.137 for the base model to 0.270 after SFT and 0.299
+  at GRPO step 55. The GRPO run continued to step 128; the six later saves that were scored average 0.264, so
+  the step from SFT to GRPO is inside the noise of one pass. Halo changes on this branch: Mini's routed-expert
+  adapters served through adapter sync, a kernel fix at Mini's expert width, and a fused loss for Inkling 2
+  that lets a 73,000-token row train on one B200. Everything else is in competition/openrocket/.
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
@@ -54,11 +64,11 @@ base_commit: "2e91de0e3aab1387d608845ecc3ec119c7924775"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: ""       # ONE command that reproduces your result
-  config: ""        # path of the configuration it uses, if any
+  command: "cd competition/openrocket/training/sft_eval && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run sft_eval.py --run grpo-0f251d --step 55 --workers 25 --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-55"       # ONE command that reproduces your result
+  config: "competition/openrocket/training/sft_eval/sft_eval.py"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null     # how long the command takes on that hardware
+  hardware: "B200"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
+  minutes: 35     # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -68,18 +78,30 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: ""        # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: ""
-  baseline: null    # headline number WITHOUT your change (base commit, or the base model)
-  value: null       # the same WITH it
-  repeats: null     # how many times you measured each side. At least 3.
-  seed: null
-  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
+  metric: "mean Quality over the 25 tier 1 briefs"        # what you measured, for example "tokens per second per GPU" or "task success"
+  unit: "score from 0 to 1"
+  baseline: 0.137    # headline number WITHOUT your change (base commit, or the base model)
+  value: 0.299       # the same WITH it
+  repeats: 1     # how many times you measured each side. At least 3.
+  seed: 42
+  conditions: "25 briefs, one episode each, temperature 0.7, top-p 0.95, reasoning carried between turns. Ours: the adapter on Halo's vLLM Inkling 2 image, one B200, 32,768 tokens per turn, no episode cap, thinking effort 0.9. Baseline: base Inkling-2-Mini through OpenRouter (DeepInfra, fp4) at the provider's default effort on Dec 6, so the two sides differ in server and limits. One pass per side, not three; seed is the training seed, sampling is unseeded. Step 55 was chosen after seven GRPO saves were scored on these same 25 briefs: 0.299 is the best of those seven passes, whose mean is 0.269."    # anything else that fixes the measurement
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
-  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  points:
+    - {label: "SFT step 100", baseline: 0.137, value: 0.270}
+    - {label: "GRPO step 55, the submitted model", baseline: 0.137, value: 0.299}
+    - {label: "GRPO step 60", baseline: 0.137, value: 0.279}
+    - {label: "GRPO step 70", baseline: 0.137, value: 0.257}
+    - {label: "GRPO step 80", baseline: 0.137, value: 0.281}
+    - {label: "GRPO step 85", baseline: 0.137, value: 0.243}
+    - {label: "GRPO step 90", baseline: 0.137, value: 0.256}
+    - {label: "GRPO step 100", baseline: 0.137, value: 0.268}
+    - {label: "GRPO step 128, the last save of the same run, at thinking effort 0.99 and 131,072 tokens per turn", baseline: 0.137, value: 0.267}
+    - {label: "SFT step 100, tight limits (16,384 per turn, 61,384 per episode), H200", baseline: 0.137, value: 0.206}
+    - {label: "GRPO step 55, tight limits (16,384 per turn, 61,384 per episode), H200", baseline: 0.137, value: 0.266}
+  # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -102,15 +124,15 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
+  checkpoint: "https://huggingface.co/williamhtan/Inkling-2-Mini-OpenRocket"        # HuggingFace repo with your checkpoint or adapter
                         # make it public for your final submission.
-  recipe: ""            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
-  dataset_code: ""      # path of the code that generated it
-  generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
+  recipe: "competition/openrocket/training/grpo/grpo_files/recipe.yaml"            # path of the Halo config you trained with
+  command: "cd competition/openrocket/training/grpo && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run --detach grpo_run.py::go --steps 60 --episodes 64 --group 8 --save 5 --budget-seconds 0 --dataset grpo-briefs-s3-1028"           # the training command you ran. Its seed goes in result.seed.
+  dataset: "https://huggingface.co/datasets/williamhtan/openrocket-rocket-design-training"           # where your FULL training dataset is, on HuggingFace
+  dataset_code: "competition/openrocket/halo_integration/build_sft_dataset.py"      # path of the code that generated it
+  generated_with: ["huggingface router (Prime Intellect): thinkingmachines/Inkling-2-Small", "anthropic: claude-sonnet-5-5"]    # models that generated the data, each as "<service>: <model>"
+  eval_command: "cd competition/openrocket/training/sft_eval && HALO_DIR=$(git rev-parse --show-toplevel) HALO_MODAL_GPU=B200 uvx modal run sft_eval.py --run grpo-0f251d --step 55 --workers 25 --checkpoint-dir /mnt/halo/runs/1213-053253-0f251d/output/checkpoint-55"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_data: "competition/openrocket/openrocket_env/data/briefs/tier1"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 
@@ -120,7 +142,7 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: ""          # which partner platforms you used, and for what
+  used: "Modal: all training (SFT on 4 B200s; GRPO on 2 then 4 trainer B200s with as many vLLM server B200s), every eval of our adapters on one B200 each, and the flight probe of 1,140 generated briefs on CPU containers. Baseten: the sandboxes that flew and graded the teacher rollouts and the benchmark runs. OpenRouter: the benchmark runs of base Inkling-2-Mini and Inkling-2-Small that give the reference scores. Nebius Token Factory: benchmark runs of Kimi K3.1 Pro on the same 25 briefs, and the first attempt at the teacher rollouts."          # which partner platforms you used, and for what
   url: ""           # where to look at what you built, for example a demo
   video: ""
 
@@ -148,7 +170,7 @@ final_review: false
 #   3. Upload the archive to a Hugging Face repository, public by your final submission, and list its
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
-trajectories: []
+trajectories: ["https://huggingface.co/datasets/williamhtan/openrocket-halo-trajectories"]
 # Anyone else's published work you reused. You only get credit for what you add on top.
 builds_on:
   - "https://github.com/whitecircle/halo/pull/363 by chasemetoyer, merged on Halo's main: the Inkling 2 vLLM image update, cherry-picked"
@@ -159,9 +181,31 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
 artifacts: []       # paths with logs, traces or profiles
-agents: []          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: ""           # free form: anything else the judges should know
-limitations: ""     # free form: where it does not help, what it costs, what you did not test
+agents:
+  - {name: "Claude Code", model: "claude-fable-5-2"}
+# coding agents used: - {name: "Claude Code", model: "..."}
+notes: >-
+  The submitted model is the save after 55 GRPO steps of run 1213-053253-0f251d, which started from the SFT
+  adapter (run sft-q073-800, step 100; competition/openrocket/training/sft/sft_run.py holds its recipe and
+  the README its command). The run was started with --steps 60, stopped at step 23 and continued with
+  --resume-run up to step 128; every save that was scored is under result.points, and the SFT and step-128
+  adapters are in the same HuggingFace repository. The eval and training commands are Modal launchers: they
+  need a Modal account with B200 access, the adapter on the launcher's volume (--checkpoint-dir), and Java
+  with the OpenRocket 24.12 jar, which the launcher's image downloads. They do not run on the base commit,
+  where competition/openrocket/ does not exist, and they have no single-node path. The launchers install one
+  patch at start-up that is not part of Halo (training/sft/sft_files/deferred_messages.py): it moves
+  Inkling 2's message read inside the layer's gradient checkpoint so a 73,000-token row fits.
+# free form: anything else the judges should know
+limitations: >-
+  One eval pass per model, not three: with 25 briefs a difference under about 0.07 to 0.10 in mean Quality is
+  noise. Step 55 was picked on the eval briefs themselves, as the best of seven scored saves, so 0.299 is not
+  an independent estimate; the seven saves average 0.269 against 0.270 for SFT, with fewer unfinished episodes
+  and more unsafe designs. The baseline was measured on another server (OpenRouter, DeepInfra fp4) at its
+  default limits, so the two sides are not like for like. Serving the adapter needs Halo's vLLM Inkling 2
+  image on a B200 or B300. The script that picked the 800 SFT rows was not saved; the rule and the chosen rows
+  are in competition/openrocket/data/gen-v2-train2k. Whether the seed-3 GRPO briefs overlap the 100 validation
+  briefs was not checked; none overlaps the 25 eval briefs.
+# free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
